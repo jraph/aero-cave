@@ -2,7 +2,7 @@
 
 ## Hosted build and cache refresh — 13 December 2026
 
-- GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Final clean hosted validation pending.
+- GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Subsequent push and PR validation passed (49070963203 and 49070968000).
 
 
 ## Second mapping pass and hosted validation — 13 December 2026
@@ -519,3 +519,14 @@ Moved from the study cards on 19 October 2026. These are historical review recor
 - Current CAP/eCAPGEN cycle and product limitations checked `2026-07-10`.
 - Trigger NOTAM/AIP SUP workflow: AIC `009/2026`.
 - Future PFAF/lightning-bolt depiction: AIC `013/2026`, implementation begins `2026-10-29`.
+
+
+## M1 pilot — 2026-12-13 (PR #36)
+
+- Source-scoped review, evidence and residual questions: [M1 pilot review](docs/m1-pilot-review.md), [bilingual CAR review](docs/car-bilingual-evidence-review.md), `explorer/assurance-pilot.json`.
+- Corrected oxygen mask/use qualifiers, takeoff-visibility precedence/recall, Canadian versus FAA VOR modality, unverified LNAV/VNAV row, PA-30 VNO/VA scope. All five pilot units and downstream candidates remain visibly provisional pending maintainer/source-scope review. No wider verification or regulatory currency after the recorded source editions is asserted.
+
+
+## M1 integration with IATRA branch — 2026-12-13 (PR #15)
+
+- Preserve all IATRA mappings, recall metadata and audits alongside the merged M1 corrections, evidence and provisional indicators. Oxygen recall metadata does not change the reviewed Markdown body. The combined build must pass both hosted workflows before release. Coverage counts are editorial mappings, not semantic verification. Remaining source and coverage issues tracked in #16–#19.

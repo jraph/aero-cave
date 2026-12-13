@@ -17,12 +17,12 @@
 | Airborne landmark / published-radial check | **±6°** from the published radial |
 | Dual independent VOR receivers, same station | **4° total difference** between indicated bearings |
 
-- `M:` **4 ground — 6 airborne — 4 between receivers.**
+- `M:` **FAA: 4 ground — 6 airborne — 4 between receivers. Canada: dual 4 / airborne 6 (TC AIM guidance).**
 - `P VOT:` with CDI centred, reference indication is **000° FROM** or **180° TO**; apply ±4°. A designated ground checkpoint uses its published radial instead.
 - `T dual:` NAV1 030° / NAV2 034° = at the limit; 030° / 035° = exceeds tolerance. This is **4° between receivers**, not ±4° each. Compare using the same TO/FROM sense.
 - `T airborne:` ±6° is a **receiver-check tolerance**, not permission to track 6° off course.
-- **Canadian scope:** TC AIM 2026-1 COM 4.5.1–4.5.2 specifies the dual comparison and airborne check: difference greater than 4° requires investigation/correction before IFR use; airborne error greater than 6° means the equipment should not be used for IFR navigation. The ground/VOT ±4° and VOT indications above are explicitly sourced to the FAA AIM; do not infer U.S. checking intervals or recordkeeping requirements for Canada.
-- **Sources:** [TC AIM 2026-1, COM 4.5.1–4.5.2](https://tc.canada.ca/en/aviation/publications/transport-canada-aeronautical-information-manual-tc-aim-tp-14371); [FAA AIM 1-1-4, VOR Receiver Check](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html). Reviewed 2026-10-19.
+- **Canadian scope:** TC AIM 2026-2 COM 4.5.1–4.5.2 (p. 94): dual difference >4° suggests possible out-of-tolerance receiver; investigate and correct if necessary before IFR use. Airborne error >6°: equipment should not be used for IFR navigation. This is TC AIM guidance, not the US 14 CFR check regime. The ground/VOT ±4° and VOT indications above are explicitly sourced to the FAA AIM; do not infer U.S. checking intervals or recordkeeping requirements for Canada.
+- **Sources:** [TC AIM 2026-2, COM 4.5.1–4.5.2, p. 94](https://tc.canada.ca/en/aviation/publications/transport-canada-aeronautical-information-manual-tc-aim-tp-14371); [FAA AIM 1-1-4, VOR Receiver Check](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html). Receiver-check passage compared 2026-12-13; FAA AIM 1-1-4 (web).
 
 
 - ILS: setup traps in `plate-ils-loc-traps`; marker/DME/fixes per plate.
@@ -129,10 +129,10 @@
 #### Pebble
 <!-- id: ifr-navaid-checks-pebble -->
 
-- VOR CHECK `4 ground — 6 airborne — 4 between receivers | VOT: 000° FROM or 180° TO, ±4° (FAA AIM source) | airborne ±6° from published radial | dual: 4° TOTAL difference, same TO/FROM sense | Canada (TC AIM COM 4.5.1–4.5.2): dual >4° or airborne >6° → not for IFR until corrected`
+- VOR CHECK `FAA 4 ground / 6 airborne / 4 dual | FAA VOT 000° FROM or 180° TO, ±4° | Canada TC AIM: dual >4° → investigate, correct if needed before IFR use | airborne error >6° → should not use for IFR navigation | dual 4° TOTAL difference, same TO/FROM sense`
 - T `±6° = receiver-check tolerance ≠ permission to track off course | failed identification = unusable navaid for approach | do not infer U.S. intervals/recordkeeping for Canada`
 - ILS/DME `LOC 108.1–111.9 · GP 329.3–335, 3°, false GP at 2× and 3× | couple within 6° | DME slant ±0.5 NM or 3 % | RMI head = TO`
-- RADIO `LF/MF ground wave | HF sky wave | VHF line of sight (~50 NM at 1500 AGL) | VOR ±3° published, dual >4° suspect, airborne >±6° no IFR | NDB ±5° app/±10° enroute | ADF errors: night, mountain, coastal <30°, TS, bank`
+- RADIO `LF/MF ground wave | HF sky wave | VHF line of sight (~50 NM at 1500 AGL) | VOR ±3° published, dual >4° suspect (investigate), airborne absolute error >6° should not use for IFR nav | NDB ±5° app/±10° enroute | ADF errors: night, mountain, coastal <30°, TS, bank`
 - TIME TO STN `sec ÷ deg = min | wingtip (090/270) 10° change | distance = time × GS`
 - AIRWAYS `Victor 4 NM, splay 4.5° | LF/MF 4.34 NM, splay 5° | T-route 4+2 NM, airspace 10 NM, no splay | base 2200 AGL | air route: surface, Class G, no separation`
 - RMI `one-instrument tracking | inherits ADF/VOR + slaved compass errors`

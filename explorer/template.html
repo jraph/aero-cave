@@ -405,7 +405,7 @@ function snippet(s) {
 }
 function sectionEl(s) {
   const d = el('details', 'sec'), card = K.get(s.card); if (s.u) d.dataset.u = s.u;
-  d.appendChild(el('summary', '', '<span class="st">' + esc(s.h) + '</span>' + s.p.map(p => (s.e || []).includes(p) ? '<span class="pb g e" title="' + esc(t('essU').replaceAll('%', p)) + '">' + p + ' ' + PLANE + '</span>' : '<span class="pb g">' + p + '</span>').join('') + (s.ph || []).map(p => '<span class="pb h" title="' + esc(t('handLv')) + '">' + p + '</span>').join('') + snippet(s)));
+  d.appendChild(el('summary', '', '<span class="st">' + esc(s.h) + '</span>' + s.p.map(p => (s.e || []).includes(p) ? '<span class="pb g e" title="' + esc(t('essU').replaceAll('%', p)) + '">' + p + ' ' + PLANE + '</span>' : '<span class="pb g">' + p + '</span>').join('') + (s.ph || []).map(p => '<span class="pb h" title="' + esc(t('handLv')) + '">' + p + '</span>').join('') + ((D.assurance || {})[s.u] ? '<span class="pb h" role="note" title="' + esc(lang === 'fr' ? 'Vérification partielle; applicabilité à confirmer' : lang === 'en' ? 'Partial source review; applicability not established' : 'Partial source review / Vérification partielle') + '">' + esc(lang === 'fr' ? 'PROVISOIRE' : lang === 'en' ? 'PROVISIONAL' : 'PROVISIONAL / PROVISOIRE') + '</span>' : '') + snippet(s)));
   d.addEventListener('toggle', () => {
     if (!d.open || d.dataset.done) return; d.dataset.done = 1;
     const b = el('div', 'body', (/pebble/i.test(s.h) && pebble(s.md)) || md(s.md, {id: card.id, heading: s.h, file: s.f || card.file})), f = el('div', 'foot', '<span>' + esc(t('also')) + '</span>');

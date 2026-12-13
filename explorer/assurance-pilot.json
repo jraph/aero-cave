@@ -1,0 +1,509 @@
+{
+  "schema": 1,
+  "sources": {
+    "car-605-31": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 605.31",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.31.html",
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2006-03-22",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "996725",
+              "section_xml_sha256": "fd1ce16674528b6ed66192c62834287c74caa6f4ed009fdc8bc9db2f9806c501"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "984987",
+              "section_xml_sha256": "ef4868851e272d8e97d3305add728498ec3f2e498dc8f8739f7cb3bfb22c4998"
+            }
+          }
+        }
+      ]
+    },
+    "car-605-32": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 605.32",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.32.html",
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2006-03-22",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "996743",
+              "section_xml_sha256": "23c7c6a8d459d0e17cc275c65290dc23a5263fb3bd171bc03beb44a1ac3c14a3"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "985005",
+              "section_xml_sha256": "b61be0cb91bacd513ffa5d63412b9b0d991cadb95dd715e1a37b26fd6a7907e3"
+            }
+          }
+        }
+      ]
+    },
+    "car-602-126": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 602.126",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.126.html",
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2014-05-29",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "994432",
+              "section_xml_sha256": "506c9c8f1a84e4034cd0311911e0d1fa64592562768b2c6b40879d7dc94a9362"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "982694",
+              "section_xml_sha256": "ba0a1e3134f5d98c70cf616e906c60cb694d0fad3bdc8195ec57e4f479339418"
+            }
+          }
+        }
+      ]
+    },
+    "tc-aim": {
+      "issuer": "Transport Canada",
+      "locator": "COM 4.5.1–4.5.2; RAC 3.14.1",
+      "url": "https://tc.canada.ca/en/aviation/publications/transport-canada-aeronautical-information-manual-tc-aim-tp-14371",
+      "versions": [
+        {
+          "id": "2026-1",
+          "label": "TC AIM 2026-1 (edition cited in existing VOR note; not reverified)"
+        },
+        {
+          "id": "2026-2",
+          "label": "TC AIM, October 1 2026, COM 4.5.1–4.5.2 p. 94",
+          "document_sha256": "cf6740f44be9a37ee9bcca68d6e8c5683a0da95d2af81d7ac54b2b935357102a",
+          "language": "en"
+        }
+      ]
+    },
+    "faa-aim": {
+      "issuer": "FAA",
+      "locator": "AIM 1-1-4",
+      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+      "versions": [
+        {
+          "id": "observed-2026-12-13",
+          "label": "FAA AIM 1-1-4 official web text observed 2026-12-13; publication revision not established",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "version_kind": "retrieval_snapshot"
+        }
+      ]
+    },
+    "cap-gen": {
+      "issuer": "NAV CANADA",
+      "locator": "CAP GEN, alternate/takeoff minima",
+      "url": "https://www.navcanada.ca/en/aeronautical-information/operational-guides.aspx",
+      "versions": [
+        {
+          "id": "2026-03-19",
+          "label": "CAP GEN effective 2026-03-19 to 2026-05-14, pp. 31–32",
+          "document_sha256": "f391dc988483dac2bf34842221aa0eac3d605faa37bbb4f514f6ac6eb8af9ada",
+          "language": "en"
+        }
+      ]
+    },
+    "pa30-handbook": {
+      "issuer": "Aircraft Publications / Piper (as cited in existing card)",
+      "locator": "PA-30 POH/AFM Section 2 and applicable supplements",
+      "url": null,
+      "versions": [
+        {
+          "id": "section2-rev1-1996-12-31",
+          "label": "PA-30 POH/AFM Section 2 p. 2-2 rev. 1996-12-31",
+          "document_sha256": "7c3570d584e2ca55aece3ecd2b726ce0082677f3b6e1c2f37cdc4c952a2349fe",
+          "language": "en"
+        }
+      ]
+    }
+  },
+  "units": [
+    {
+      "unit": "law-oxygen-oxyg-ne-car-605-31-32",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "car-605-31",
+          "version": "2026-11-30"
+        },
+        {
+          "id": "car-605-32",
+          "version": "2026-11-30"
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "aircraft": "Conditional: pressurization and mask equipment",
+        "conditions": "Cabin pressure altitude, duration, crew/passenger category, service type"
+      },
+      "questions": [
+        "Maintainer review of edited bilingual note/Pebble; actual oxygen equipment/operation context and pressurized-aircraft quantities remain outside full verification."
+      ],
+      "downstream_candidates": [
+        "law-oxygen-requirements-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "131aa73f051d7e6eb1a79a12f7a4e3d87e941a3f2449aa37792f0e902c9d991a",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAR 605.31(1), 605.32(1)–(3); 605.31(2) only table referral; bilingual snapshot 2026-11-30",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "car-605-31",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "car-605-32",
+            "version": "2026-11-30"
+          }
+        ],
+        "downstream_digests": {
+          "law-oxygen-requirements-pebble": "42a875e61129e0946720dd9860170fe8332bcd1274ae42b8483e13f83daedf6d"
+        },
+        "source_candidates": [
+          {
+            "id": "car-605-31",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "car-605-32",
+            "version": "2026-11-30"
+          }
+        ]
+      },
+      "context_cases": [
+        {
+          "context": "10,000 ft cabin-pressure altitude",
+          "assessment": "not_applicable",
+          "reason": "605.32(1) above 10,000, not at threshold"
+        },
+        {
+          "context": "13,000 ft for >30 min",
+          "assessment": "applicable",
+          "reason": "605.32(1) crew mask + supplemental oxygen; 605.32(2) not triggered solely by 13,000"
+        },
+        {
+          "context": "13,001 ft",
+          "assessment": "applicable",
+          "reason": "605.32(2) all aboard throughout at altitude"
+        },
+        {
+          "context": "FL410 with quick-donning masks",
+          "assessment": "not_applicable",
+          "reason": "605.32(3)(b) only above FL410; other oxygen rules still apply"
+        },
+        {
+          "context": "FL250 without quick-donning masks",
+          "assessment": "applicable",
+          "reason": "605.32(3)(a) at or above FL250"
+        }
+      ]
+    },
+    {
+      "unit": "ifr-navigation-aid-checks",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "tc-aim",
+          "version": "2026-2"
+        },
+        {
+          "id": "faa-aim",
+          "version": "observed-2026-12-13"
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Mixed Canada / United States; must separate claim scope",
+        "flight_rules": "IFR receiver-check context",
+        "conditions": "Check method and equipment"
+      },
+      "questions": [
+        "TC AIM 2026-2 English checked; no French AIM edition provided. Do not treat FAA VOT tolerance or check regime as Canadian requirement. Other navigation-aid content remains outside review."
+      ],
+      "downstream_candidates": [
+        "ifr-navaid-checks-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "798860626e0035f05bf7830d9ffb971a48e671239b2b80180959b677b513074c",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "Canadian dual/airborne receiver-check guidance and FAA VOT/ground reference only; other navaid statements not reverified",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "faa-aim",
+            "version": "observed-2026-12-13"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-navaid-checks-pebble": "c3b4683f9f5a15097074f81c5c838302ab87a160c4b939c39bec9d3242f214c6"
+        },
+        "source_candidates": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "faa-aim",
+            "version": "observed-2026-12-13"
+          }
+        ]
+      },
+      "context_cases": [
+        {
+          "context": "Canadian dual difference exactly 4°",
+          "assessment": "not_applicable",
+          "reason": "TC AIM investigation trigger is >4°; not proof of serviceability"
+        },
+        {
+          "context": "Canadian dual difference 5°",
+          "assessment": "applicable",
+          "reason": "investigate and correct if necessary before IFR use"
+        },
+        {
+          "context": "Canadian airborne error 6°",
+          "assessment": "not_applicable",
+          "reason": "TC AIM adverse threshold is more than 6°"
+        },
+        {
+          "context": "Canadian VOT ground test requirement",
+          "assessment": "unknown",
+          "reason": "TC AIM passages reviewed do not establish FAA-specific rule in Canada"
+        }
+      ]
+    },
+    {
+      "unit": "ifr-alternate-minima",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "tc-aim",
+          "version": "2026-2"
+        },
+        {
+          "id": "cap-gen",
+          "version": "2026-03-19"
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "flight_rules": "IFR",
+        "conditions": "Usable approach class, runway suitability, equipment and forecast"
+      },
+      "questions": [
+        "March CAP edition expired May 14; obtain current CAP GEN and authoritative LNAV/VNAV row clarification. Existing canonical note/Pebble now explicitly provisional."
+      ],
+      "downstream_candidates": [
+        "ifr-alternate-minima-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "1b8b579387a6d1c832827ad62aeee4a52bae7f5bb3c6e35c29bac4eef6ffb7bd",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAP GEN 2026-03-19 pp. 31–32, fixed-wing alternate table and satellite eligibility; current edition and LNAV/VNAV row unresolved",
+        "outcome": "partial_unresolved",
+        "sources_used": [
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-alternate-minima-pebble": "d85ae24e7d8ab851269c2901468065672352f466c842cd4bd69d51a4f5f4b406"
+        },
+        "source_candidates": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ]
+      },
+      "context_cases": [
+        {
+          "context": "LPV/LP only under RNAV (GNSS) alternate credit",
+          "assessment": "not_applicable",
+          "reason": "reviewed CAP excludes credit for these lines"
+        },
+        {
+          "context": "LNAV/VNAV with barometric certification",
+          "assessment": "conditional",
+          "reason": "other satellite conditions and current CAP still matter"
+        },
+        {
+          "context": "Which weather-minima row for LNAV/VNAV",
+          "assessment": "unknown",
+          "reason": "reviewed CAP does not explicitly assign row"
+        }
+      ]
+    },
+    {
+      "unit": "ifr-departure-takeoff-minima",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "car-602-126",
+          "version": "2026-11-30"
+        },
+        {
+          "id": "cap-gen",
+          "version": "2026-03-19"
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "flight_rules": "IFR",
+        "phase": "Takeoff",
+        "operator": "Conditional: authorization and applicable operation",
+        "conditions": "RVR and visibility reports"
+      },
+      "questions": [
+        "Confirm current CAP and operator-specific authorization; other departure/obstacle procedure claims not reviewed. Exact statutory straddling wording retained."
+      ],
+      "downstream_candidates": [
+        "ifr-takeoff-visibility-rvr-trap",
+        "ifr-departure-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "1f199615b8d0311e59dab5f8efc8e3306777a0af631e9fcec43f825462c96226",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAR 602.126(1)–(2) bilingual snapshot 2026-11-30; visibility precedence, not total departure authorization or current CAP minima",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "car-602-126",
+            "version": "2026-11-30"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-takeoff-visibility-rvr-trap": "3049cf4db98d6574dea58388de86add2bbcf1b316da56dfb9bb948a5c32b7da0",
+          "ifr-departure-pebble": "7ef19c451e61078e198a566e385ed67e9611b3c955ccc76c00d29301587503cd"
+        },
+        "source_candidates": [
+          {
+            "id": "car-602-126",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ]
+      },
+      "context_cases": [
+        {
+          "context": "RVR reported >= applicable min; ground vis lower",
+          "assessment": "applicable",
+          "reason": "RVR governs under (2)(a), not general authorization"
+        },
+        {
+          "context": "RVR straddles min; ground vis reported",
+          "assessment": "applicable",
+          "reason": "ground vis governs under (2)(b)(ii)"
+        },
+        {
+          "context": "RVR below min; ground vis unreported",
+          "assessment": "not_applicable",
+          "reason": "PIC fallback unavailable under (2)(c)"
+        },
+        {
+          "context": "Both reports absent",
+          "assessment": "conditional",
+          "reason": "PIC observed runway visibility governs under (2)(c); must meet minimum"
+        }
+      ]
+    },
+    {
+      "unit": "pa30-speeds",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "pa30-handbook",
+          "version": "section2-rev1-1996-12-31"
+        }
+      ],
+      "scope": {
+        "aircraft": "PA-30; actual serial/configuration unknown",
+        "conditions": "AFM revision, modifications, supplements, placards, weight and speed units"
+      },
+      "questions": [
+        "Actual aircraft configuration, approved AFM, supplements and ASI calibration unknown. Section 2 p. 2-2 does not establish linear VA interpolation; other aircraft card claims not reverified."
+      ],
+      "downstream_candidates": [
+        "pa30-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "596efe5a3edf531492cd8df8f3e63d1719cf831a0c518de224955ff8328930d9",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "Provided handbook Section 2 p. 2-2 3600 lb configuration, numeric speed table only; actual aircraft serial/supplements not established",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "pa30-handbook",
+            "version": "section2-rev1-1996-12-31"
+          }
+        ],
+        "downstream_digests": {
+          "pa30-pebble": "ca1775a7e86ab2b3c6689c54debb0f86d9cf56c16987bb67327b16fcfd6a3b10"
+        },
+        "source_candidates": [
+          {
+            "id": "pa30-handbook",
+            "version": "section2-rev1-1996-12-31"
+          }
+        ]
+      },
+      "context_cases": [
+        {
+          "context": "Matching normally aspirated handbook configuration, 3600 lb",
+          "assessment": "conditional",
+          "reason": "published values only; aircraft AFM/supplements must agree"
+        },
+        {
+          "context": "Actual aircraft with gross-weight STC",
+          "assessment": "unknown",
+          "reason": "applicability requires specific supplement"
+        },
+        {
+          "context": "VA at unlisted weight",
+          "assessment": "unknown",
+          "reason": "page gives two published points; no interpolation established"
+        }
+      ]
+    }
+  ]
+}

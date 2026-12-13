@@ -25,9 +25,9 @@
 | Item | mph CAS | mph IAS | kt CAS | kt IAS | Meaning |
 |---|---:|---:|---:|---:|---|
 | `VNE` | `230` | `234` | `200` | `203` | never exceed |
-| `VNO` | `194` | `197` | `169` | `171` | max structural cruise; smooth air only above |
+| `VNO` | `194` | `197` | `169` | `171` | max structural cruise; above only in smooth air and with caution |
 | `VA @3600 lb` | `162` | `162` | `141` | `141` | manoeuvring / turbulent air penetration |
-| `VA @2450 lb` | `135` | `134` | `117` | `116` | interpolate linearly between weights |
+| `VA @2450 lb` | `135` | `134` | `117` | `116` | published value at stated weight |
 | `VLE` | `150` | `149` | `130` | `129` | max gear extended |
 | `VLO` | `150` | `149` | `130` | `129` | max gear operating |
 | `VFE` | `125` | `124` | `108` | `107` | max flap extended |
@@ -35,7 +35,7 @@
 | `VS1` | `76` | `74` | `66` | `64` | stall, power off, clean |
 | `VS0` | `69` | `69` | `60` | `60` | stall, power off, full flaps + gear down |
 
-- `T:` the POH quotes speeds in **mph**; most ASIs on this type are marked in mph. Read the units on the aircraft's ASI.
+- `T:` Section 2 p. 2-2 rev. 1996-12-31: quoted values apply to this normally aspirated 3600 lb handbook configuration; verify actual serial, weight, ASI units, approved AFM and supplements. No linear VA interpolation is established by this page. Above VA: no full/abrupt control movements.
 - `T:` Section 4 and the emergency procedures quote single figures (e.g. `VMCA 90 mph / 78 kt`); these match the CAS column, while Section 2 gives IAS `88 mph / 76 kt` for VMCA. Do not mix the two.
 - `L:` placards (CAS): VMC `90 mph`, VA `162 mph`, max gear down `150 mph`.
 ***
@@ -288,7 +288,7 @@
 <!-- id: pa30-pebble | concepts: agk | kind: pebble | level: ME -->
 
 - `3600 lb` (tips `3725`) | CG `86.5–92.0 @3600`, `81.0 @≤2450` | `+3.8 / −1.52 g` | FL200 | no spins, no known icing unless equipped
-- speeds mph CAS/IAS: `VNE 230/234` | `VNO 194/197` | `VA 162 @3600` | `VLE/VLO 150/149` | `VFE 125/124` | `VMCA 90/88` | `VS1 76/74` | `VS0 69`
+- speeds mph CAS/IAS (handbook 3600 lb configuration; actual AFM/supplements prevail): `VNE 230/234` | `VNO 194/197` (above: smooth air + caution) | `VA 162/162 @3600; 135/134 @2450` (no full/abrupt inputs above VA; intermediate values verify AFM) | `VLE/VLO 150/149` | `VFE 125/124` | `VMCA 90/88` | `VS1 76/74` | `VS0 69`
 - `VR 90` | `VX 90` | `VY 112` | `VXSE 94` | `VYSE 105` blue | `VSSE 97` | `VAPP 95` (flaps 0 `100`) | glide `110` feathered
 - engines `IO-320-B1A 160 hp @2700` | oil `8 / 6–7 / min 2 qt` | oil `25–100 psi`, `≤245 °F` | CHT `≤500 °F` | fuel `54` usable mains + `30` aux (+`30` tips)
 - fuel `TKOF/LDG mains + pumps ON | aux/tip level cruise only | <¼ tank + slip ≥30 s = power loss | crossfeed level flight, never both`

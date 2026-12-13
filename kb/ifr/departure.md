@@ -9,7 +9,7 @@
 
 - Check CAP aerodrome chart/SID/ODP/diverse departure, climb gradient, obstacle notes, RVR/visibility, lighting, engine-out capability if applicable.
 - `R:` takeoff visibility precedence: use runway `RVR` when reported at/above the applicable minimum; use aerodrome `ground visibility` when RVR is below minimum, varies below/above minimum, or is not reported; use PIC-observed `runway visibility` only when neither RVR nor ground visibility is reported. `[CAR 602.126]`
-- Applicable minimum comes from the AOC/special authorization, or the current CAP for other operations.
+- Applicable minimum: AOC for Part VII; special authorization under 604.05(2); otherwise current CAP. CAR 602.126(1) prohibits takeoff below the applicable minimum; satisfying visibility alone is not takeoff authorization. `SRC:` CAR bilingual XML 2026-11-30, 602.126(1)–(2).
 - `T:` takeoff visibility ≠ landing/approach visibility. Departure obstacle climb gradient may be more restrictive than weather.
 - `T:` “standard takeoff minima” is not “safe to climb over obstacles”; compare required climb gradient vs aircraft performance.
 ***
@@ -23,10 +23,10 @@
 #### Takeoff visibility / RVR trap
 <!-- id: ifr-takeoff-visibility-rvr-trap | from: 10 | also: ifr-minima -->
 
-- RVR report can be below takeoff minimum but ground visibility at/above minimum may govern; inverse also possible.
-- If both lowest RVR and ground visibility are below required minimum, takeoff not authorized.
-- If only RVR below minimum and no governing ground visibility at/above minimum, takeoff not authorized.
-- `T:` “variable RVR” and “observed on-the-hour vs now” wording can flip the answer.
+- `R:` reported RVR at/above applicable minimum governs under 602.126(2)(a); lower ground visibility does not override that branch.
+- RVR below minimum or straddling it (reported less AND greater) → use reported ground visibility under (2)(b); do not substitute the lowest RVR for this rule.
+- Both RVR and ground visibility unreported → PIC-observed runway visibility under (2)(c). A low reported RVR with no ground visibility does not qualify for that fallback.
+- `T:` governing visibility below applicable minimum → takeoff prohibited. If reports do not establish compliance, do not assume takeoff is authorized. See `ifr-departure-takeoff-minima`.
 ***
 #### SIDs, radar and non-radar departures — AIM RAC 7
 <!-- id: ifr-sid-radar-non-radar-departures | level: IR -->
@@ -52,8 +52,8 @@
 #### Pebble
 <!-- id: ifr-departure-pebble -->
 
-- TKOF VIS CAR 602.126 `RWY RVR when reported at/above minimum | ground visibility when RVR below minimum, varying, or not reported | PIC-observed runway visibility only when neither reported | minimum from AOC/special authorization, else current CAP`
-- T `both lowest RVR and ground vis below minimum → no takeoff | takeoff vis ≠ landing/approach vis | standard takeoff minima ≠ obstacle clearance`
+- TKOF VIS CAR 602.126 `reported RVR ≥ min | ground vis if RVR below, straddles min (less AND greater), or unreported | PIC-observed runway vis ONLY if both unreported | Part VII AOC / 604.05(2) special authorization / otherwise current CAP`
+- T `governing vis below min → takeoff prohibited | compliance ≠ takeoff authorization | reported low RVR + absent ground vis ≠ PIC fallback | takeoff vis ≠ landing/approach vis | standard takeoff minima ≠ obstacle clearance`
 - GRADIENT `ft/NM | 3.3% ≈ 200 ft/NM | formula → agk-climb-descent-gradient`
 - SID / ODP `SID may include altitude/speed/climb gradient | obstacle DP exists → use it unless ATC assigns otherwise`
 - DEPARTURE `vector SID = radar · pilot-nav SID = own nav | no SID: 35 ft DER → 400 AAE → 200 ft/NM | uncontrolled: clearance first, broadcast, MF watch, void time`
