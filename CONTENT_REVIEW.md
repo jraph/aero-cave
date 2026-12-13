@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 4 — 13 December 2026
+
+- [Cruising altitudes and altimeter settings](docs/m2-batch4-cruise-altimetry.md). Reviewed CAR 602.34–.37 in English and French and recorded separate PPAER and CPAER dispositions.
+
 ## M2 batch 3 — 13 December 2026
 
 - [PPAER and CPAER magnetic-compass mapping](docs/m2-batch3-compass-coverage.md). Reviewed all 17 items in the two compass groups against the official guide wording and existing notes. Reconciled the original #16 audit. Also resolved the CAR 602.32 gap in PPAER, CPAER and IATRA with one source-backed air-law unit. Narrowed four generic interpretation mappings to keep the instrument Approach types badge aligned with direct INRAT coverage.

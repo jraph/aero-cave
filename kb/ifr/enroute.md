@@ -29,10 +29,14 @@
 #### Altimeter-setting / standard-pressure regions
 <!-- id: ifr-altimeter-setting-standard-pressure-regions | from: 10 | also: law-airspace, met-atmos -->
 
-- Altimeter-setting region: departure set aerodrome setting/elevation; enroute nearest station along route; arrival set destination setting if available.
-- Standard-pressure region: set `29.92/1013.2` except departure/arrival transition procedures.
-- Climbing into standard-pressure region: set standard immediately after entering. Descending into altimeter-setting region: set appropriate station immediately before descending into region.
-- `T:` flight level = standard-pressure altimeter. “high-to-low/cold = look out below” still applies.
+- Scope: each flight crew member at an altimeter-equipped crew position.
+- Both regions: immediately before takeoff, use departure aerodrome setting or aerodrome elevation if unavailable. Immediately before descent to land, use destination aerodrome setting if obtainable, subject to the holding rule below.
+- Altimeter-setting region en route: nearest station along route. If the nearest stations along route are **>150 NM apart**, use a station near the route. [602.35]
+- Standard-pressure region: set **29.92 inHg / 1013.2 millibars** before reaching planned FL. When holding before landing at an aerodrome in the standard-pressure region, set its altimeter setting immediately before descending below the lowest holding FL. [602.36]
+- Crossing into standard-pressure region: set standard immediately **after** entry. Crossing into altimeter-setting region: set the route station’s altimeter setting immediately **before** entry, with the same >150 NM station rule. Both directions are subject to authorization by an ATC unit. [602.37]
+
+- Sources: [602.35–.36](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/page-58.html) · [602.37](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.37.html?wbdisable=true).
+
 ***
 #### Enroute / position reports / ATC
 <!-- id: ifr-enroute-position-reports-atc | from: 10 | also: law-atc -->
@@ -80,7 +84,7 @@
 - CLEARANCE `limit, route, altitude, departure/restrictions, frequency, squawk + void/release/hold-for-release | clearance ≠ takeoff clearance | “cleared for the approach” ≠ descent below minima | “cleared to airport” may be a clearance limit, not landing clearance`
 - ALTITUDES `MEA obstacle + nav reception | MOCA obstacle, nav limited near NAVAID | MRA receive fix-defining signal | AMA area minimum (replaced GASA), standard temp/pressure | MSA emergency/sector | MVA ATC radar, normally unpublished`
 - T `cleared direct ≠ terrain guaranteed | cold/RASS/temp corrections can raise minima`
-- ALTIMETER `standard-pressure region 29.92/1013.2 | climbing in: set standard immediately after entering | descending out: set station immediately before descending into altimeter-setting region | FL = standard pressure`
+- ALTIMETER `both regions: departure setting or elevation just before takeoff; destination setting if obtainable just before descent to land | setting region: nearest along route; >150 NM between stations → near route | standard before planned FL | standard-region holding: destination setting just before below lowest holding FL | boundary: standard immediately after entry; route setting immediately before entry into setting region | ATC authorization can vary boundary rule`
 - STAR `lateral path part of route when filed/cleared; descent clearance still needed | vertical restrictions above assigned altitude remain unless cancelled | ATC speed supersedes charted speed`
 - POSITION REPORT `position, time, altitude, next fix/ETA, ensuing fix, remarks`
 - ENROUTE `mountain areas 1/5 = 2000, 2/3/4 = 1500 above obstacle within 5 NM | compulsory point = solid triangle | identified → reports stop | 1000-on-top: 1000 above, 3 SM, ATC auth, B≤12 500/C/D/E`

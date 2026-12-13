@@ -189,7 +189,7 @@
     {"n": 25, "en": "602.28 Aerobatics with passengers", "s": "C", "u": ["law-aerobatic-manoeuvres"], "gap": ""},
     {"n": 26, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": "", "e": 1},
     {"n": 27, "en": "602.32 Airspeed limitations", "s": "C", "u": ["law-airspeed-limitations-car-602-32"], "gap": ""},
-    {"n": 28, "en": "602.34 Cruising altitudes and flight levels", "s": "C", "u": ["law-cruising-altitudes"], "gap": "", "e": 1},
+    {"n": 28, "en": "602.34 Cruising altitudes and flight levels", "s": "P", "u": ["law-cruising-altitudes"], "gap": "Low-altitude IFR/VFR schedules and track references covered. Consult the full high-level table and survey/mapping conditions.", "e": 1},
     {"n": 29, "en": "602.35 Altimeter setting region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 30, "en": "602.36 Standard pressure region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 31, "en": "602.37 Transition between regions", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
@@ -1037,7 +1037,7 @@
     {"n": 28, "en": "602.30 Fuel dumping", "s": "C", "u": ["law-fuel-dumping-602-30"], "gap": "", "d": 1},
     {"n": 29, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": ""},
     {"n": 30, "en": "602.32 Airspeed limitations", "s": "C", "u": ["law-airspeed-limitations-car-602-32"], "gap": "", "e": 1},
-    {"n": 31, "en": "602.34 Cruising altitudes and flight levels", "s": "C", "u": ["law-cruising-altitudes"], "gap": "", "e": 1},
+    {"n": 31, "en": "602.34 Cruising altitudes and flight levels", "s": "P", "u": ["law-cruising-altitudes"], "gap": "Low-altitude IFR/VFR schedules and track references covered. Consult the full high-level table and survey/mapping conditions.", "e": 1},
     {"n": 32, "en": "602.35 Altimeter-setting region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 33, "en": "602.36 Standard pressure region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 34, "en": "602.37 Transition between regions", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
@@ -2128,7 +2128,7 @@
     {"n": 5, "en": "601.05 IFR flight in Class A–E / Class F controlled", "s": "P", "u": ["ifr-controlled-uncontrolled-ifr"], "gap": "Clearance requirement stated generally only."},
     {"n": 6, "en": "602.08 Portable electronic devices", "s": "C", "u": ["law-ped-car-602-08"], "gap": ""},
     {"n": 7, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions", "ifr-clearance-readback"], "gap": ""},
-    {"n": 8, "en": "602.34 Cruising altitudes and flight levels", "s": "P", "u": ["law-cruising-altitudes"], "gap": "VFR levels and track rule; IFR levels not listed."},
+    {"n": 8, "en": "602.34 Cruising altitudes and flight levels", "s": "P", "u": ["law-cruising-altitudes"], "gap": "Low-altitude IFR/VFR schedules and track references covered. Consult the full high-level table and survey/mapping conditions."},
     {"n": 9, "en": "602.35 Altimeter-setting region procedures", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
     {"n": 10, "en": "602.36 Standard pressure region procedures", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
     {"n": 11, "en": "602.37 Transition between regions", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
@@ -2182,7 +2182,7 @@
     {"n": 1, "en": "Publications / charts: requirements and use", "s": "C", "u": ["ref-current-publication-cycle-c01", "ifr-publication-currency-exam-traps", "ifr-ifr-flight-planning-workflow"], "gap": ""},
     {"n": 2, "en": "Preferred routing, factors affecting the flight plan", "s": "P", "u": ["ifr-ifr-flight-planning-workflow"], "gap": "Named in the route checklist only."},
     {"n": 3, "en": "Navigation plan and flight log", "s": "P", "u": ["ifr-ifr-flight-planning-workflow"], "gap": "Leg formulas; no flight-log method."},
-    {"n": 4, "en": "Altitude selection", "s": "P", "u": ["ifr-ifr-route-altitude-terms", "law-cruising-altitudes"], "gap": "Minimum altitudes and VFR cruising levels; IFR level selection not set out."},
+    {"n": 4, "en": "Altitude selection", "s": "P", "u": ["ifr-ifr-route-altitude-terms", "law-cruising-altitudes"], "gap": "Covers IFR minimum-altitude terms and the low-altitude IFR/VFR schedules. High-level IFR selection and RVSM application remain gaps."},
     {"n": 5, "en": "IFR flight in mountainous regions", "s": "C", "u": ["ifr-designated-mountainous-regions"], "gap": ""},
     {"n": 6, "en": "Fuel requirements: aeroplanes, helicopters", "s": "C", "u": ["ifr-ifr-fuel-car-602-88-memory"], "gap": ""},
     {"n": 7, "en": "Weather requirements: take-off, landing, alternate", "s": "C", "u": ["ifr-departure-takeoff-minima", "ifr-landing-minima-visual-reference", "ifr-alternate-minima"], "gap": ""},
@@ -2648,11 +2648,11 @@
         {
           "n": 11,
           "en": "602.34 Cruising altitudes",
-          "s": "C",
+          "s": "P",
           "u": [
             "law-cruising-altitudes"
           ],
-          "gap": ""
+          "gap": "Low-altitude IFR/VFR schedules and track references covered. Consult the full high-level table and survey/mapping conditions."
         },
         {
           "n": 12,
