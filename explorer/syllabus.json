@@ -2182,7 +2182,7 @@
     {"n": 1, "en": "Publications / charts: requirements and use", "s": "C", "u": ["ref-current-publication-cycle-c01", "ifr-publication-currency-exam-traps", "ifr-ifr-flight-planning-workflow"], "gap": ""},
     {"n": 2, "en": "Preferred routing, factors affecting the flight plan", "s": "P", "u": ["ifr-ifr-flight-planning-workflow"], "gap": "Named in the route checklist only."},
     {"n": 3, "en": "Navigation plan and flight log", "s": "P", "u": ["ifr-ifr-flight-planning-workflow"], "gap": "Leg formulas; no flight-log method."},
-    {"n": 4, "en": "Altitude selection", "s": "P", "u": ["ifr-ifr-route-altitude-terms", "law-cruising-altitudes"], "gap": "Minimum altitudes and VFR cruising levels; IFR level selection not set out."},
+    {"n": 4, "en": "Altitude selection", "s": "P", "u": ["ifr-ifr-route-altitude-terms", "law-cruising-altitudes"], "gap": "Covers IFR minimum-altitude terms and the low-altitude IFR/VFR schedules. High-level IFR selection and RVSM application remain gaps."},
     {"n": 5, "en": "IFR flight in mountainous regions", "s": "C", "u": ["ifr-designated-mountainous-regions"], "gap": ""},
     {"n": 6, "en": "Fuel requirements: aeroplanes, helicopters", "s": "C", "u": ["ifr-ifr-fuel-car-602-88-memory"], "gap": ""},
     {"n": 7, "en": "Weather requirements: take-off, landing, alternate", "s": "C", "u": ["ifr-departure-takeoff-minima", "ifr-landing-minima-visual-reference", "ifr-alternate-minima"], "gap": ""},

@@ -32,8 +32,8 @@
 - Scope: each flight crew member at an altimeter-equipped crew position.
 - Both regions: immediately before takeoff, use departure aerodrome setting or aerodrome elevation if unavailable. Immediately before descent to land, use destination aerodrome setting if obtainable, subject to the holding rule below.
 - Altimeter-setting region en route: nearest station along route. If the nearest stations along route are **>150 NM apart**, use a station near the route. [602.35]
-- Standard-pressure region: set **29.92 inHg / 1013.2 millibars** before reaching planned FL. When holding before landing in this region, set aerodrome pressure immediately before descending below the lowest holding FL. [602.36]
-- Crossing into standard-pressure region: set standard immediately **after** entry. Crossing into altimeter-setting region: set route-station pressure immediately **before** entry, with the same >150 NM station rule. Both directions are subject to authorization by an ATC unit. [602.37]
+- Standard-pressure region: set **29.92 inHg / 1013.2 millibars** before reaching planned FL. When holding before landing at an aerodrome in the standard-pressure region, set its altimeter setting immediately before descending below the lowest holding FL. [602.36]
+- Crossing into standard-pressure region: set standard immediately **after** entry. Crossing into altimeter-setting region: set the route station’s altimeter setting immediately **before** entry, with the same >150 NM station rule. Both directions are subject to authorization by an ATC unit. [602.37]
 
 - Sources: [602.35–.36](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/page-58.html) · [602.37](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.37.html?wbdisable=true).
 
