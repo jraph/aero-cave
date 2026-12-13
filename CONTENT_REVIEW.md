@@ -3,7 +3,7 @@
 ## IATRA baseline mapping — 12 December 2026
 
 - TP 13524, third edition (August 2006), revised October 2014, official TC HTML: https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524. Transport Canada acknowledged; labels abbreviated for study mapping. The guide is a historical syllabus, not current legal authority; 700-series and other potentially changed references need reconciliation.
-- Initial map: 89 C / 98 P / 78 M across 41 groups. Existing equivalent CAR mappings reused provisionally; manual subject mapping conservative. Verify each status against source unit and official guide before release. No essential/depth flags invented. Some candidate IDs not confirmed by existing mappings remain M/P pending review.
+- Initial map: 91 C / 99 P / 75 M across 41 groups. Existing equivalent CAR mappings reused provisionally; manual subject mapping conservative. Verify each status against source unit and official guide before release. No essential/depth flags invented. Four candidate IDs were checked directly against their canonical files and resolved.
 - See [knowledge graph proposal](docs/knowledge-graph-recall.md). Generated Explorer and service worker must be rebuilt and tests run before release; no operational content changed in this baseline.
 
 

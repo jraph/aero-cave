@@ -3469,9 +3469,11 @@
         {
           "n": 1,
           "en": "Safety investigation",
-          "s": "M",
-          "u": [],
-          "gap": "Verify investigation scope.; Candidate unit not confirmed in existing mappings: law-occurrence-reporting-tsb"
+          "s": "P",
+          "u": [
+            "law-tsb-occurrence-reporting-aim-gen-3-3-3-4"
+          ],
+          "gap": "Investigation process and authority need expansion."
         },
         {
           "n": 2,
@@ -3483,9 +3485,11 @@
         {
           "n": 3,
           "en": "Occurrence reporting",
-          "s": "M",
-          "u": [],
-          "gap": "Check reporting thresholds.; Candidate unit not confirmed in existing mappings: law-occurrence-reporting-tsb"
+          "s": "C",
+          "u": [
+            "law-tsb-occurrence-reporting-aim-gen-3-3-3-4"
+          ],
+          "gap": ""
         },
         {
           "n": 4,
@@ -3497,9 +3501,12 @@
         {
           "n": 5,
           "en": "NOTAMs",
-          "s": "M",
-          "u": [],
-          "gap": "Candidate unit not confirmed in existing mappings: nav-notam-header-q-line-en-t-te-et-ligne-q"
+          "s": "C",
+          "u": [
+            "fx-notam-header-q-line-en-t-te-et-ligne-q",
+            "fx-common-notam-codes-codes-notam-courants"
+          ],
+          "gap": ""
         }
       ]
     },
@@ -4583,9 +4590,10 @@
           "en": "V-speeds",
           "s": "P",
           "u": [
+            "me-tkof-speeds-transport-category-distinctions-l4",
             "agk-vref-landing-reference-speed"
           ],
-          "gap": "Full transport speed definitions needed.; Candidate unit not confirmed in existing mappings: me-tkof-speeds-transport-category-distinctions-l4"
+          "gap": "Complete transport-category definitions, VEF/VMO/MMO and performance relationships needed."
         },
         {
           "n": 3,
