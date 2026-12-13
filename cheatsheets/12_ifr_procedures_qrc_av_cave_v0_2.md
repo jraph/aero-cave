@@ -240,9 +240,8 @@
 #### Unusual attitude — nose high
 <!-- id: proc-unusual-attitude-nose-high | concepts: emg-ua | level: IR -->
 
-- `P:` recognize reliable instruments→power as required/reduce if near stall? aircraft-specific→lower pitch/AoA→level wings→recover to assigned attitude/altitude smoothly.
-- Generic training memory: add power as appropriate, lower nose, level wings; avoid stall/yaw.
-- `T:` exact sequence varies with aircraft/attitude; POH/instructor method wins.
+- `P:` Small-aeroplane instrument training (TC Flight Training Manual, 4th ed., 2004, pp. 161–162): confirm attitude with reliable instruments → increase power as appropriate while lowering nose to prevent stall → level wings with coordinated controls → recover smoothly; cross-check for secondary upset.
+- `T:` training example, not a universal upset/stall recovery procedure; follow aircraft AFM/POH and instructor-approved technique. If stalled, use the applicable stall recovery procedure; do not infer a generic power reduction from proximity to stall.
 ***
 #### Unusual attitude — nose low
 <!-- id: proc-unusual-attitude-nose-low | concepts: emg-ua | level: IR -->
@@ -294,7 +293,7 @@
 #### Pebble
 <!-- id: proc-pebble | concepts: ifr | kind: pebble | level: IR -->
 
-- preflight `legal-equipped-current-fuel-performance-options` | clearance `CRAFT+` | dep brief `RWY-PATH-ALT-FREQ-GRAD-THREATS-FAIL` | gate source/course/alt/freq/squawk | hold `F-D-C-L-A-E` | approach `PROC-NAV-ALT-MIN-MAP-MISSED-RWY-THREATS` | before FAF source-mode-alt-min-missed | stable guide `1000 IMC/500 VMC` | NPA CDFA but never below MDA | missed `POWER-ATT-CONFIG-TRACK-NAV-TALK` | lost comm `7600 + AVEF + highest AME` | partial panel reliable instruments + ATC help | icing exit now | unable early.
+- preflight `legal-equipped-current-fuel-performance-options` | clearance `CRAFT+` | dep brief `RWY-PATH-ALT-FREQ-GRAD-THREATS-FAIL` | gate source/course/alt/freq/squawk | hold `F-D-C-L-A-E` | approach `PROC-NAV-ALT-MIN-MAP-MISSED-RWY-THREATS` | before FAF source-mode-alt-min-missed | stable guide `1000 IMC/500 VMC` | NPA CDFA but never below MDA | missed `POWER-ATT-CONFIG-TRACK-NAV-TALK` | lost comm `7600 + AVEF + highest AME` | partial panel reliable instruments + ATC help | nose-high training: appropriate power increase + lower nose together → coordinated wings level; aircraft procedure wins | icing exit now | unable early.
 
 ***
 #### Sources & review status
