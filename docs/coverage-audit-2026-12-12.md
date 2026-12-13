@@ -118,3 +118,31 @@ Uncited does not mean irrelevant or redundant. Plate-specific notes may support 
 - Prioritize mappings for %MAC (formula already exists, definitions and chart still missing), high-level airspace, ETP/SGR, transport performance, CRM and turbine systems. Verify IATRA outline and item grouping against both official languages. Preserve guide-specific numbering and mark provenance.
 - Check old air-law/fatigue numbering against current CAR before adding rules. Link modern subject coverage as partial with explicit historic scope, not as proof of old section equivalence.
 - Rebuild generated index and run tests before merge; audit reports are generated, not a second knowledge store.
+
+## Second mapping pass — 13 December 2026
+
+Reviewed the 27 P/M items returned by exact-label and explicit-section candidate scan; selected 19 item mapping revisions, including 3 upgrades to C. Rejected mere co-occurrences (including historical/current CAR number collisions), and retained applicable gaps. The candidate scan is not exhaustive semantic retrieval. English TP 13524 official HTML outline checked against the draft: all nine subject areas and chart expectations represented; exact French labels and current-law validation still pending. Source: Transport Canada, TP 13524, third edition, revised October 2014, https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524 .
+
+| Item | Topic | Status | Added IDs | Gap |
+|---|---|---|---|---|
+| tp12880/LOPS/23 | 602.26 Parachute descents | M→C | `law-special-flight-operations-603` | — |
+| tp12881/LOPS/25 | 602.26 Parachute descents | M→C | `law-special-flight-operations-603` | — |
+| tp12881/TAER/5 | Wingtip vortices | P→C | `agk-wing-design-devices-control-balance`, `agk-aerodynamics-lift-drag-equilibrium` | — |
+| tp12880/LLIC/2 | 401.03 Requirement to hold a permit, licence or rating | P→P | `ifr-air-law-ifr-privileges` | Licence/rating and validity stack covered; complete 401.03 applicability and foreign licence validation need review. |
+| tp691/LIC/2 | 401.03 Requirement to hold a permit, licence or rating | P→P | `law-licence-validity-stack` | Licence/rating validity stack covered; full 401.03 applicability and foreign licence validation need review. |
+| tp12881/L604/25 | 604.143 Crew qualifications and training | P→P | `law-acft-type-ratings-hp-two-crew-iatra-ppc-oct-2026` | Crew qualifications and checks covered in seat/type context; complete 604.143 training and exceptions need review. |
+| tp13524/L604/26 | 604.143 Qualifications and training | P→P | `law-acft-type-ratings-hp-two-crew-iatra-ppc-oct-2026` | Crew qualifications and checks covered in seat/type context; complete 604.143 training and exceptions need review. |
+| tp12881/L703/25 | 703.88 Crew qualifications | P→P | `q17-recency-clocks-horloges-de-r-cence` | Crew qualifications and 90-day recency covered; complete 703.88 conditions and alternatives need review. |
+| tp219/ME9/1 | Steep turns | P→P | `agk-load-factor-accelerated-stall` | General steep-turn handling and load-factor theory present; multi-engine-specific flight-test criteria need coverage. |
+| tp691/IFR/1 | 602.121 General requirements | P→P | `law-ifr-general` | General IFR prerequisites present; full CAR 602.121 scope and exceptions require review. |
+| tp691/IFR/2 | 602.122 Alternate aerodrome requirements | P→P | `law-ifr-general` | Alternate-rule framework present; complete applicability and no-alternate conditions need review. |
+| tp691/ADR/2 | 602.97 VFR and IFR operations at uncontrolled aerodromes in an MF area | P→P | `law-aerodrome-mf-operations` | MF/ATF distinction and governing section range present; mandatory reports need expansion. |
+| tp691/ADR/3 | 602.104 IFR reporting when approaching / landing at an uncontrolled aerodrome | P→P | `law-aerodrome-mf-operations` | MF reporting framework present; required IFR report points and times need expansion. |
+| tp13524/LADR/4 | 602.104 IFR reports at uncontrolled aerodromes | P→P | `law-aerodrome-mf-operations` | MF reporting framework present; required IFR report points and times need expansion. |
+| tp691/WXF/4 | Temperature | P→P | `calc-temperature` | Temperature unit conversions present; use TP 12881 meteorology map for remaining temperature topics. |
+| tp12880/LGEN/1 | 101.01 Interpretation (definitions) | P→P | `ifr-approach-types` | Selected CAR definitions including approach categories; not complete section. |
+| tp12881/LGEN/1 | 101.01 Interpretation (definitions) | P→P | `ifr-approach-types` | Selected CAR definitions including approach categories; not complete section. |
+| tp13524/LGEN/1 | 101.01 Definitions | P→P | `ifr-approach-types` | Selected CAR definitions including approach categories; not complete section. |
+| tp691/LIC/1 | 101.01 Interpretation (definitions) | P→P | `ifr-approach-types`, `law-night-definition` | Selected CAR definitions including approach categories; not complete section. |
+
+Revised totals: 1015 C / 670 P / 425 M. The first-pass table above is retained as historical evidence. CI workflow proposed for actual source build, tests and generated artifact; status must be checked, not presumed.

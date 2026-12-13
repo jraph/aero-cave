@@ -1,5 +1,11 @@
 # Content review
 
+## Second mapping pass and hosted validation — 13 December 2026
+
+- 19 additional mapping revisions, including 3 upgrades; 85 revisions across two passes. Totals: 1015 C / 670 P / 425 M. No new aviation statements. See [coverage audit](docs/coverage-audit-2026-12-12.md).
+- Added read-only GitHub-hosted validation workflow: rebuild, audit, Python and Node tests, artifacts, and stale committed Explorer gate. Workflow execution must be confirmed separately.
+
+
 ## Cross-guide coverage audit — 12 December 2026
 
 - Full structural inventory: 2110 items, 615 live units, zero unresolved references at baseline. 66 manually selected mappings corrected using existing unit text; no new aviation facts. Counts and exact item-level changes: [coverage audit](docs/coverage-audit-2026-12-12.md).

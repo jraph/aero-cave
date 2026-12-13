@@ -1,0 +1,48 @@
+name: Explorer validation
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'feat/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: explorer-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild Explorer
+        run: python3 explorer/build_explorer.py
+      - name: Structural and coverage audits
+        run: |
+          python3 explorer/build_explorer.py --audit
+          python3 explorer/audit_coverage.py
+          python3 explorer/audit_coverage.py --json > coverage-audit.json
+      - name: Python graph tests
+        run: python3 -m unittest discover -s tests -p 'test_coverage_audit.py'
+      - name: Node Explorer and offline tests
+        run: node --test tests/*.cjs
+      - name: Publish generated files and audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: explorer-validation-${{ github.sha }}
+          path: |
+            index.html
+            coverage-audit.json
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Require committed Explorer to match source
+        run: git diff --exit-code -- index.html
