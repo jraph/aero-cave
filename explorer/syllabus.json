@@ -3354,19 +3354,19 @@
           "en": "700.21 Reserve",
           "s": "P",
           "u": [
-            "law-700-delayed-reporting-standby-controlled-rest",
-            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
+            "law-700-reserve"
           ],
-          "gap": "Historical 700.21; current reserve rules are 700.70 (not standby under .71); existing notes only partial; full reserve timing, rest and augmented rules missing."
+          "gap": "Historical 700.21; current Division III 700.70 reserve rules mapped, not standby .71. Historical equivalence and other operator regimes remain open."
         },
         {
           "n": 8,
           "en": "700.22 Long-range flights",
           "s": "P",
           "u": [
-            "law-700-work-time-free-long-range"
+            "law-700-work-time-free-long-range",
+            "law-700-augmented-crew"
           ],
-          "gap": "Historical 700.22; current 700.61/.62 mapped; augmented crew/rest facilities under 700.60 and other operator-specific limits not fully covered."
+          "gap": "Historical 700.22; current Division III 700.60–.62 subject mapped; historical equivalence and other operator regimes remain open."
         },
         {
           "n": 9,
