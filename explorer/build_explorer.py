@@ -90,6 +90,85 @@ def parse_match(entry):
     return None, re.compile(entry, re.I)
 
 
+def validate_structure(concepts, sections, guides):
+    """Mechanically check editorial contracts; not a claim of aviation correctness."""
+    errors = []
+    graph = {c["id"]: c["broader"] for c in concepts}
+    active, done = set(), set()
+
+    def visit(node):
+        if node in active:
+            errors.append(f"broader cycle involving {node}")
+            return
+        if node in done or node not in graph:
+            return
+        active.add(node)
+        for parent in graph[node]:
+            visit(parent)
+        active.remove(node)
+        done.add(node)
+
+    for node in graph:
+        visit(node)
+    # Explicit legacy exceptions pending canonical migration; do not permit new exceptions.
+    legacy_no_pebble = {"kb/met/go-no-go-weather-decisions.md", "kb/met/recall.md"}
+    legacy_context_file = ("kb/ifr/recall.md", "ifr")
+    files, homes = {}, {}
+    for unit in sections:
+        if "f" in unit:
+            files.setdefault(unit["f"], []).append(unit)
+    for path, units in files.items():
+        concept = units[0]["c"][0]
+        if (path, concept) != legacy_context_file:
+            if concept in homes and homes[concept] != path:
+                errors.append(f"{concept}: multiple canonical files")
+            homes[concept] = path
+        pebbles = [u for u in units if u["h"] == "Pebble" or u["kd"] == "pebble"]
+        if not pebbles and path in legacy_no_pebble:
+            continue
+        if len(pebbles) != 1 or pebbles[0] is not units[-1] or pebbles[0]["kd"] != "pebble" or pebbles[0]["h"] != "Pebble":
+            errors.append(f"{path}: exactly one final Pebble required")
+    for guide in guides:
+        groups = set()
+        for group in guide["groups"]:
+            code = group["code"]
+            if code in groups:
+                errors.append(f"{guide['id']}: duplicate group {code}")
+            groups.add(code)
+            items = set()
+            for item in group["items"]:
+                key = f"{guide['id']}/{code}/{item.get('n')}"
+                n = item.get("n")
+                if type(n) is not int or n < 1:
+                    errors.append(f"{key}: invalid item number")
+                elif n in items:
+                    errors.append(f"{key}: duplicate item number")
+                else:
+                    items.add(n)
+                status, refs, gap = item.get("s"), item.get("u"), item.get("gap")
+                if status not in ("C", "P", "M"):
+                    errors.append(f"{key}: invalid status")
+                if not isinstance(item.get("en"), str) or not item["en"].strip():
+                    errors.append(f"{key}: item label required")
+                if not isinstance(refs, list) or any(not isinstance(u, str) or not u for u in refs):
+                    errors.append(f"{key}: unit references must be a list of IDs")
+                    continue
+                if len(set(refs)) != len(refs):
+                    errors.append(f"{key}: duplicate unit reference")
+                if not isinstance(gap, str):
+                    errors.append(f"{key}: gap must be text")
+                    continue
+                if status in ("C", "P") and not refs:
+                    errors.append(f"{key}: C/P needs references")
+                if status == "M" and refs:
+                    errors.append(f"{key}: M cannot cite units")
+                if status == "P" and not gap.strip():
+                    errors.append(f"{key}: P needs gap")
+                if status == "C" and gap.strip():
+                    errors.append(f"{key}: C cannot have gap")
+    return errors
+
+
 def build():
     ont = json.loads(ONT.read_text(encoding="utf-8"))
     concepts = ont["concepts"]
@@ -151,6 +230,8 @@ def build():
                 continue
             concept, fa = hm.group(1), attrs(hm.group(2))
             entry["files"][rel] = title
+            if not any(anchor is not None for _, anchor, _ in secs):
+                errors.append(f"{rel}: concept file has no units")
             for head, anchor, body in secs:
                 if anchor is None:
                     continue
@@ -233,6 +314,9 @@ def build():
     if errors:
         sys.exit("ontology errors:\n  " + "\n  ".join(errors))
     syl = json.loads(SYL.read_text(encoding="utf-8"))
+    errors.extend(validate_structure(concepts, sections, syl["guides"]))
+    if errors:
+        sys.exit("structural errors:\n  " + "\n  ".join(errors))
     gids = [g["id"] for g in syl["guides"]]
     if len(gids) != len(set(gids)):
         errors.append("duplicate guide id")
@@ -251,12 +335,6 @@ def build():
             if grp.get("concept") not in idset:
                 errors.append(f"{g['id']} {grp['code']}: group needs a known concept")
             for it in grp["items"]:
-                if it["s"] not in "CPME":
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: bad status")
-                if it["s"] in "CP" and not it["u"]:
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: C/P needs a unit")
-                if it["s"] == "P" and not it["gap"]:
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: P needs a gap note")
                 for u in it["u"]:
                     if u in retired:
                         errors.append(f"{g['id']} {grp['code']} {it['n']}: cites retired unit {u} (now {retired[u]})")

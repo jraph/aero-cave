@@ -31,7 +31,7 @@ test('guide items point at existing stable unit IDs; ID comments never leak into
   for (const c of data.cards.filter(c => c.kb)) for (const f of Object.keys(c.files)) { const us = data.sections.filter(x => x.f === f), n = us.filter(x => x.h === 'Pebble').length; assert.ok(n <= 1, f + ': at most one Pebble'); if (n) assert.equal(us[us.length - 1].h, 'Pebble', f + ': Pebble last'); }
   for (const s of data.sections) assert.equal(s.md.includes('<!-- id:'), false, s.id);
   for (const g of data.guides) for (const grp of g.groups) for (const it of grp.items) {
-    assert.ok('CPME'.includes(it.s)); for (const u of it.u) assert.ok(units.has(u), `${grp.code} ${it.n} → ${u}`);
+    assert.ok(['C', 'P', 'M'].includes(it.s)); for (const u of it.u) assert.ok(units.has(u), `${grp.code} ${it.n} → ${u}`);
     if (it.s === 'C' || it.s === 'P') assert.ok(it.u.length, `${grp.code} ${it.n}`);
   }
 });
