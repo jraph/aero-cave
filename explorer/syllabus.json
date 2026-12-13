@@ -70,7 +70,7 @@
   ]},
   {"code": "S10", "concept": "law-atc", "section": "PSTAR", "section_fr": "PSTAR", "en": "Clearances and instructions", "fr": "Autorisations et instructions", "items": [
     {"n": 1, "en": "Compliance with clearances", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": ""},
-    {"n": 2, "en": "Refusing an unacceptable clearance", "s": "P", "u": ["law-atc-clearances-instructions"], "gap": "Not checked line by line."},
+    {"n": 2, "en": "Refusing an unacceptable clearance", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": ""},
     {"n": 3, "en": "Separation responsibility", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class"], "gap": ""}
   ]},
   {"code": "S11", "concept": "law-oprules", "section": "PSTAR", "section_fr": "PSTAR", "en": "Aircraft operations", "fr": "Utilisation des aéronefs", "items": [
@@ -2166,7 +2166,7 @@
   {"code": "ATS", "concept": "law-atc", "section": "", "section_fr": "", "en": "Air traffic services", "fr": "Services de la circulation aérienne", "items": [
     {"n": 1, "en": "ATC and advisory services", "s": "P", "u": ["ifr-controlled-uncontrolled-ifr"], "gap": "Controlled vs uncontrolled contrast only."},
     {"n": 2, "en": "FSS / FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic"], "gap": "Briefing, FIC locations and limited roles covered; FSS vs FIC service distinctions incomplete."},
-    {"n": 3, "en": "Clearances and instructions", "s": "C", "u": ["ifr-clearance-readback"], "gap": ""},
+    {"n": 3, "en": "Clearances and instructions", "s": "C", "u": ["law-atc-clearances-instructions", "ifr-clearance-readback"], "gap": ""},
     {"n": 4, "en": "Communication procedures: departure / en route / arrival", "s": "P", "u": ["ifr-clearance-readback", "ifr-enroute-position-reports-atc"], "gap": "No phraseology or frequency-change procedures."},
     {"n": 5, "en": "Radar services: departure / en route / arrival", "s": "C", "u": ["law-radar-service-vectors-rac-1-5", "ifr-sid-radar-non-radar-departures", "ifr-radar-vectors-to-final-rac-9-7"], "gap": ""},
     {"n": 6, "en": "Transponder operation", "s": "C", "u": ["law-transponder-ssr-psr-ads-b-com-7-8"], "gap": ""},

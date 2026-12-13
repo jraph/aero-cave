@@ -8,15 +8,19 @@
 <!-- id: law-radio-transponder | from: 01 | level: PPL CPL -->
 
 - XPDR codes: see `law-transponder-ssr-psr-ads-b-com-7-8`.
-- Call: who-called | who-you-are | where | what-want. Readback: clearance/runway/hold-short/alt/hdg/squawk.
+- Call: who-called | who-you-are | where | what-want. Readback rules → `law-atc-clearances-instructions`.
 - `T:` “roger”≠cleared. listen before transmit. aviate before radio.
 ***
 #### ATC clearances / instructions
 <!-- id: law-atc-clearances-instructions | from: 04 | level: PPL CPL IR -->
 
-- Comply with ATC clearances/instructions received and accepted, except emergency authority or amended clearance. `[CAR 602.31]`
-- If unable/unsafe: advise ATC immediately; do not silently improvise.
-- `T:` clearance ≠ information; “roger” does not mean approval to deviate.
+- `R` PIC: comply with ATC instructions directed to and received by the PIC and acknowledge them to the appropriate ATC unit. Comply with clearances received and accepted. [602.31(1)(a)–(b), (3)]
+- `R` Clearance text → read back to ATC. VFR: when ATC requests. IFR: required unless received on the ground before departing a controlled aerodrome with a SID specified in the CAP, or acknowledged electronically. Read it back if ATC requests, including in either IFR exception. [602.31(1)(b), (2)]
+- `R` Read back to the appropriate ATS unit: directed and received runway hold-short instructions, and ATS-provided runway in use or assigned runway, altimeter setting or transponder code received outside ATIS. Readback may be omitted for non-oral instructions or information acknowledged electronically. On initial contact, give ATS the identifier of any ATIS message from which information was received. [602.31(1)(c)–(d), (2.1)]
+- `R` Deviation allowed only as needed for a collision-avoidance manoeuvre under an ACAS resolution advisory or in response to a TAWS or ground proximity warning system (GPWS) alert. Advise the appropriate ATC unit as soon as possible after starting the manoeuvre. Immediately after it ends, comply with the last clearance received and accepted or instruction received and acknowledged. [602.31(3)–(4)]
+- `P` Unacceptable clearance → decline and state intentions. If unable after accepting, take any immediate action needed for safety and advise ATC as soon as possible. Obtain an amended clearance when needed. “Roger” acknowledges reception. [PSTAR TP 11919 §10](https://tc.canada.ca/en/aviation/publications/student-pilot-permit-private-pilot-licence-foreign-military-applicants-aviation-regulations-tp-11919)
+
+- Sources: [CAR 602.31](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.31.html) · [SOR/2025-226, ss. 5 and 26(2)](https://gazette.gc.ca/rp-pr/p2/2025/2025-11-19/html/sor-dors226-eng.html).
 ***
 #### ATS surveillance / wake / RVSM
 <!-- id: law-ats-surveillance-wake-rvsm | from: 04 | level: CPL -->
@@ -159,7 +163,9 @@
 <!-- id: law-atc-radio-transponder-pebble | level: PPL CPL IR -->
 
 - XPDR `1200 ≤12,500 | 1400 >12,500 | IFR high 2000 unless assigned | 7600 comm | 7700 emergency | 7500 unlawful | IDENT only on request`
-- ATC CAR 602.31 `comply with clearances/instructions received and accepted, except emergency authority or amended clearance | unable → advise immediately | “roger” ≠ cleared`
+- ATC CAR 602.31 `directed + received instruction → comply + acknowledge | received + accepted clearance → comply | IFR clearance text readback, ground CAP SID/electronic exceptions unless ATC requests | VFR clearance text on request`
+- ATS READBACK `directed runway hold-short + non-ATIS runway in use/assigned runway, altimeter setting, XPDR code | non-oral + electronic acknowledgment → readback exception | ATIS identifier on initial contact`
+- DEVIATION CAR 602.31 `only as needed for ACAS RA / TAWS / GPWS manoeuvre | advise ATC ASAP after starting | on completion immediately resume last accepted clearance or acknowledged instruction`
 - LIGHTS `in flight: steady green = LDG clearance / flashing green = return for landing / steady red = give way, circle / flashing red = unsafe, no landing | ground: steady green = TKOF / flashing green = taxi / steady red = STOP / flashing red = taxi clear / flashing white = return to start`
 - ATS / WAKE `surveillance 5 NM standard / 3 NM authorized terminal | 1,000 ft below FL290; RVSM FL290–FL410 1,000 ft approved ACFT | wake S→S/H/M/L 4/6/7/8 NM · H→H/M/L 4/5/6 · M→L 4 | H ahead: 2 min same threshold, 3 min intersection`
 - RADAR `IFR vectors: ATC owns terrain until vectors end · approach clearance = own nav | VFR keeps terrain | identified → no compulsory reports | SSR 1030/1090 needs XPDR · PSR sees all`

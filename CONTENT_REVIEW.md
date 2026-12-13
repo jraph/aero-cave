@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 5 — 13 December 2026
+
+- [ATC instructions, clearances and readbacks](docs/m2-batch5-atc-compliance.md). Corrected the canonical CAR 602.31 note and Pebble against the bilingual in-force text, including the 2026 readback amendment. Checked the four direct assessments and their backlinks.
+
 ## M2 batch 4 — 13 December 2026
 
 - [Cruising altitudes and altimeter settings](docs/m2-batch4-cruise-altimetry.md). Reviewed CAR 602.34–.37 in English and French and recorded separate PPAER and CPAER dispositions.

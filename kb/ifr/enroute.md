@@ -8,7 +8,7 @@
 <!-- id: ifr-clearance-readback | from: 09, 10 | also: law-atc -->
 
 - Clearance contents (`M:` `CRAFT-ish`): clearance limit, route, altitude, departure/restrictions, frequency, squawk/transponder, plus void/release/hold-for-release if issued.
-- `P:` read back clearance limit/route/altitude/restrictions/squawk/hold-short/runway.
+- `P:` Read back IFR clearance text as required by CAR 602.31. For ground CAP SID and electronic acknowledgment exceptions, runway hold-short and other ATS readbacks, see `law-atc-clearances-instructions`.
 - `T:` clearance ≠ takeoff clearance. “climb/maintain” ≠ terrain clearance on visual/VFR restriction if you accepted separation duties.
 - `T:` “cleared for the approach” authorizes IAP but not visual descent below minima; “cleared to airport” may be clearance limit, not landing clearance.
 ***
