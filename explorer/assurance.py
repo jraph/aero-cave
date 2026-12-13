@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Read-only M1 assurance inventory; never infer truth or applicability."""
+import argparse
+import hashlib
+import json
+import re
+from datetime import date
+from pathlib import Path
+from build_explorer import build
+
+REGISTRY = Path(__file__).with_name("assurance-pilot.json")
+STATUSES = {"unreviewed", "needs_review", "verified_within_scope", "disputed", "incorrect"}
+FACETS = {"jurisdiction", "operator", "flight_rules", "aircraft", "phase", "conditions", "crew", "effective_period"}
+def digest(unit):
+    # Semantic review binds both heading and Markdown body, not generated HTML.
+    return hashlib.sha256((unit["h"] + "\n" + unit["md"]).encode("utf-8")).hexdigest()
+
+def report(data, registry):
+    if registry.get("schema") != 1:
+        raise ValueError("unsupported assurance schema")
+    units = {s["u"]: s for s in data["sections"]}
+    sources = registry["sources"]
+    versions = {}
+    for key, source in sources.items():
+        if not source.get("issuer") or not source.get("locator"):
+            raise ValueError(f"{key}: issuer and locator required")
+        ids = [v["id"] for v in source["versions"]]
+        if len(ids) != len(set(ids)) or any(not x for x in ids):
+            raise ValueError(f"{key}: invalid version IDs")
+        versions[key] = set(ids)
+    assessed = {}
+    for g in data["guides"]:
+        for grp in g["groups"]:
+            for it in grp["items"]:
+                for u in it["u"]:
+                    assessed.setdefault(u, set()).add(f"{g['id']}/{grp['code']}/{it['n']}")
+    rows, seen = [], set()
+    for record in registry["units"]:
+        u = record["unit"]
+        if u not in units or u in seen:
+            raise ValueError(f"{u}: missing or duplicate pilot unit")
+        seen.add(u)
+        status = record["status"]
+        if status not in STATUSES:
+            raise ValueError(f"{u}: invalid status")
+        scope = record.get("scope", {})
+        if not scope or not set(scope) <= FACETS or any(not isinstance(v, str) or not v.strip() for v in scope.values()):
+            raise ValueError(f"{u}: explicit scope required")
+        refs = record["sources"]
+        if not refs:
+            raise ValueError(f"{u}: source candidates required")
+        for ref in refs:
+            key, version = ref["id"], ref["version"]
+            if key not in versions or (version is not None and version not in versions[key]):
+                raise ValueError(f"{u}: unknown source/version")
+        candidates = record["downstream_candidates"]
+        if u in candidates or len(candidates) != len(set(candidates)) or any(x not in units for x in candidates):
+            raise ValueError(f"{u}: invalid downstream candidate")
+        current = digest(units[u])
+        effective = status
+        review = record.get("review")
+        if status == "verified_within_scope":
+            if not review or any(not review.get(k) for k in ("date", "digest", "evidence", "reviewer", "scope")):
+                raise ValueError(f"{u}: verified status needs dated, scoped evidence and reviewer")
+            date.fromisoformat(review["date"])
+            if not re.fullmatch(r"[0-9a-f]{64}", review["digest"]):
+                raise ValueError(f"{u}: invalid reviewed digest")
+            if any(ref["version"] is None for ref in refs):
+                raise ValueError(f"{u}: verified status needs identified source versions")
+            if review["digest"] != current:
+                effective = "needs_review"
+        rows.append({"unit":u, "status":status, "effective_status":effective,
+                     "content_sha256":current, "scope":scope, "sources":refs,
+                     "questions":record.get("questions", []), "review":review,
+                     "applicability":"unknown_without_context",
+                     "downstream_candidates":sorted(candidates),
+                     "assessed_by":sorted(assessed.get(u, set())),
+                     "candidate_assessed_by":sorted({i for c in candidates for i in assessed.get(c, set())})})
+    return sorted(rows, key=lambda row: row["unit"])
+
+def impact(rows, source, version=None):
+    """Potential impacts only: source references and editorial candidate links."""
+    return [row for row in rows if any(ref["id"] == source and
+            (version is None or ref["version"] in (None, version)) for ref in row["sources"])]
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", help="source identity to inspect for potential impacts")
+    parser.add_argument("--version", help="source version; unknown references remain candidates")
+    args = parser.parse_args()
+    registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    _, data, _ = build()
+    rows = report(data, registry)
+    if args.version and not args.source:
+        parser.error("--version requires --source")
+    if args.source:
+        if args.source not in registry["sources"]:
+            parser.error("unknown source identity")
+        rows = impact(rows, args.source, args.version)
+    print(json.dumps({"schema":1, "mode":"potential-impact" if args.source else "inventory",
+                      "units":rows}, ensure_ascii=False, indent=2, sort_keys=True))
+
+if __name__ == "__main__":
+    main()

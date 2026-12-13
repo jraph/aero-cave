@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "sources": {
+    "car-605-31": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 605.31",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.31.html",
+      "versions": []
+    },
+    "car-605-32": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 605.32",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.32.html",
+      "versions": []
+    },
+    "car-602-126": {
+      "issuer": "Government of Canada",
+      "locator": "CAR 602.126",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.126.html",
+      "versions": []
+    },
+    "tc-aim": {
+      "issuer": "Transport Canada",
+      "locator": "COM 4.5.1–4.5.2; RAC 3.14.1",
+      "url": "https://tc.canada.ca/en/aviation/publications/transport-canada-aeronautical-information-manual-tc-aim-tp-14371",
+      "versions": [
+        {
+          "id": "2026-1",
+          "label": "TC AIM 2026-1 (edition cited in existing VOR note; not reverified)"
+        }
+      ]
+    },
+    "faa-aim": {
+      "issuer": "FAA",
+      "locator": "AIM 1-1-4",
+      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+      "versions": []
+    },
+    "cap-gen": {
+      "issuer": "NAV CANADA",
+      "locator": "CAP GEN, alternate/takeoff minima",
+      "url": "https://www.navcanada.ca/en/aeronautical-information/operational-guides.aspx",
+      "versions": []
+    },
+    "pa30-handbook": {
+      "issuer": "Aircraft Publications / Piper (as cited in existing card)",
+      "locator": "PA-30 POH/AFM Section 2 and applicable supplements",
+      "url": null,
+      "versions": [
+        {
+          "id": "section2-rev1-1996-12-31",
+          "label": "Second issue, Section 2 rev. 1 (1996-12-31), as cited in card; applicability unconfirmed"
+        }
+      ]
+    }
+  },
+  "units": [
+    {
+      "unit": "law-oxygen-oxyg-ne-car-605-31-32",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "car-605-31",
+          "version": null
+        },
+        {
+          "id": "car-605-32",
+          "version": null
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "aircraft": "Conditional: pressurization and mask equipment",
+        "conditions": "Cabin pressure altitude, duration, crew/passenger category, service type"
+      },
+      "questions": [
+        "Verify exact inclusivity, duration, supply versus use, mask equipment and operator applicability against current sections and both languages."
+      ],
+      "downstream_candidates": [
+        "law-oxygen-requirements-pebble"
+      ]
+    },
+    {
+      "unit": "ifr-navigation-aid-checks",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "tc-aim",
+          "version": "2026-1"
+        },
+        {
+          "id": "faa-aim",
+          "version": null
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Mixed Canada / United States; must separate claim scope",
+        "flight_rules": "IFR receiver-check context",
+        "conditions": "Check method and equipment"
+      },
+      "questions": [
+        "Confirm current Canadian versus US authority, tolerance, modality, and scope; check whether recall preserves distinction."
+      ],
+      "downstream_candidates": [
+        "ifr-navaid-checks-pebble"
+      ]
+    },
+    {
+      "unit": "ifr-alternate-minima",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "tc-aim",
+          "version": null
+        },
+        {
+          "id": "cap-gen",
+          "version": null
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "flight_rules": "IFR",
+        "conditions": "Usable approach class, runway suitability, equipment and forecast"
+      },
+      "questions": [
+        "Canonical unit explicitly flags LNAV/VNAV row as unverified; Pebble omits uncertainty. Resolve against current primary sources and preserve qualification until resolved."
+      ],
+      "downstream_candidates": [
+        "ifr-alternate-minima-pebble"
+      ]
+    },
+    {
+      "unit": "ifr-departure-takeoff-minima",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "car-602-126",
+          "version": null
+        },
+        {
+          "id": "cap-gen",
+          "version": null
+        }
+      ],
+      "scope": {
+        "jurisdiction": "Canada",
+        "flight_rules": "IFR",
+        "phase": "Takeoff",
+        "operator": "Conditional: authorization and applicable operation",
+        "conditions": "RVR and visibility reports"
+      },
+      "questions": [
+        "Verify statutory precedence and exceptions against exact current wording; compare the linked trap for ambiguity."
+      ],
+      "downstream_candidates": [
+        "ifr-takeoff-visibility-rvr-trap",
+        "ifr-departure-pebble"
+      ]
+    },
+    {
+      "unit": "pa30-speeds",
+      "status": "needs_review",
+      "sources": [
+        {
+          "id": "pa30-handbook",
+          "version": "section2-rev1-1996-12-31"
+        }
+      ],
+      "scope": {
+        "aircraft": "PA-30; actual serial/configuration unknown",
+        "conditions": "AFM revision, modifications, supplements, placards, weight and speed units"
+      },
+      "questions": [
+        "Confirm exact aircraft AFM, revision, supplements and configuration before applying limitations; verify CAS/IAS and mph/kt."
+      ],
+      "downstream_candidates": [
+        "pa30-pebble"
+      ]
+    }
+  ]
+}
