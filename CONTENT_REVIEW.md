@@ -10,6 +10,10 @@
 - See [batch 2 review](docs/m2-batch2-review.md) for source scope, fixture limitations, residual verification and structural exceptions.
 - Rebuilt and checked the Explorer; local structural, coverage, provenance, Python and Node.js checks passed. Browser smoke test verified offline loading and the new cache version. The rate-one bank note now identifies the approximate conversion constant; rounded examples are unchanged. See the batch review for hosted checks and open verification.
 
+## M2 fatigue applicability follow-up — 13 December 2026
+
+- [Rest-facility and applicability evidence](docs/m2-fatigue-rest-facility-scope.md). Verified CAR 700.01 rest-facility definitions and Division III/IV scope in the pinned English and French XML. Recorded two differences between the CAR text and AC/CI 700-047 issue 05. Historical equivalence, Standards, exemptions and operator-specific applicability remain open under #18.
+
 ## M2 source and mapping review — 13 December 2026
 
 - [Batch 1 evidence and dispositions](docs/m2-review-2026-12-13.md): 17 baseline uncited knowledge units reviewed, 11 linked, six retained without forced links; two exact duplicate candidates adjudicated. Eighteen guide items revised; two historical IATRA fatigue topics moved M→P. Added scoped CAR 700.29/.61/.62 knowledge, corrected nose-high training flow, publication cycles and PFAF terminology. Full semantic review and outstanding source verification remain open. Expected totals 616 live units / 2,110 items (1,015 C / 672 P / 423 M); hosted rebuild and release gate pending.
