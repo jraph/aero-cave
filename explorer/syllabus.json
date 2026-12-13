@@ -2229,15 +2229,15 @@
     {"n": 6, "en": "Initial approach / procedure turn", "s": "P", "u": ["plate-initial-intermediate-segment"], "gap": "Segment altitudes and stepdowns; procedure turn absent."},
     {"n": 7, "en": "Straight-in approach (No PT)", "s": "C", "u": ["ifr-straight-in-no-pt-rac-9-15"], "gap": ""},
     {"n": 8, "en": "Straight-in minima", "s": "C", "u": ["plate-straight-in-vs-circling", "ifr-cap-definitions-minima"], "gap": ""},
-    {"n": 9, "en": "Final approach", "s": "C", "u": ["proc-before-faf-fawp-gate", "plate-profile-view", "proc-final-approach-callouts-single-pilot"], "gap": ""},
+    {"n": 9, "en": "Final approach", "s": "C", "u": ["proc-before-faf-fawp-gate", "plate-profile-view", "proc-final-approach-callouts-single-pilot", "plate-faf-fap", "plate-timing"], "gap": ""},
     {"n": 10, "en": "Precision approach: ILS, PAR", "s": "P", "u": ["ifr-approach-types", "ifr-ils-loc-vor-ndb-dme"], "gap": "ILS covered; PAR absent."},
     {"n": 11, "en": "Non-precision approach: NDB, VOR, DME, LOC, RNAV/GNSS", "s": "C", "u": ["ifr-approach-types", "ifr-ils-loc-vor-ndb-dme", "ifr-rnav-gnss", "ifr-rnav-minima-lines"], "gap": ""},
     {"n": 12, "en": "Stabilized constant descent angle approach", "s": "P", "u": ["ifr-approach-types", "plate-profile-view"], "gap": "Definition and MDA trap; no technique."},
     {"n": 13, "en": "Visual / contact approach", "s": "C", "u": ["ifr-ifr-in-vmc-vfr-restriction"], "gap": ""},
     {"n": 14, "en": "Circling approach", "s": "C", "u": ["ifr-circling"], "gap": ""},
-    {"n": 15, "en": "Missed approach", "s": "C", "u": ["ifr-missed-approach"], "gap": ""},
+    {"n": 15, "en": "Missed approach", "s": "C", "u": ["ifr-missed-approach", "plate-map-identification"], "gap": ""},
     {"n": 16, "en": "Uncontrolled aerodromes: VFR / IFR traffic mix", "s": "P", "u": ["ifr-controlled-uncontrolled-ifr"], "gap": "Broadcast / self-separation only."},
-    {"n": 17, "en": "Obstacle clearance: minimum safe altitude, MSA", "s": "C", "u": ["ifr-cap-definitions-minima", "ifr-ifr-route-altitude-terms"], "gap": ""},
+    {"n": 17, "en": "Obstacle clearance: minimum safe altitude, MSA", "s": "C", "u": ["ifr-cap-definitions-minima", "ifr-ifr-route-altitude-terms", "plate-msa-safe-altitude-terrain"], "gap": ""},
     {"n": 18, "en": "Temperature compensation", "s": "C", "u": ["plate-cold-temperature", "wx-cold-temperature-altitude-error"], "gap": ""},
     {"n": 19, "en": "Approach ban: visibility requirements", "s": "C", "u": ["ifr-approach-ban-rvr-general-aviation"], "gap": ""}
   ]},
@@ -2397,8 +2397,8 @@
 ]},
 {"id": "tp9939", "guide": "TP 9939", "kind": "flight", "level": "IR", "edition": "12th edition, January 2021", "en": "IFR flight test", "fr": "Test en vol IFR", "url": "https://tc.canada.ca/en/aviation/publications/flight-test-guide-instrument-rating-groups-1-2-3-aeroplane-tp-9939e", "reviewed": "2026-11-14", "method": {"en": "Exercises are matched to procedure units (flows, QRCs, POH notes). A unit supports practice and the oral; it does not replace the guide's performance criteria. Pass mark 39.", "fr": "Les exercices sont reliés aux unités de procédure (séquences, QRC, notes du POH). Une unité aide à la pratique et à l'oral; elle ne remplace pas les critères de performance du guide. Note de passage 39."}, "scope": {"en": "Each item is judged against the unit text: C = a unit treats it; P = it is named or treated in part (the note says what is missing); M = no unit.", "fr": "Chaque point est jugé d'après le texte des unités : C = une unité le traite; P = mentionné ou traité en partie (la note précise le manque); M = aucune unité."}, "groups": [
   {"code": "I1", "concept": "ifr-plan", "section": "Flight test", "section_fr": "Test en vol", "en": "Item 1 · Pre-flight", "fr": "Item 1 · Avant le vol", "items": [
-    {"n": 1, "en": "A Weather (ground)", "s": "C", "u": ["wxp-ifr-flow", "ifr-taf-alternate-logic", "ifr-alternate-minima"], "gap": ""},
-    {"n": 2, "en": "B Flight planning (ground)", "s": "C", "u": ["ifr-ifr-flight-planning-workflow", "ifr-ifr-fuel-car-602-88-memory"], "gap": ""},
+    {"n": 1, "en": "A Weather (ground)", "s": "C", "u": ["wxp-ifr-flow", "ifr-taf-alternate-logic", "ifr-alternate-minima", "wx-trend"], "gap": ""},
+    {"n": 2, "en": "B Flight planning (ground)", "s": "C", "u": ["ifr-ifr-flight-planning-workflow", "ifr-ifr-fuel-car-602-88-memory", "ifr-simulated-ifr-flight-workflow"], "gap": ""},
     {"n": 3, "en": "C Cockpit checks", "s": "C", "u": ["proc-before-engine-start-ifr-readiness", "proc-ifr-cockpit-instrument-check"], "gap": ""}
   ]},
   {"code": "I2", "concept": "ifr", "section": "Flight test", "section_fr": "Test en vol", "en": "Item 2 · IFR knowledge (ground)", "fr": "Item 2 · Connaissances IFR (sol)", "items": [
@@ -2420,12 +2420,12 @@
     {"n": 1, "en": "Holding", "s": "C", "u": ["proc-hold-clearance-copy", "proc-hold-entry-execution", "ifr-holding"], "gap": ""}
   ]},
   {"code": "I8", "concept": "ifr-app-fly", "section": "Flight test", "section_fr": "Test en vol", "en": "Item 8 · Approaches", "fr": "Item 8 · Approches", "items": [
-    {"n": 1, "en": "A Non-precision approach", "s": "C", "u": ["proc-npa-cdfa", "proc-lnav-vor-loc-ndb"], "gap": ""},
-    {"n": 2, "en": "B ILS / LPV", "s": "C", "u": ["proc-ils-lpv-lnav-vnav", "plate-ils-loc-traps", "ifr-rnav-minima-lines"], "gap": ""},
-    {"n": 3, "en": "C RNAV (GNSS)", "s": "C", "u": ["ifr-rnav-gnss", "plate-gnss-rnav-plate-traps", "ifr-rnav-minima-lines"], "gap": ""}
+    {"n": 1, "en": "A Non-precision approach", "s": "C", "u": ["proc-npa-cdfa", "proc-lnav-vor-loc-ndb", "plate-title-block", "plate-required-equipment-approval", "plate-plan-view", "plate-notes-block", "plate-minima-box-scan", "plate-map-identification"], "gap": ""},
+    {"n": 2, "en": "B ILS / LPV", "s": "C", "u": ["proc-ils-lpv-lnav-vnav", "plate-ils-loc-traps", "ifr-rnav-minima-lines", "plate-title-block", "plate-required-equipment-approval", "plate-plan-view", "plate-notes-block", "plate-minima-box-scan", "plate-faf-fap"], "gap": ""},
+    {"n": 3, "en": "C RNAV (GNSS)", "s": "C", "u": ["ifr-rnav-gnss", "plate-gnss-rnav-plate-traps", "ifr-rnav-minima-lines", "plate-title-block", "plate-required-equipment-approval", "plate-plan-view", "plate-notes-block", "plate-minima-box-scan", "plate-map-identification"], "gap": ""}
   ]},
   {"code": "I9", "concept": "ifr-missed", "section": "Flight test", "section_fr": "Test en vol", "en": "Item 9 · Missed approach", "fr": "Item 9 · Approche interrompue", "items": [
-    {"n": 1, "en": "Missed approach", "s": "C", "u": ["proc-missed-approach-universal-flow", "proc-missed-approach-setup", "ifr-missed-approach"], "gap": ""}
+    {"n": 1, "en": "Missed approach", "s": "C", "u": ["proc-missed-approach-universal-flow", "proc-missed-approach-setup", "ifr-missed-approach", "plate-map-identification"], "gap": ""}
   ]},
   {"code": "I10", "concept": "ifr-minima", "section": "Flight test", "section_fr": "Test en vol", "en": "Item 10 · Transition to landing", "fr": "Item 10 · Transition à l'atterrissage", "items": [
     {"n": 1, "en": "Transition to landing", "s": "C", "u": ["proc-visual-transition", "ifr-landing-minima-visual-reference", "proc-circling"], "gap": ""}
@@ -3300,7 +3300,7 @@
           "u": [
             "law-flight-time-fdt-fdp-temps-de-vol-service"
           ],
-          "gap": "Historical guide number; current flight-time limits addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.15; current Division III 700.27 flight-time limits mapped; operator-specific scope and complete historical reconciliation remain open."
         },
         {
           "n": 2,
@@ -3308,9 +3308,10 @@
           "s": "P",
           "u": [
             "law-flight-time-fdt-fdp-temps-de-vol-service",
-            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
+            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d",
+            "law-700-work-time-free-long-range"
           ],
-          "gap": "Historical guide number; current FDP and rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.16; current 700.28, 700.29 and 700.40 subject coverage; operator-specific exceptions and augmented/rest conditions remain open."
         },
         {
           "n": 3,
@@ -3319,7 +3320,7 @@
           "u": [
             "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
           ],
-          "gap": "Historical guide number; current unforeseen extensions addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.17; current 700.63/.64 subject crosswalk; verify all circumstances and applicable operator regime."
         },
         {
           "n": 4,
@@ -3328,14 +3329,16 @@
           "u": [
             "law-700-delayed-reporting-standby-controlled-rest"
           ],
-          "gap": "Historical guide number; current delayed reporting addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.18; current 700.52 subject crosswalk; operator-specific regimes differ."
         },
         {
           "n": 5,
           "en": "700.19 Time free from duty",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-work-time-free-long-range"
+          ],
+          "gap": "Historical 700.19; current 700.29 Division III work and time-off conditions now mapped; operator-specific alternatives and full historical scope remain open."
         },
         {
           "n": 6,
@@ -3344,7 +3347,7 @@
           "u": [
             "law-700-disruptive-schedules-time-zones-positioning-nights"
           ],
-          "gap": "Historical guide number; current positioning rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.20; current 700.43 subject crosswalk; operator-specific positioning rules differ."
         },
         {
           "n": 7,
@@ -3354,14 +3357,16 @@
             "law-700-delayed-reporting-standby-controlled-rest",
             "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
           ],
-          "gap": "Historical guide number; partial current standby/reserve distinctions addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.21; current reserve rules are 700.70 (not standby under .71); existing notes only partial; full reserve timing, rest and augmented rules missing."
         },
         {
           "n": 8,
           "en": "700.22 Long-range flights",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-work-time-free-long-range"
+          ],
+          "gap": "Historical 700.22; current 700.61/.62 mapped; augmented crew/rest facilities under 700.60 and other operator-specific limits not fully covered."
         },
         {
           "n": 9,
@@ -3370,7 +3375,7 @@
           "u": [
             "law-700-delayed-reporting-standby-controlled-rest"
           ],
-          "gap": "Historical guide number; current controlled rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
+          "gap": "Historical 700.23; current 700.72 subject crosswalk; operator-specific scope remains open."
         }
       ]
     },
