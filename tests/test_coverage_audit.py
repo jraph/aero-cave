@@ -28,6 +28,25 @@ class CoverageAuditTest(unittest.TestCase):
                 self.assertIn(item["id"], units[u]["assessed_by"])
             self.assertTrue(all(c["unit"] not in item["u"] for c in item["candidates"]))
 
+    def test_airspeed_limitations_use_regulatory_note(self):
+        items = {item["id"]: item for item in self.result["items"]}
+        for item_id in ("tp12880/LOPS/27", "tp12881/LOPS/30", "tp13524/LOPS/10"):
+            with self.subTest(item_id=item_id):
+                item = items[item_id]
+                self.assertEqual(item["s"], "C")
+                self.assertIn("law-airspeed-limitations-car-602-32", item["u"])
+        self.assertTrue(items["tp12881/LOPS/30"]["e"])
+
+    def test_instrument_approach_types_badge(self):
+        approach_types = next(unit for unit in self.data["sections"]
+                              if unit["u"] == "ifr-approach-types")
+        self.assertEqual(approach_types["p"], ["IR"])
+        assessed_by = {item["id"] for item in self.result["items"]
+                       if approach_types["u"] in item["u"]}
+        self.assertTrue({"tp691/APP/10", "tp691/APP/11", "tp691/APP/12"} <= assessed_by)
+        self.assertTrue(assessed_by.isdisjoint(
+            {"tp12880/LGEN/1", "tp12881/LGEN/1", "tp13524/LGEN/1", "tp691/LIC/1"}))
+
     def test_recall_pilot(self):
         edges = self.result["recall_edges"]
         self.assertEqual(len({(e["from"], e["to"]) for e in edges}), len(edges))

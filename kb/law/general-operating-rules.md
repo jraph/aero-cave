@@ -101,6 +101,18 @@
 
 - Sources: [602.30](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.30.html).
 ***
+#### Airspeed limitations — CAR 602.32
+<!-- id: law-airspeed-limitations-car-602-32 | level: PPL CPL IATRA -->
+
+- `R` Below **10,000 ft ASL** → **≤250 KIAS**. [602.32(1)(a)]
+- `R` Below **3,000 ft AGL** and **≤10 NM** from a **controlled aerodrome** → **≤200 KIAS**, unless an ATC clearance authorizes a higher speed under (1)(b). Apply (1)(a) wherever it applies.
+- `R` Higher speed permitted when operating in accordance with a **special aviation event SFOC** issued under 603.02. [602.32(2)]
+- `R` If the aircraft’s minimum safe speed in its flight configuration exceeds the applicable limit, fly at that minimum safe speed. [602.32(3)]
+- `T` Operating speed restrictions and aircraft POH limits both matter. See the aircraft’s own limitations.
+
+- Source: [CAR 602.32](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.32.html).
+
+***
 #### Special flight operations certificates — 603.01 / .36 / .37 / .65 / .66
 <!-- id: law-special-flight-operations-603 | level: CPL -->
 
@@ -121,5 +133,6 @@
 - PAX WEIGHTS `adult M/X 206 summer / 212 winter lb | adult F 172 / 178 lb | child 2–11 75 lb | infant 30 lb | 1–4 passenger seats: actual, volunteered or estimated | actual wins`
 - PED `602.08: operator permission + must not affect aircraft systems`
 - FUEL DUMP `only if needed for safety + minimize danger to life and environment`
+- AIRSPEED CAR 602.32 `<10,000 ft ASL → ≤250 KIAS | <3,000 ft AGL + ≤10 NM controlled aerodrome → ≤200 KIAS unless ATC clearance under (1)(b) | special aviation event SFOC (603.02) | configuration minimum safe speed above applicable limit → fly that minimum`
 - SFOC `special aviation event (not fly-in) | parachuting into controlled airspace, air route, built-up area | built-up TKOF/LDG off airport | aerial work below 602.14 | aerobatics <2000 AGL`
 ***

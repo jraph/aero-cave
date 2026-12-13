@@ -12,7 +12,7 @@
 | [ELT & survival equipment / ELT et équipement de survie](elt-survival-equipment.md) | `law-elt` | 4 |
 | [Flight crew fatigue rules (CAR 700 Div III / IV) / Gestion de la fatigue (RAC 700 div. III / IV)](fatigue-700.md) | `law-fatigue` | 6 |
 | [Flight plans & fuel requirements / Plans de vol et exigences de carburant](flight-plans-fuel-requirements.md) | `law-plan` | 6 |
-| [General operating rules / Règles générales d’utilisation](general-operating-rules.md) | `law-oprules` | 14 |
+| [General operating rules / Règles générales d’utilisation](general-operating-rules.md) | `law-oprules` | 15 |
 | [Licences, medicals & privileges / Licences, médicaux et privilèges](licences-medicals-privileges.md) | `law-lic` | 8 |
 | [Medical & fitness / Médical et aptitude](medical-fitness.md) | `law-medical` | 3 |
 | [Night & VFR over-the-top / Vol de nuit et VFR OTT](night-vfr-ott.md) | `law-night` | 4 |
