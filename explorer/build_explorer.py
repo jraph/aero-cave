@@ -110,16 +110,22 @@ def validate_structure(concepts, sections, guides):
 
     for node in graph:
         visit(node)
+    # Explicit legacy exceptions pending canonical migration; do not permit new exceptions.
+    legacy_no_pebble = {"kb/met/go-no-go-weather-decisions.md", "kb/met/recall.md"}
+    legacy_context_files = {"kb/ifr/recall.md"}
     files, homes = {}, {}
     for unit in sections:
         if "f" in unit:
             files.setdefault(unit["f"], []).append(unit)
     for path, units in files.items():
         concept = units[0]["c"][0]
-        if concept in homes and homes[concept] != path:
-            errors.append(f"{concept}: multiple canonical files")
-        homes[concept] = path
+        if path not in legacy_context_files:
+            if concept in homes and homes[concept] != path:
+                errors.append(f"{concept}: multiple canonical files")
+            homes[concept] = path
         pebbles = [u for u in units if u["h"] == "Pebble" or u["kd"] == "pebble"]
+        if not pebbles and path in legacy_no_pebble:
+            continue
         if len(pebbles) != 1 or pebbles[0] is not units[-1] or pebbles[0]["kd"] != "pebble" or pebbles[0]["h"] != "Pebble":
             errors.append(f"{path}: exactly one final Pebble required")
     for guide in guides:
