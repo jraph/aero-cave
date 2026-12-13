@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 3 — 13 December 2026
+
+- [PPAER and CPAER magnetic-compass mapping](docs/m2-batch3-compass-coverage.md). Reviewed all 17 items in the two compass groups against the official guide wording and existing notes. Reconciled the original #16 audit.
+
 ## M2 batch 2 / M3 structural assurance — 13 December 2026
 
 - Base: merged PR #37 (35f0a33). Reviewed CAR 700.19, .60, .62 and .70 in Justice Canada EN/FR XML current 2026-11-29, last amended 2026-11-19; compared .60/.70 to official web text (older snapshots). Added scoped augmented crew and reserve notes and Pebble; original TP 13524 historical numbers retained with partial coverage.

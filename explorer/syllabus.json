@@ -693,11 +693,11 @@
     {"n": 2, "en": "Altimeter errors", "s": "C", "u": ["sys-altimeter-failure-unreliable-altitude", "wx-altimetry-traps"], "gap": ""}
   ]},
   {"code": "ICMP", "concept": "nav-compass", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Magnetic compass", "fr": "Compas magnétique", "items": [
-    {"n": 1, "en": "Compass principle", "s": "M", "u": [], "gap": ""},
-    {"n": 2, "en": "Magnetic dip", "s": "P", "u": ["nav-magnetic-compass-principle-use"], "gap": "Mentioned only.", "e": 1},
+    {"n": 1, "en": "Compass principle", "s": "C", "u": ["nav-magnetic-compass-principle-use"], "gap": ""},
+    {"n": 2, "en": "Magnetic dip", "s": "P", "u": ["nav-magnetic-compass-principle-use"], "gap": "Explains where dip is strongest. The link from dip to indication errors needs more detail.", "e": 1},
     {"n": 3, "en": "Turning, acceleration and deceleration errors", "s": "C", "u": ["nav-magnetic-compass-principle-use"], "gap": "", "e": 1},
-    {"n": 4, "en": "Deviation", "s": "C", "u": ["nav-true-magnetic-compass"], "gap": ""},
-    {"n": 5, "en": "Compass correction card", "s": "P", "u": ["nav-true-magnetic-compass"], "gap": "Applying deviation only."},
+    {"n": 4, "en": "Deviation", "s": "C", "u": ["nav-magnetic-compass-principle-use", "nav-true-magnetic-compass"], "gap": ""},
+    {"n": 5, "en": "Compass correction card", "s": "P", "u": ["nav-true-magnetic-compass", "nav-magnetic-compass-principle-use"], "gap": "Covers deviation and heading conversion. A worked example using entries on a correction card is missing."},
     {"n": 6, "en": "Compass serviceability", "s": "M", "u": [], "gap": ""}
   ]},
   {"code": "IGYR", "concept": "agk-gyro", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Gyroscope", "fr": "Gyroscope", "items": [
@@ -1789,13 +1789,13 @@
     {"n": 2, "en": "Radar altimeter limitations", "s": "C", "u": ["nav-rmi-hsi-fd-radio-altimeter"], "gap": "", "d": 1}
   ]},
   {"code": "ICMP", "concept": "nav-compass", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Magnetic compass", "fr": "Compas magnétique", "items": [
-    {"n": 1, "en": "Compass operating principles", "s": "M", "u": [], "gap": ""},
-    {"n": 2, "en": "Magnetic dip", "s": "P", "u": ["nav-magnetic-compass-principle-use"], "gap": "Mentioned only."},
+    {"n": 1, "en": "Compass operating principles", "s": "C", "u": ["nav-magnetic-compass-principle-use"], "gap": ""},
+    {"n": 2, "en": "Magnetic dip", "s": "P", "u": ["nav-magnetic-compass-principle-use"], "gap": "Explains where dip is strongest. The link from dip to indication errors needs more detail."},
     {"n": 3, "en": "Variation (compass)", "s": "C", "u": ["nav-true-magnetic-compass"], "gap": ""},
-    {"n": 4, "en": "Factors affecting compass operation", "s": "M", "u": [], "gap": ""},
-    {"n": 5, "en": "Reading the compass", "s": "P", "u": ["ifr-instrument-failures"], "gap": "Compass errors only."},
-    {"n": 6, "en": "Deviation (compass)", "s": "C", "u": ["nav-true-magnetic-compass"], "gap": ""},
-    {"n": 7, "en": "Compass correction card", "s": "P", "u": ["nav-true-magnetic-compass"], "gap": "Applying deviation only."},
+    {"n": 4, "en": "Factors affecting compass operation", "s": "P", "u": ["nav-magnetic-compass-principle-use"], "gap": "Covers common disturbances. A practical check for interference is missing."},
+    {"n": 5, "en": "Reading the compass", "s": "C", "u": ["nav-magnetic-compass-principle-use"], "gap": ""},
+    {"n": 6, "en": "Deviation (compass)", "s": "C", "u": ["nav-magnetic-compass-principle-use", "nav-true-magnetic-compass"], "gap": ""},
+    {"n": 7, "en": "Compass correction card", "s": "P", "u": ["nav-true-magnetic-compass", "nav-magnetic-compass-principle-use"], "gap": "Covers deviation and heading conversion. A worked example using entries on a correction card is missing."},
     {"n": 8, "en": "Turning and acceleration errors", "s": "C", "u": ["nav-magnetic-compass-principle-use"], "gap": ""},
     {"n": 9, "en": "Compass serviceability checks", "s": "M", "u": [], "gap": ""},
     {"n": 10, "en": "Compass swing", "s": "M", "u": [], "gap": ""},
