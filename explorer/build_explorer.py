@@ -173,7 +173,8 @@ def build():
                 if kd not in kindset:
                     errors.append(f"{rel} · {head}: unknown kind {kd}")
                 sections.append({"id": f"{kid}-{n}", "card": kid, "f": rel, "h": head, "a": anchor, "c": cs,
-                                 "p": ps, "kd": kd, "u": m.group(1), "md": body[m.end():].strip()})
+                                 "p": ps, "kd": kd, "u": m.group(1), "md": body[m.end():].strip(),
+                                 **({"recalls": ua["recalls"]} if ua.get("recalls") else {})})
                 n += 1
     for st in stubs:
         target = (ROOT / st["from"]).parent / st["to"]
@@ -199,6 +200,18 @@ def build():
         if tgt not in live:
             errors.append(f"retired id {old} redirects to unknown unit {new}")
         retired[old] = tgt
+    # Explicit recall edges are editorial metadata, not additional knowledge.
+    by_unit = {s["u"]: s for s in sections}
+    for s in sections:
+        refs = s.get("recalls", [])
+        if not refs:
+            continue
+        if s["kd"] != "pebble" or len(refs) != len(set(refs)):
+            errors.append(f"{s['u']}: recalls must be unique and originate from a Pebble")
+        for target in refs:
+            other = by_unit.get(target)
+            if not other or target in retired or other["kd"] == "pebble" or other.get("f") != s.get("f"):
+                errors.append(f"{s['u']}: invalid recall target {target} (must be a live non-Pebble in the same concept file)")
     if errors:
         sys.exit("ontology errors:\n  " + "\n  ".join(errors))
 

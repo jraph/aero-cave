@@ -21,7 +21,7 @@
     {"n": 4, "en": "Taxi and take-off clearances", "s": "P", "u": ["law-aerodrome-mf-operations", "law-radio-transponder", "law-transponder-ssr-psr-ads-b-com-7-8"], "gap": "“Clearance required” and readback items only."},
     {"n": 5, "en": "NOTAM validity", "s": "P", "u": ["fx-notam-header-q-line-en-t-te-et-ligne-q"], "gap": "NOTAM format only."},
     {"n": 6, "en": "Readability scale", "s": "M", "u": [], "gap": ""},
-    {"n": 7, "en": "Contacting FSS / FIC", "s": "P", "u": ["wxp-fic", "fx-communications-weather-communications-m-t-o"], "gap": "Services named only."}
+    {"n": 7, "en": "Contacting FSS / FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic", "fx-communications-weather-communications-m-t-o"], "gap": "Services and locations identified; contact methods and FSS/FIC distinction need review."}
   ]},
   {"code": "S4", "concept": "law-atc", "section": "PSTAR", "section_fr": "PSTAR", "en": "Aerodromes", "fr": "Aérodromes", "items": [
     {"n": 1, "en": "Wind direction indicators", "s": "M", "u": [], "gap": ""},
@@ -105,7 +105,7 @@
 ]},
 {"id": "tp12880", "guide": "TP 12880", "kind": "written", "level": "PPL", "edition": "6th edition, May 2025", "en": "PPAER", "fr": "PPAER", "url": "https://tc.canada.ca/node/28784", "reviewed": "2026-11-14", "method": {"en": "Items shared with the CPAER take the CPAER decision (same section, matched by CAR number or label); the few PPAER-only items were decided by hand.", "fr": "Les points communs au CPAER reprennent la décision CPAER (même section, appariés par numéro RAC ou libellé); les rares points propres au PPAER ont été décidés à la main."}, "scope": {"en": "Each item is judged against the unit text: C = a unit treats it; P = it is named or treated in part (the note says what is missing); M = no unit.", "fr": "Chaque point est jugé d'après le texte des unités : C = une unité le traite; P = mentionné ou traité en partie (la note précise le manque); M = aucune unité."}, "marks": {"e": {"en": "Essential knowledge (aeroplane icon in the guide).", "fr": "Connaissances essentielles (icône d'avion dans le guide)."}}, "groups": [
   {"code": "LGEN", "concept": "law", "section": "Air law", "section_fr": "Réglementation", "en": "CARs Part I: general", "fr": "RAC partie I : généralités", "items": [
-    {"n": 1, "en": "101.01 Interpretation (definitions)", "s": "P", "u": ["law-night-definition"], "gap": "Only the night definition is treated."},
+    {"n": 1, "en": "101.01 Interpretation (definitions)", "s": "P", "u": ["law-car-101-01-key-definitions", "law-night-definition"], "gap": "Selected definitions, not the complete CAR 101.01 set."},
     {"n": 2, "en": "103.02 Inspection, production of documents", "s": "M", "u": [], "gap": ""},
     {"n": 3, "en": "103.03 Return of Canadian aviation documents", "s": "M", "u": [], "gap": ""},
     {"n": 4, "en": "103.04 Record keeping", "s": "M", "u": [], "gap": ""}
@@ -150,13 +150,13 @@
     {"n": 1, "en": "600.01 Interpretation", "s": "M", "u": [], "gap": ""},
     {"n": 2, "en": "601.01 Airspace structure", "s": "P", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": "Class table only; structure of Canadian airspace absent."},
     {"n": 3, "en": "601.02 Airspace classification", "s": "C", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": ""},
-    {"n": 4, "en": "601.03 Transponder airspace", "s": "P", "u": ["sys-transponder-failure"], "gap": "Cited in the transponder-failure QRC; transponder airspace not defined.", "e": 1},
-    {"n": 5, "en": "601.04 Class F restricted / advisory", "s": "P", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": "Class F in one line; restricted / advisory / danger rules absent.", "e": 1},
+    {"n": 4, "en": "601.03 Transponder airspace", "s": "C", "u": ["law-transponder-airspace-car-601-03"], "gap": "", "e": 1},
+    {"n": 5, "en": "601.04 Class F restricted / advisory", "s": "C", "u": ["law-class-f-special-use-car-601-04"], "gap": "", "e": 1},
     {"n": 6, "en": "601.06 VFR in Class A", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": ""},
     {"n": 7, "en": "601.07 VFR in Class B", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": ""},
     {"n": 8, "en": "601.08 VFR in Class C", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": "", "e": 1},
     {"n": 9, "en": "601.09 VFR in Class D", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": "", "e": 1},
-    {"n": 10, "en": "601.15 Forest fire restrictions", "s": "M", "u": [], "gap": ""},
+    {"n": 10, "en": "601.15 Forest fire restrictions", "s": "C", "u": ["law-forest-fire-601-15-17"], "gap": ""},
     {"n": 11, "en": "601.16 Forest fire NOTAM", "s": "C", "u": ["law-forest-fire-601-15-17"], "gap": ""},
     {"n": 12, "en": "601.19 Hand-held lasers", "s": "M", "u": [], "gap": ""},
     {"n": 13, "en": "601.20 Bright light directed at an aircraft", "s": "M", "u": [], "gap": ""}
@@ -169,7 +169,7 @@
     {"n": 5, "en": "602.05 Compliance with instructions", "s": "M", "u": [], "gap": ""},
     {"n": 6, "en": "602.06 Smoking", "s": "P", "u": ["law-passenger-briefing"], "gap": "Mentioned in “Passenger briefing”; no dedicated treatment."},
     {"n": 7, "en": "602.07 Aircraft operating limitations", "s": "C", "u": ["law-aircraft-operating-limitations"], "gap": ""},
-    {"n": 8, "en": "602.08 Portable electronic devices", "s": "M", "u": [], "gap": ""},
+    {"n": 8, "en": "602.08 Portable electronic devices", "s": "C", "u": ["law-ped-car-602-08"], "gap": ""},
     {"n": 9, "en": "602.09 Fuelling with engines running", "s": "M", "u": [], "gap": ""},
     {"n": 10, "en": "602.10 Starting and ground running engines", "s": "M", "u": [], "gap": "", "e": 1},
     {"n": 11, "en": "602.11 Aircraft icing", "s": "C", "u": ["law-aircraft-icing-clean-aircraft", "wx-icing"], "gap": "", "e": 1},
@@ -198,7 +198,7 @@
   {"code": "LEQP", "concept": "law-equip", "section": "Air law", "section_fr": "Réglementation", "en": "CARs 602: operational and emergency equipment", "fr": "RAC 602 : équipement d'utilisation et de secours", "items": [
     {"n": 1, "en": "602.58 Prohibition", "s": "M", "u": [], "gap": ""},
     {"n": 2, "en": "602.59 Equipment standards", "s": "P", "u": ["law-unserviceable-equipment-no-mel"], "gap": "Serviceability logic only."},
-    {"n": 3, "en": "602.60 Power-driven aircraft requirements", "s": "P", "u": ["law-day-vfr-equipment-power-driven"], "gap": "Day VFR list (605.14); 602.60 items not listed.", "e": 1},
+    {"n": 3, "en": "602.60 Power-driven aircraft requirements", "s": "C", "u": ["law-602-60-operational-emergency-equipment"], "gap": "", "e": 1},
     {"n": 4, "en": "602.61 Survival equipment over land", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie"], "gap": ""},
     {"n": 5, "en": "602.62 Life preservers and flotation devices", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie", "law-elt-car-605-38-40"], "gap": "", "e": 1},
     {"n": 6, "en": "602.63 Life rafts and survival equipment over water", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie"], "gap": "", "e": 1}
@@ -208,9 +208,9 @@
     {"n": 2, "en": "602.71 Pre-flight information", "s": "C", "u": ["law-pre-flight-information"], "gap": "", "e": 1},
     {"n": 3, "en": "602.72 Weather information", "s": "P", "u": ["law-pre-flight-information"], "gap": "Weather named within pre-flight information."},
     {"n": 4, "en": "602.73 Requirement to file a flight plan or itinerary", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": "", "e": 1},
-    {"n": 5, "en": "602.74 Contents of a flight plan or itinerary", "s": "M", "u": [], "gap": ""},
+    {"n": 5, "en": "602.74 Contents of a flight plan or itinerary", "s": "P", "u": ["law-ifr-flight-plan-contents-changes"], "gap": "CFS contents reference and IFR route points; complete flight-plan and itinerary form fields needed."},
     {"n": 6, "en": "602.75 Filing a flight plan or itinerary", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": ""},
-    {"n": 7, "en": "602.76 Changes in the flight plan", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": "", "e": 1},
+    {"n": 7, "en": "602.76 Changes in the flight plan", "s": "P", "u": ["law-ifr-flight-plan-contents-changes", "law-flight-plan-itinerary"], "gap": "IFR change thresholds and notification covered; VFR-specific change details need review.", "e": 1},
     {"n": 8, "en": "602.77 Requirement to file an arrival report", "s": "P", "u": ["law-flight-plan-itinerary"], "gap": "Requirement to close; arrival-report deadline (SAR time / 24 h) absent.", "e": 1},
     {"n": 9, "en": "602.78 Contents of an arrival report", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": ""},
     {"n": 10, "en": "602.79 Overdue aircraft report", "s": "M", "u": [], "gap": ""},
@@ -398,7 +398,7 @@
   {"code": "NOTH", "concept": "nav-radio", "section": "Navigation", "section_fr": "Navigation", "en": "Other radio and surveillance aids", "fr": "Autres aides radio et de surveillance", "items": [
     {"n": 1, "en": "Transponder", "s": "P", "u": ["law-radio-transponder", "law-transponder-ssr-psr-ads-b-com-7-8"], "gap": "Codes only.", "e": 1},
     {"n": 2, "en": "ADS-B", "s": "M", "u": [], "gap": ""},
-    {"n": 3, "en": "ELT", "s": "M", "u": [], "gap": "", "e": 1},
+    {"n": 3, "en": "ELT", "s": "C", "u": ["law-elt-car-605-38-40", "sys-elt-emergency-equipment"], "gap": "", "e": 1},
     {"n": 4, "en": "PSR and SSR", "s": "M", "u": [], "gap": "", "e": 1},
     {"n": 5, "en": "TCAS", "s": "M", "u": [], "gap": ""}
   ]},
@@ -517,7 +517,7 @@
   {"code": "SVC", "concept": "met-products", "section": "Meteorology", "section_fr": "Météorologie", "en": "MET services for pilots", "fr": "Services MÉTÉO", "items": [
     {"n": 1, "en": "AWIS", "s": "P", "u": ["wxp-master-scan", "wx-products"], "gap": "Products and briefing flow covered; who provides which service and how to access it not set out."},
     {"n": 2, "en": "AWBS", "s": "P", "u": ["wxp-master-scan", "wx-products"], "gap": "Products and briefing flow covered; who provides which service and how to access it not set out."},
-    {"n": 3, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic"], "gap": "In-flight FIC update flow; FSS vs FIC roles and services not described.", "e": 1},
+    {"n": 3, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic"], "gap": "Briefing, FIC locations and limited roles covered; FSS vs FIC service distinctions incomplete.", "e": 1},
     {"n": 4, "en": "CFPS", "s": "M", "u": [], "gap": "No CFPS mention.", "e": 1},
     {"n": 5, "en": "ATIS", "s": "P", "u": ["fx-communications-weather-communications-m-t-o"], "gap": "ATIS defined and named in the arrival flow; ATS weather services not described."}
   ]},
@@ -800,7 +800,7 @@
     {"n": 29, "en": "External loads", "s": "M", "u": [], "gap": ""}
   ]},
   {"code": "OWB", "concept": "agk-wb", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Weight and balance", "fr": "Masse et centrage", "items": [
-    {"n": 1, "en": "Datum, arm, moment", "s": "P", "u": ["agk-weight-balance"], "gap": "Datum, arm, moment; MAC absent."},
+    {"n": 1, "en": "Datum, arm, moment", "s": "P", "u": ["agk-weight-balance", "fx-weight-balance-masse-centrage"], "gap": "Moment, CG, shift and %MAC formulas present; define datum and MAC/LEMAC explicitly."},
     {"n": 2, "en": "Standard weights", "s": "C", "u": ["law-passenger-weights-masse-des-passagers-aim-2026-1"], "gap": ""},
     {"n": 3, "en": "Locating the CG", "s": "C", "u": ["agk-weight-balance"], "gap": "", "e": 1},
     {"n": 4, "en": "CG limits", "s": "C", "u": ["c150-weight-cg-baggage", "agk-weight-balance"], "gap": "", "e": 1},
@@ -858,7 +858,7 @@
   {"code": "HPSY", "concept": "agk-hf", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Aviation psychology", "fr": "Psychologie aéronautique", "items": [
     {"n": 1, "en": "Decision-making process", "s": "C", "u": ["agk-human-emergency"], "gap": ""},
     {"n": 2, "en": "Factors in decision-making", "s": "P", "u": ["agk-cpl-mindset"], "gap": "Pressure as a threat only.", "e": 1},
-    {"n": 3, "en": "Situational awareness", "s": "M", "u": [], "gap": "", "e": 1},
+    {"n": 3, "en": "Situational awareness", "s": "C", "u": ["agk-situational-awareness-cockpit-setup"], "gap": "", "e": 1},
     {"n": 4, "en": "Stress", "s": "M", "u": [], "gap": "", "e": 1},
     {"n": 5, "en": "Risk management", "s": "P", "u": ["agk-human-emergency"], "gap": "PAVE only.", "e": 1},
     {"n": 6, "en": "Threat and error management", "s": "C", "u": ["agk-workload-information-processing-tem-uas"], "gap": "", "e": 1},
@@ -944,7 +944,7 @@
 ]},
 {"id": "tp12881", "guide": "TP 12881", "kind": "written", "level": "CPL", "edition": "7th edition, August 2026", "en": "CPAER", "fr": "CPAER", "url": "https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examinations-commercial-pilot-licence-aeroplane-tp-12881", "reviewed": "2026-11-14", "method": {"en": "Meteorology: read item by item against kb/met and card 05. Air law, navigation and aeronautics: decided by hand from CAR citations, unit headings and matched text, without a line-by-line read of every unit. Nothing is validated against the CARs or the AIM.", "fr": "Météorologie : lu point par point avec kb/met et la fiche 05. Réglementation, navigation et connaissances générales : décidé à la main d'après les citations des RAC, les titres et le texte des unités, sans relecture ligne par ligne. Rien n'est validé contre le RAC ou l'AIM."}, "scope": {"en": "Each item is judged against the unit text: C = a unit treats it; P = it is named or treated in part (the note says what is missing); M = no unit.", "fr": "Chaque point est jugé d'après le texte des unités : C = une unité le traite; P = mentionné ou traité en partie (la note précise le manque); M = aucune unité."}, "marks": {"e": {"en": "Essential knowledge for the commercial applicant (aeroplane icon in the guide).", "fr": "Connaissances essentielles pour le candidat professionnel (icône d'avion dans le guide)."}, "d": {"en": "Added at commercial level or needing more depth than the PPL (shaded in the guide).", "fr": "Ajouté au niveau professionnel ou exigeant plus de profondeur qu'au PPL (ombré dans le guide)."}}, "groups": [
   {"code": "LGEN", "concept": "law", "section": "Air law", "section_fr": "Réglementation", "en": "CARs Part I: general", "fr": "RAC partie I : généralités", "items": [
-    {"n": 1, "en": "101.01 Interpretation (definitions)", "s": "P", "u": ["law-night-definition"], "gap": "Only the night definition is treated."},
+    {"n": 1, "en": "101.01 Interpretation (definitions)", "s": "P", "u": ["law-car-101-01-key-definitions", "law-night-definition"], "gap": "Selected definitions, not the complete CAR 101.01 set."},
     {"n": 2, "en": "103.02 Inspection / production of documents", "s": "M", "u": [], "gap": ""},
     {"n": 3, "en": "103.03 Return of aviation documents", "s": "M", "u": [], "gap": ""},
     {"n": 4, "en": "103.04 Record keeping", "s": "M", "u": [], "gap": ""}
@@ -993,14 +993,14 @@
     {"n": 1, "en": "600.01 Interpretation", "s": "M", "u": [], "gap": ""},
     {"n": 2, "en": "601.01 Airspace structure", "s": "P", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": "Class table only; structure of Canadian airspace absent."},
     {"n": 3, "en": "601.02 Airspace classification", "s": "C", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": "", "e": 1},
-    {"n": 4, "en": "601.03 Transponder airspace", "s": "P", "u": ["sys-transponder-failure"], "gap": "Cited in the transponder-failure QRC; transponder airspace not defined."},
-    {"n": 5, "en": "601.04 Class F special use airspace", "s": "P", "u": ["law-airspace-entry-memory", "law-vfr-separation-conflict-resolution-by-class"], "gap": "Class F in one line; restricted / advisory / danger rules absent.", "e": 1},
+    {"n": 4, "en": "601.03 Transponder airspace", "s": "C", "u": ["law-transponder-airspace-car-601-03"], "gap": ""},
+    {"n": 5, "en": "601.04 Class F special use airspace", "s": "C", "u": ["law-class-f-special-use-car-601-04"], "gap": "", "e": 1},
     {"n": 6, "en": "601.06 VFR flight in Class A", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": ""},
     {"n": 7, "en": "601.07 VFR flight in Class B", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": "", "e": 1},
     {"n": 8, "en": "601.08 VFR flight in Class C", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": "", "e": 1},
     {"n": 9, "en": "601.09 VFR flight in Class D", "s": "C", "u": ["law-vfr-separation-conflict-resolution-by-class", "law-airspace-entry-memory"], "gap": "", "e": 1},
     {"n": 10, "en": "601.14 Restrictions: interpretation", "s": "M", "u": [], "gap": ""},
-    {"n": 11, "en": "601.15 Forest fire restrictions", "s": "M", "u": [], "gap": ""},
+    {"n": 11, "en": "601.15 Forest fire restrictions", "s": "C", "u": ["law-forest-fire-601-15-17"], "gap": ""},
     {"n": 12, "en": "601.16 Forest fire NOTAM", "s": "C", "u": ["law-forest-fire-601-15-17"], "gap": "", "d": 1},
     {"n": 13, "en": "601.17 Forest fire exceptions", "s": "C", "u": ["law-forest-fire-601-15-17"], "gap": "", "d": 1},
     {"n": 14, "en": "601.19 Hand-held lasers", "s": "M", "u": [], "gap": ""},
@@ -1016,7 +1016,7 @@
     {"n": 7, "en": "602.05 Compliance with instructions", "s": "M", "u": [], "gap": ""},
     {"n": 8, "en": "602.06 Smoking", "s": "P", "u": ["law-passenger-briefing"], "gap": "Mentioned in “Passenger briefing”; no dedicated treatment."},
     {"n": 9, "en": "602.07 Aircraft operating limitations", "s": "C", "u": ["law-aircraft-operating-limitations"], "gap": ""},
-    {"n": 10, "en": "602.08 Portable electronic devices", "s": "M", "u": [], "gap": ""},
+    {"n": 10, "en": "602.08 Portable electronic devices", "s": "C", "u": ["law-ped-car-602-08"], "gap": ""},
     {"n": 11, "en": "602.09 Fuelling with engines running", "s": "M", "u": [], "gap": ""},
     {"n": 12, "en": "602.10 Starting and ground running engines", "s": "M", "u": [], "gap": ""},
     {"n": 13, "en": "602.11 Aircraft icing", "s": "C", "u": ["law-aircraft-icing-clean-aircraft", "wx-icing"], "gap": "", "e": 1},
@@ -1048,7 +1048,7 @@
   {"code": "LEQP", "concept": "law-equip", "section": "Air law", "section_fr": "Réglementation", "en": "CARs 602: operational and emergency equipment", "fr": "RAC 602 : équipement", "items": [
     {"n": 1, "en": "602.58 Equipment prohibition", "s": "M", "u": [], "gap": ""},
     {"n": 2, "en": "602.59 Equipment standards", "s": "P", "u": ["law-unserviceable-equipment-no-mel"], "gap": "Serviceability logic only."},
-    {"n": 3, "en": "602.60 Power-driven aircraft equipment", "s": "P", "u": ["law-day-vfr-equipment-power-driven"], "gap": "Day VFR list (605.14); 602.60 items not listed.", "e": 1},
+    {"n": 3, "en": "602.60 Power-driven aircraft equipment", "s": "C", "u": ["law-602-60-operational-emergency-equipment"], "gap": "", "e": 1},
     {"n": 4, "en": "602.61 Survival equipment over land", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie"], "gap": "", "e": 1},
     {"n": 5, "en": "602.62 Life preservers and flotation devices", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie", "law-elt-car-605-38-40"], "gap": "", "e": 1},
     {"n": 6, "en": "602.63 Life rafts and survival equipment over water", "s": "C", "u": ["law-over-water-survival-survol-de-l-eau-survie"], "gap": "", "e": 1}
@@ -1058,9 +1058,9 @@
     {"n": 2, "en": "602.71 Pre-flight information", "s": "C", "u": ["law-pre-flight-information"], "gap": ""},
     {"n": 3, "en": "602.72 Weather information", "s": "P", "u": ["law-pre-flight-information"], "gap": "Weather named within pre-flight information."},
     {"n": 4, "en": "602.73 Requirement to file a flight plan or itinerary", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": "", "e": 1},
-    {"n": 5, "en": "602.74 Contents of a flight plan or itinerary", "s": "M", "u": [], "gap": ""},
+    {"n": 5, "en": "602.74 Contents of a flight plan or itinerary", "s": "P", "u": ["law-ifr-flight-plan-contents-changes"], "gap": "CFS contents reference and IFR route points; complete flight-plan and itinerary form fields needed."},
     {"n": 6, "en": "602.75 Filing a flight plan or itinerary", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": ""},
-    {"n": 7, "en": "602.76 Changes to the flight plan", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": "", "e": 1},
+    {"n": 7, "en": "602.76 Changes to the flight plan", "s": "P", "u": ["law-ifr-flight-plan-contents-changes", "law-flight-plan-itinerary"], "gap": "IFR change thresholds and notification covered; VFR-specific change details need review.", "e": 1},
     {"n": 8, "en": "602.77 Arrival report requirement", "s": "P", "u": ["law-flight-plan-itinerary"], "gap": "Requirement to close; arrival-report deadline (SAR time / 24 h) absent.", "e": 1},
     {"n": 9, "en": "602.78 Arrival report contents", "s": "C", "u": ["law-flight-plan-itinerary"], "gap": ""},
     {"n": 10, "en": "602.79 Overdue aircraft report", "s": "M", "u": [], "gap": ""},
@@ -1106,7 +1106,7 @@
   ]},
   {"code": "L604", "concept": "law-commercial", "section": "Air law", "section_fr": "Réglementation", "en": "CARs 604: private operators", "fr": "RAC 604 : exploitants privés", "items": [
     {"n": 1, "en": "604.01 Interpretation", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
-    {"n": 2, "en": "604.02 Application", "s": "P", "u": ["q17-operate-seat-check-exploiter-si-ge-contr-le"], "gap": "Seat matrix only.", "d": 1},
+    {"n": 2, "en": "604.02 Application", "s": "C", "u": ["q17-operate-seat-check-exploiter-si-ge-contr-le"], "gap": "", "d": 1},
     {"n": 3, "en": "604.03 Prohibition", "s": "C", "u": ["law-commercial-scope-flight-time-comparison-septembe"], "gap": "", "d": 1},
     {"n": 4, "en": "604.25 Operational control system", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
     {"n": 5, "en": "604.26 PIC and SIC designation", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
@@ -1285,7 +1285,7 @@
   ]},
   {"code": "LATS", "concept": "law-atc", "section": "Air law", "section_fr": "Réglementation", "en": "Air traffic services and procedures (AIM RAC)", "fr": "Services ATS (AIM RAC)", "items": [
     {"n": 1, "en": "Air traffic and information services", "s": "P", "u": ["law-vfr-separation-conflict-resolution-by-class"], "gap": "Service levels by class only."},
-    {"n": 2, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic"], "gap": "In-flight FIC update only."},
+    {"n": 2, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic"], "gap": "Briefing, FIC locations and limited roles covered; FSS vs FIC service distinctions incomplete."},
     {"n": 3, "en": "Communication procedures", "s": "P", "u": ["law-radio-transponder", "law-transponder-ssr-psr-ads-b-com-7-8"], "gap": "Call format and readback only.", "d": 1},
     {"n": 4, "en": "ATS surveillance service", "s": "P", "u": ["law-ats-surveillance-wake-rvsm"], "gap": "Surveillance separation minima only."},
     {"n": 5, "en": "ATC clearances, instructions, readback", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": "", "d": 1},
@@ -1445,10 +1445,10 @@
     {"n": 5, "en": "T-routes", "s": "C", "u": ["nav-t-routes-rnav", "nav-airways-air-routes-rac-2-7"], "gap": "", "d": 1}
   ]},
   {"code": "NOTH", "concept": "nav-radio", "section": "Navigation", "section_fr": "Navigation", "en": "Other radio and surveillance aids", "fr": "Autres aides", "items": [
-    {"n": 1, "en": "DME", "s": "P", "u": ["ifr-ils-loc-vor-ndb-dme", "plate-vor-ndb-dme-traps"], "gap": "Slant range and arcs only.", "e": 1, "d": 1},
+    {"n": 1, "en": "DME", "s": "C", "u": ["nav-ils-vortac-principles-com-4", "nav-navigation-aids-adf-vor-dme-intercepts"], "gap": "", "e": 1, "d": 1},
     {"n": 2, "en": "Transponder", "s": "P", "u": ["law-radio-transponder", "law-transponder-ssr-psr-ads-b-com-7-8"], "gap": "Codes only.", "e": 1},
     {"n": 3, "en": "ADS-B", "s": "M", "u": [], "gap": ""},
-    {"n": 4, "en": "ELT (radio aid)", "s": "M", "u": [], "gap": ""},
+    {"n": 4, "en": "ELT (radio aid)", "s": "C", "u": ["law-elt-car-605-38-40", "sys-elt-emergency-equipment"], "gap": ""},
     {"n": 5, "en": "PSR and SSR", "s": "M", "u": [], "gap": ""},
     {"n": 6, "en": "TCAS", "s": "M", "u": [], "gap": ""}
   ]},
@@ -1583,7 +1583,7 @@
     {"n": 1, "en": "Aviation weather services", "s": "P", "u": ["wxp-master-scan", "wx-products"], "gap": "Products and briefing flow covered; who provides which service and how to access it not set out."},
     {"n": 2, "en": "Collaborative Flight Planning Services (CFPS)", "s": "M", "u": [], "gap": "No CFPS mention."},
     {"n": 3, "en": "Weather information from ATS", "s": "P", "u": ["fx-communications-weather-communications-m-t-o"], "gap": "ATIS defined and named in the arrival flow; ATS weather services not described."},
-    {"n": 4, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic"], "gap": "In-flight FIC update flow; FSS vs FIC roles and services not described."}
+    {"n": 4, "en": "FSS and FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic"], "gap": "Briefing, FIC locations and limited roles covered; FSS vs FIC service distinctions incomplete."}
   ]},
   {"code": "RPT", "concept": "met-metar", "section": "Meteorology", "section_fr": "Météorologie", "en": "Weather reports", "fr": "Observations", "items": [
     {"n": 1, "en": "Decoding", "s": "C", "u": ["wxp-metar", "wxp-wind", "wxp-vis-rvr", "wxp-wx-codes", "wxp-cloud-groups", "wxp-temp-dewpoint", "wxp-altimeter"], "gap": "", "e": 1, "d": 1},
@@ -1628,7 +1628,7 @@
     {"n": 9, "en": "Engine limitations and operations", "s": "C", "u": ["sys-engine-essentials", "c150-engine-instrument-limits"], "gap": "", "d": 1},
     {"n": 10, "en": "Engine instruments", "s": "C", "u": ["c150-engine-instrument-limits", "sys-oil-pressure-temperature"], "gap": "", "d": 1},
     {"n": 11, "en": "Diesel engines", "s": "C", "u": ["agk-diesel-fadec-oil-venting"], "gap": "", "d": 1},
-    {"n": 12, "en": "Turbine engines", "s": "P", "u": ["sys-powerplant-prop-l4-cave"], "gap": "Mentioned only.", "d": 1},
+    {"n": 12, "en": "Turbine engines", "s": "P", "u": ["sys-powerplant-prop-l4-cave"], "gap": "Cycle, engine types, compressor stages/spools and N1/N2 covered; operating limitations, starts and turbine handling require expansion.", "d": 1},
     {"n": 13, "en": "Engine handling and care", "s": "P", "u": ["sys-engine-essentials"], "gap": "Operating cautions only.", "d": 1},
     {"n": 14, "en": "FADEC", "s": "C", "u": ["agk-diesel-fadec-oil-venting"], "gap": "", "d": 1}
   ]},
@@ -1909,7 +1909,7 @@
     {"n": 11, "en": "RSC and CRFI (charts)", "s": "P", "u": ["wxp-wind-runway", "plate-runway-landing-distance"], "gap": "RSC / CRFI named only.", "d": 1}
   ]},
   {"code": "OWB", "concept": "agk-wb", "section": "Aeronautics", "section_fr": "Connaissances générales", "en": "Weight and balance", "fr": "Masse et centrage", "items": [
-    {"n": 1, "en": "Datum, arm, moment, MAC", "s": "P", "u": ["agk-weight-balance"], "gap": "Datum, arm, moment; MAC absent.", "d": 1},
+    {"n": 1, "en": "Datum, arm, moment, MAC", "s": "P", "u": ["agk-weight-balance", "fx-weight-balance-masse-centrage"], "gap": "Moment, CG, shift and %MAC formulas present; define datum and MAC/LEMAC explicitly.", "d": 1},
     {"n": 2, "en": "Standard weights", "s": "C", "u": ["law-passenger-weights-masse-des-passagers-aim-2026-1"], "gap": "", "e": 1},
     {"n": 3, "en": "Segmented weights", "s": "C", "u": ["law-passenger-weights-masse-des-passagers-aim-2026-1"], "gap": "", "e": 1},
     {"n": 4, "en": "Locating the CG", "s": "C", "u": ["agk-weight-balance"], "gap": "", "e": 1},
@@ -1970,7 +1970,7 @@
   {"code": "HPSY", "concept": "agk-hf", "section": "Human factors", "section_fr": "", "en": "Aviation psychology", "fr": "Psychologie", "items": [
     {"n": 1, "en": "Decision-making process", "s": "C", "u": ["agk-human-emergency"], "gap": ""},
     {"n": 2, "en": "Factors influencing decisions", "s": "P", "u": ["agk-cpl-mindset"], "gap": "Pressure as a threat only.", "e": 1},
-    {"n": 3, "en": "Situational awareness", "s": "M", "u": [], "gap": ""},
+    {"n": 3, "en": "Situational awareness", "s": "C", "u": ["agk-situational-awareness-cockpit-setup"], "gap": ""},
     {"n": 4, "en": "Stress", "s": "M", "u": [], "gap": ""},
     {"n": 5, "en": "Risk management", "s": "P", "u": ["agk-human-emergency"], "gap": "PAVE only."},
     {"n": 6, "en": "Hazardous attitudes", "s": "C", "u": ["agk-human-emergency"], "gap": ""},
@@ -1989,10 +1989,10 @@
     {"n": 3, "en": "Employer pressure", "s": "P", "u": ["agk-cpl-mindset"], "gap": "Customer and commercial pressure only."}
   ]},
   {"code": "HTEM", "concept": "agk-hf", "section": "Human factors", "section_fr": "", "en": "Threat and error management", "fr": "TEM", "items": [
-    {"n": 1, "en": "Threat and error sources", "s": "P", "u": ["ifr-human-factors-single-pilot-ifr"], "gap": "Threat list only."},
-    {"n": 2, "en": "TEM countermeasures", "s": "M", "u": [], "gap": ""},
+    {"n": 1, "en": "Threat and error sources", "s": "P", "u": ["agk-workload-information-processing-tem-uas", "ifr-human-factors-single-pilot-ifr"], "gap": "Threat/error/UAS model and examples covered; systematic sources taxonomy needed."},
+    {"n": 2, "en": "TEM countermeasures", "s": "C", "u": ["agk-workload-information-processing-tem-uas"], "gap": ""},
     {"n": 3, "en": "Undesired aircraft state", "s": "C", "u": ["agk-workload-information-processing-tem-uas"], "gap": "", "e": 1},
-    {"n": 4, "en": "TEM, CRM and single-pilot resource management", "s": "M", "u": [], "gap": ""}
+    {"n": 4, "en": "TEM, CRM and single-pilot resource management", "s": "P", "u": ["agk-workload-information-processing-tem-uas", "ifr-human-factors-single-pilot-ifr"], "gap": "TEM and single-pilot workload addressed; multi-crew CRM and explicit SRM framework need expansion."}
   ]}
 ]},
 {"id": "tp13462", "guide": "TP 13462", "kind": "flight", "level": "CPL", "edition": "6th edition, January 2021", "en": "CPL flight test", "fr": "Test en vol CPL", "url": "https://tc.canada.ca/en/aviation/publications/flight-test-guide-commercial-pilot-licence-aeroplane-tp-13462e", "reviewed": "2026-11-14", "method": {"en": "Exercises are matched to procedure units (flows, QRCs, POH notes). A unit supports practice and the oral; it does not replace the guide's performance criteria. Pass mark 93, or 81 for integrated candidates.", "fr": "Les exercices sont reliés aux unités de procédure (séquences, QRC, notes du POH). Une unité aide à la pratique et à l'oral; elle ne remplace pas les critères de performance du guide. Note de passage 93, ou 81 pour les candidats d'un cours intégré."}, "scope": {"en": "Each item is judged against the unit text: C = a unit treats it; P = it is named or treated in part (the note says what is missing); M = no unit.", "fr": "Chaque point est jugé d'après le texte des unités : C = une unité le traite; P = mentionné ou traité en partie (la note précise le manque); M = aucune unité."}, "groups": [
@@ -2127,7 +2127,7 @@
     {"n": 4, "en": "601.04 IFR or VFR flight in Class F", "s": "C", "u": ["law-class-f-special-use-car-601-04"], "gap": ""},
     {"n": 5, "en": "601.05 IFR flight in Class A–E / Class F controlled", "s": "P", "u": ["ifr-controlled-uncontrolled-ifr"], "gap": "Clearance requirement stated generally only."},
     {"n": 6, "en": "602.08 Portable electronic devices", "s": "C", "u": ["law-ped-car-602-08"], "gap": ""},
-    {"n": 7, "en": "602.31 Compliance with ATC instructions and clearances", "s": "P", "u": ["ifr-clearance-readback"], "gap": "Readback and clearance meaning; the compliance / deviation rule itself absent."},
+    {"n": 7, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions", "ifr-clearance-readback"], "gap": ""},
     {"n": 8, "en": "602.34 Cruising altitudes and flight levels", "s": "P", "u": ["law-cruising-altitudes"], "gap": "VFR levels and track rule; IFR levels not listed."},
     {"n": 9, "en": "602.35 Altimeter-setting region procedures", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
     {"n": 10, "en": "602.36 Standard pressure region procedures", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": ""},
@@ -2161,16 +2161,16 @@
     {"n": 9, "en": "602.129 Approach ban, general", "s": "C", "u": ["ifr-approach-ban-rvr-general-aviation"], "gap": ""},
     {"n": 10, "en": "602.137 Two-way radiocommunication failure in IFR flight", "s": "C", "u": ["ifr-lost-comms-general", "ifr-lost-comms-ifr-route-altitude-time"], "gap": ""},
     {"n": 11, "en": "605.18 Power-driven aircraft, IFR equipment", "s": "C", "u": ["law-ifr-equipment"], "gap": ""},
-    {"n": 12, "en": "605.30 De-icing or anti-icing equipment", "s": "P", "u": ["wx-icing"], "gap": "Avoidance gate for non-approved aircraft only; the equipment rule absent."}
+    {"n": 12, "en": "605.30 De-icing or anti-icing equipment", "s": "C", "u": ["law-605-06-equipment-serviceable-605-30-icing"], "gap": ""}
   ]},
   {"code": "ATS", "concept": "law-atc", "section": "", "section_fr": "", "en": "Air traffic services", "fr": "Services de la circulation aérienne", "items": [
     {"n": 1, "en": "ATC and advisory services", "s": "P", "u": ["ifr-controlled-uncontrolled-ifr"], "gap": "Controlled vs uncontrolled contrast only."},
-    {"n": 2, "en": "FSS / FIC", "s": "P", "u": ["wxp-fic"], "gap": "In-flight update flow only; roles not described."},
+    {"n": 2, "en": "FSS / FIC", "s": "P", "u": ["wxp-fic", "fx-fir-fic"], "gap": "Briefing, FIC locations and limited roles covered; FSS vs FIC service distinctions incomplete."},
     {"n": 3, "en": "Clearances and instructions", "s": "C", "u": ["ifr-clearance-readback"], "gap": ""},
     {"n": 4, "en": "Communication procedures: departure / en route / arrival", "s": "P", "u": ["ifr-clearance-readback", "ifr-enroute-position-reports-atc"], "gap": "No phraseology or frequency-change procedures."},
     {"n": 5, "en": "Radar services: departure / en route / arrival", "s": "C", "u": ["law-radar-service-vectors-rac-1-5", "ifr-sid-radar-non-radar-departures", "ifr-radar-vectors-to-final-rac-9-7"], "gap": ""},
     {"n": 6, "en": "Transponder operation", "s": "C", "u": ["law-transponder-ssr-psr-ads-b-com-7-8"], "gap": ""},
-    {"n": 7, "en": "Wake turbulence separation", "s": "P", "u": ["ifr-ifr-in-vmc-vfr-restriction"], "gap": "Pilot responsibility under a VFR restriction only; separation minima absent."},
+    {"n": 7, "en": "Wake turbulence separation", "s": "C", "u": ["law-ats-surveillance-wake-rvsm", "ifr-ifr-in-vmc-vfr-restriction"], "gap": ""},
     {"n": 8, "en": "Reduced visibility operations", "s": "C", "u": ["ifr-reduced-low-visibility-operations"], "gap": ""}
   ]},
   {"code": "ASP", "concept": "law-airspace", "section": "", "section_fr": "", "en": "Canadian airspace", "fr": "Espace aérien canadien", "items": [
@@ -2186,7 +2186,7 @@
     {"n": 5, "en": "IFR flight in mountainous regions", "s": "C", "u": ["ifr-designated-mountainous-regions"], "gap": ""},
     {"n": 6, "en": "Fuel requirements: aeroplanes, helicopters", "s": "C", "u": ["ifr-ifr-fuel-car-602-88-memory"], "gap": ""},
     {"n": 7, "en": "Weather requirements: take-off, landing, alternate", "s": "C", "u": ["ifr-departure-takeoff-minima", "ifr-landing-minima-visual-reference", "ifr-alternate-minima"], "gap": ""},
-    {"n": 8, "en": "NOTAM: classifications and interpretation", "s": "P", "u": ["ifr-publication-currency-exam-traps"], "gap": "Trigger NOTAM / AIP SUP logic; classification and decoding absent."},
+    {"n": 8, "en": "NOTAM: classifications and interpretation", "s": "P", "u": ["fx-notam-header-q-line-en-t-te-et-ligne-q", "fx-common-notam-codes-codes-notam-courants", "ifr-publication-currency-exam-traps"], "gap": "Header, Q-line and selected codes covered; comprehensive NOTAM classification and worked decoding needed."},
     {"n": 9, "en": "Use of flight computer", "s": "P", "u": ["nav-time-speed-distance", "nav-wind-correction-nav-triangle"], "gap": "Formulas only; no flight-computer method."},
     {"n": 10, "en": "Canada Air Pilot: utilization and definitions", "s": "C", "u": ["ifr-cap-plate-read-flow", "ifr-cap-definitions-minima"], "gap": ""}
   ]},
@@ -2378,7 +2378,7 @@
     {"n": 3, "en": "Sleep / fatigue", "s": "P", "u": ["ifr-human-factors-single-pilot-ifr"], "gap": "Named only."}
   ]},
   {"code": "PSY", "concept": "agk-hf", "section": "", "section_fr": "", "en": "Human factors: aviation psychology", "fr": "Facteurs humains : psychologie", "items": [
-    {"n": 1, "en": "Decision-making process", "s": "P", "u": ["wxp-gates", "ifr-simulated-ifr-flight-workflow"], "gap": "Go/no-go gates and workflow; no decision model."},
+    {"n": 1, "en": "Decision-making process", "s": "C", "u": ["agk-human-emergency", "agk-situational-awareness-cockpit-setup", "agk-workload-information-processing-tem-uas"], "gap": ""},
     {"n": 2, "en": "Factors that influence decision-making", "s": "P", "u": ["ifr-human-factors-single-pilot-ifr"], "gap": "Threat list only."},
     {"n": 3, "en": "Situational awareness", "s": "C", "u": ["agk-situational-awareness-cockpit-setup"], "gap": ""}
   ]},
@@ -2469,9 +2469,10 @@
           "en": "101.01 Definitions",
           "s": "P",
           "u": [
+            "law-car-101-01-key-definitions",
             "law-night-definition"
           ],
-          "gap": "Only the night definition is treated."
+          "gap": "Selected definitions, not the complete CAR 101.01 set."
         },
         {
           "n": 2,
@@ -2752,11 +2753,12 @@
         {
           "n": 6,
           "en": "602.76 Changes",
-          "s": "C",
+          "s": "P",
           "u": [
+            "law-ifr-flight-plan-contents-changes",
             "law-flight-plan-itinerary"
           ],
-          "gap": ""
+          "gap": "IFR change thresholds and notification covered; VFR-specific change details need review."
         },
         {
           "n": 7,
@@ -2905,11 +2907,11 @@
         {
           "n": 2,
           "en": "604.02 Application",
-          "s": "P",
+          "s": "C",
           "u": [
             "q17-operate-seat-check-exploiter-si-ge-contr-le"
           ],
-          "gap": "Seat matrix only."
+          "gap": ""
         },
         {
           "n": 3,
@@ -3291,30 +3293,39 @@
         {
           "n": 1,
           "en": "700.15 Flight time",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-flight-time-fdt-fdp-temps-de-vol-service"
+          ],
+          "gap": "Historical guide number; current flight-time limits addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 2,
           "en": "700.16 Duty and rest",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-flight-time-fdt-fdp-temps-de-vol-service",
+            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
+          ],
+          "gap": "Historical guide number; current FDP and rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 3,
           "en": "700.17 Unforeseen circumstances",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
+          ],
+          "gap": "Historical guide number; current unforeseen extensions addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 4,
           "en": "700.18 Delayed reporting",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-delayed-reporting-standby-controlled-rest"
+          ],
+          "gap": "Historical guide number; current delayed reporting addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 5,
@@ -3326,16 +3337,21 @@
         {
           "n": 6,
           "en": "700.20 Positioning",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-disruptive-schedules-time-zones-positioning-nights"
+          ],
+          "gap": "Historical guide number; current positioning rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 7,
           "en": "700.21 Reserve",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-delayed-reporting-standby-controlled-rest",
+            "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
+          ],
+          "gap": "Historical guide number; partial current standby/reserve distinctions addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         },
         {
           "n": 8,
@@ -3347,9 +3363,11 @@
         {
           "n": 9,
           "en": "700.23 Controlled rest",
-          "s": "M",
-          "u": [],
-          "gap": "Legacy 2014 guide reference; map to current operator-specific fatigue rules after source verification."
+          "s": "P",
+          "u": [
+            "law-700-delayed-reporting-standby-controlled-rest"
+          ],
+          "gap": "Historical guide number; current controlled rest addressed in existing notes. Verify operator applicability and current provision; not a claim of historical section equivalence."
         }
       ]
     },
@@ -3366,9 +3384,9 @@
           "en": "703.65 / 704.64 / 705.70 Weather radar",
           "s": "P",
           "u": [
-            "wx-thunderstorms"
+            "wx-thunderstorm-types-lightning-detection"
           ],
-          "gap": "703/704 addressed; 705 needs current source check."
+          "gap": "703/704 equipment rule covered; 705 applicability needs source check."
         },
         {
           "n": 2,
@@ -3380,16 +3398,20 @@
         {
           "n": 3,
           "en": "703.69 / 704.68 / 705.75 Shoulder harnesses",
-          "s": "M",
-          "u": [],
-          "gap": ""
+          "s": "P",
+          "u": [
+            "law-703-equipment-single-pilot-imc-harness"
+          ],
+          "gap": "703 covered; 704/705 requirements need source verification."
         },
         {
           "n": 4,
           "en": "703.26 / 704.22 / 705.30 Simulated emergencies",
-          "s": "M",
-          "u": [],
-          "gap": ""
+          "s": "P",
+          "u": [
+            "law-703-flight-operations"
+          ],
+          "gap": "703 rule covered; 704/705 requirements need source verification."
         },
         {
           "n": 5,
@@ -3539,8 +3561,10 @@
         {
           "n": 3,
           "en": "Mach/TAS changes",
-          "s": "M",
-          "u": [],
+          "s": "C",
+          "u": [
+            "law-ifr-flight-plan-contents-changes"
+          ],
           "gap": ""
         }
       ]
@@ -4075,9 +4099,10 @@
           "en": "FIC",
           "s": "P",
           "u": [
-            "wxp-fic"
+            "wxp-fic",
+            "fx-fir-fic"
           ],
-          "gap": "Services and access needed."
+          "gap": "Briefing and FIC locations covered; complete services and access methods needed."
         },
         {
           "n": 2,
@@ -4162,9 +4187,10 @@
           "en": "PIREP/AIREP",
           "s": "P",
           "u": [
+            "wxp-airmet-sigmet-pirep",
             "wx-products"
           ],
-          "gap": "Reporting and AIREP details needed."
+          "gap": "PIREP codes and urgency covered; AIREP specifics needed."
         }
       ]
     },
@@ -4352,18 +4378,21 @@
           "en": "Weight and balance / load adjustment",
           "s": "P",
           "u": [
-            "agk-weight-balance"
+            "agk-weight-balance",
+            "fx-weight-balance-masse-centrage"
           ],
-          "gap": "%MAC and transport loading charts needed."
+          "gap": "CG, shift and %MAC formulas present; transport loading chart and explicit MAC/LEMAC definitions needed."
         },
         {
           "n": 7,
           "en": "Fuel requirements, fuel load, zero-fuel weight",
           "s": "P",
           "u": [
-            "agk-fuel"
+            "agk-fuel",
+            "law-604-checklist-aom-flight-data-sheet",
+            "agk-weight-balance"
           ],
-          "gap": "Transport fuel planning and MZFW needed."
+          "gap": "Fuel burn and load planning fields present; transport fuel requirements and MZFW calculation needed."
         },
         {
           "n": 8,
@@ -4441,16 +4470,21 @@
         {
           "n": 1,
           "en": "Testing",
-          "s": "M",
-          "u": [],
+          "s": "C",
+          "u": [
+            "law-elt-car-605-38-40"
+          ],
           "gap": ""
         },
         {
           "n": 2,
           "en": "Downed-aircraft procedures",
-          "s": "M",
-          "u": [],
-          "gap": ""
+          "s": "P",
+          "u": [
+            "sys-elt-emergency-equipment",
+            "law-over-water-survival-survol-de-l-eau-survie"
+          ],
+          "gap": "Post-forced-landing essentials covered; comprehensive downed-aircraft/SAR procedures needed."
         }
       ]
     },
@@ -4467,9 +4501,10 @@
           "en": "Airborne weather radar",
           "s": "P",
           "u": [
-            "wx-thunderstorms"
+            "wx-thunderstorms",
+            "wx-thunderstorm-types-lightning-detection"
           ],
-          "gap": "Tilt, gain, attenuation, shadowing, turbulence modes and interpretation."
+          "gap": "Precipitation returns, attenuation and storm avoidance covered; tilt, gain, shadowing and mode limitations needed."
         }
       ]
     },
@@ -4496,19 +4531,22 @@
           "en": "ADF",
           "s": "P",
           "u": [
-            "ifr-ils-loc-vor-ndb-dme"
+            "nav-radio-propagation-vor-ndb-principles",
+            "nav-navigation-aids-adf-vor-dme-intercepts",
+            "ifr-navigation-aid-checks"
           ],
-          "gap": "Principles, errors and use."
+          "gap": "Principles, errors and bearing calculations present; equipment-specific interpretation and tuning exercises needed."
         },
         {
           "n": 3,
           "en": "VOR",
           "s": "P",
           "u": [
-            "ifr-ils-loc-vor-ndb-dme",
+            "nav-radio-propagation-vor-ndb-principles",
+            "nav-navigation-aids-adf-vor-dme-intercepts",
             "ifr-navigation-aid-checks"
           ],
-          "gap": "Principles and limitations."
+          "gap": "Principles, range and interpretation present; complete equipment limitations and operational examples needed."
         },
         {
           "n": 4,
@@ -4562,9 +4600,12 @@
         {
           "n": 10,
           "en": "VASIS/PAPI",
-          "s": "M",
-          "u": [],
-          "gap": ""
+          "s": "P",
+          "u": [
+            "plate-lighting-runway-visual-aids",
+            "abbr-lighting-navigation-balisage-et-navigation"
+          ],
+          "gap": "Systems named and approach context given; colour patterns, guidance and limitations missing."
         }
       ]
     },
@@ -4647,9 +4688,10 @@
           "en": "Weight and balance / weight shift",
           "s": "P",
           "u": [
-            "agk-weight-balance"
+            "agk-weight-balance",
+            "fx-weight-balance-masse-centrage"
           ],
-          "gap": "Transport loading chart and %MAC examples needed."
+          "gap": "Weight shift and %MAC equations present; worked transport loading charts needed."
         },
         {
           "n": 2,
@@ -4840,11 +4882,13 @@
         {
           "n": 1,
           "en": "Wingtip vortices",
-          "s": "P",
+          "s": "C",
           "u": [
+            "agk-wing-design-devices-control-balance",
+            "agk-aerodynamics-lift-drag-equilibrium",
             "law-ats-surveillance-wake-rvsm"
           ],
-          "gap": "Induced drag mechanism needed."
+          "gap": ""
         },
         {
           "n": 2,
@@ -5029,9 +5073,10 @@
           "en": "Situational awareness",
           "s": "P",
           "u": [
+            "agk-situational-awareness-cockpit-setup",
             "agk-workload-information-processing-tem-uas"
           ],
-          "gap": "Multi-crew examples needed."
+          "gap": "Perceive-understand-project and cockpit setup covered; multi-crew SA examples needed."
         },
         {
           "n": 3,
@@ -5078,8 +5123,10 @@
         {
           "n": 3,
           "en": "Visibility, eye reference position and seat",
-          "s": "M",
-          "u": [],
+          "s": "C",
+          "u": [
+            "agk-situational-awareness-cockpit-setup"
+          ],
           "gap": ""
         }
       ]

@@ -1,5 +1,11 @@
 # Content review
 
+## Cross-guide coverage audit — 12 December 2026
+
+- Full structural inventory: 2110 items, 615 live units, zero unresolved references at baseline. 66 manually selected mappings corrected using existing unit text; no new aviation facts. Counts and exact item-level changes: [coverage audit](docs/coverage-audit-2026-12-12.md).
+- Distinguish mapping defects from actual knowledge gaps. Remaining semantic and source verification is open; no automatic status propagation or content merge. IATRA remains provisional.
+
+
 ## IATRA baseline mapping — 12 December 2026
 
 - TP 13524, third edition (August 2006), revised October 2014, official TC HTML: https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524. Transport Canada acknowledged; labels abbreviated for study mapping. The guide is a historical syllabus, not current legal authority; 700-series and other potentially changed references need reconciliation.
