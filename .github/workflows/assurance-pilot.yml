@@ -1,0 +1,26 @@
+name: Knowledge assurance pilot
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'feat/**'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_assurance.py
+      - run: python3 explorer/assurance.py > assurance-report.json
+      - run: python3 explorer/build_explorer.py --check
+      - run: node --test tests/*.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assurance-pilot
+          path: assurance-report.json
+          retention-days: 7
