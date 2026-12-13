@@ -39,7 +39,7 @@
 - Sources: [TC AIM RAC](https://tc.canada.ca/sites/default/files/2026-10/aim-2026-2_rac_en.pdf) 2.7.1(c).
 ***
 #### Pebble
-<!-- id: nav-gnss-rnav-pebble -->
+<!-- id: nav-gnss-rnav-pebble | recalls: ifr-rnav-gnss, plate-gnss-rnav-plate-traps, nav-gnss-principles-com-5, nav-t-routes-rnav -->
 
 - RNAV `database current, correct procedure/transition, RAIM/WAAS, mode/sensitivity enroute → terminal → approach, OBS/SUSP, missed sequencing | expired database: no IFR approach unless approved | GNSS alternate: RAIM/WAAS at ETA, C129 re-check before mid-point, dest–alt ≥100 NM (75 north)`
 - T `direct-to FAF may delete sequencing/protection | missed may not sequence until SUSP cancelled | “GPS direct” ≠ cleared route`

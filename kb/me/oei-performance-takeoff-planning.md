@@ -72,7 +72,7 @@
 - `T:` Vmc certification worst case is light/aft; performance worst case is heavy/hot/high/dirty.
 ***
 #### Pebble
-<!-- id: me-oei-performance-takeoff-planning-pebble | level: CPL ME -->
+<!-- id: me-oei-performance-takeoff-planning-pebble | level: CPL ME | recalls: me-essential-speeds-to-know-cold, me-oei-climb, me-accelerate-stop-accelerate-go, me-tkof-speeds-transport-category-distinctions-l4, me-takeoff-briefing-me, me-performance-calculations-required, me-w-b-me-traps -->
 
 - SPEEDS `Vmc = min control speed airborne, critical engine failed | Vsse = safe intentional OEI; Vmc + 10 if POH none | Vyse = OEI best rate, blue line | Vxse = OEI best angle`
 - OEI CLIMB `obstacle Vxse, rate Vyse | may be zero or negative (weight/DA/config/prop/surface) | safety = precomputed options | compute OEI ROC, SE service ceiling, gradients, accelerate-stop/go`

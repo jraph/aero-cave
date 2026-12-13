@@ -199,7 +199,7 @@ const gHit = i => !gFilter || (gFilter === 'e' ? i.e : gFilter === 'd' ? i.d : i
 const S = {q:'', p:'', k:'', c:'', g:'', l:'', e:''};
 let focusUnit = '';
 function readHash() {
-  const m = /^#x-([A-Za-z0-9]+)-([A-Za-z0-9]+)-([a-z0-9-]+?)(?:\.(PPL|CPL|IR|ME))?(\.e)?$/.exec(location.hash);
+  const m = /^#x-([A-Za-z0-9]+)-([A-Za-z0-9]+)-([a-z0-9-]+?)(?:\.(PPL|CPL|IR|ME|IATRA))?(\.e)?$/.exec(location.hash);
   S.p = S.k = S.c = S.g = S.l = S.e = '';
   const mg = /^#g-([a-z0-9-]+)$/.exec(location.hash); if (mg && G.has(mg[1])) { S.g = mg[1]; return; }
   const mu = /^#u-([a-z0-9-]+)$/.exec(location.hash); if (mu && !U.has(mu[1]) && (D.retired || {})[mu[1]]) mu[1] = D.retired[mu[1]];

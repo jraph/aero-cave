@@ -1,5 +1,29 @@
 # Content review
 
+## Hosted build and cache refresh — 13 December 2026
+
+- GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Subsequent push and PR validation passed (49070963203 and 49070968000).
+
+
+## Second mapping pass and hosted validation — 13 December 2026
+
+- 19 additional mapping revisions, including 3 upgrades; 85 revisions across two passes. Totals: 1015 C / 670 P / 425 M. No new aviation statements. See [coverage audit](docs/coverage-audit-2026-12-12.md).
+- Added read-only GitHub-hosted validation workflow: rebuild, audit, Python and Node tests, artifacts, and stale committed Explorer gate. Workflow execution must be confirmed separately.
+
+
+## Cross-guide coverage audit — 12 December 2026
+
+- Full structural inventory: 2110 items, 615 live units, zero unresolved references at baseline. 66 manually selected mappings corrected using existing unit text; no new aviation facts. Counts and exact item-level changes: [coverage audit](docs/coverage-audit-2026-12-12.md).
+- Distinguish mapping defects from actual knowledge gaps. Remaining semantic and source verification is open; no automatic status propagation or content merge. IATRA remains provisional.
+
+
+## IATRA baseline mapping — 12 December 2026
+
+- TP 13524, third edition (August 2006), revised October 2014, official TC HTML: https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524. Transport Canada acknowledged; labels abbreviated for study mapping. The guide is a historical syllabus, not current legal authority; 700-series and other potentially changed references need reconciliation.
+- Initial map: 91 C / 99 P / 75 M across 41 groups. Existing equivalent CAR mappings reused provisionally; manual subject mapping conservative. Verify each status against source unit and official guide before release. No essential/depth flags invented. Four candidate IDs were checked directly against their canonical files and resolved.
+- See [knowledge graph proposal](docs/knowledge-graph-recall.md). Generated Explorer and service worker must be rebuilt and tests run before release; no operational content changed in this baseline.
+
+
 ## Open verification items
 
 Carried from the retired CPAER coverage matrix; still open on 14 November 2026. Resolve each by source comparison in its own change.
@@ -501,3 +525,8 @@ Moved from the study cards on 19 October 2026. These are historical review recor
 
 - Source-scoped review, evidence and residual questions: [M1 pilot review](docs/m1-pilot-review.md), [bilingual CAR review](docs/car-bilingual-evidence-review.md), `explorer/assurance-pilot.json`.
 - Corrected oxygen mask/use qualifiers, takeoff-visibility precedence/recall, Canadian versus FAA VOR modality, unverified LNAV/VNAV row, PA-30 VNO/VA scope. All five pilot units and downstream candidates remain visibly provisional pending maintainer/source-scope review. No wider verification or regulatory currency after the recorded source editions is asserted.
+
+
+## M1 integration with IATRA branch — 2026-12-13 (PR #15)
+
+- Preserve all IATRA mappings, recall metadata and audits alongside the merged M1 corrections, evidence and provisional indicators. Oxygen recall metadata does not change the reviewed Markdown body. The combined build must pass both hosted workflows before release. Coverage counts are editorial mappings, not semantic verification. Remaining source and coverage issues tracked in #16–#19.

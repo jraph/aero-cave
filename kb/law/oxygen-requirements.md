@@ -19,7 +19,7 @@
 - `SRC:` CAR/RAC 605.31(1)–(2) tables and 605.32(1)–(3), bilingual XML consolidation 2026-11-30. Pressurized quantities: consult complete table; no operational authorization implied.
 ***
 #### Pebble
-<!-- id: law-oxygen-requirements-pebble | level: PPL CPL IR -->
+<!-- id: law-oxygen-requirements-pebble | level: PPL CPL IR | recalls: law-oxygen-oxyg-ne-car-605-31-32 -->
 
 - OXYGEN CAR 605.31–.32 `>10,000 to ≤13,000 ft cabin: each crew wears mask + uses oxygen for any part at those altitudes >30 min | >13,000: all aboard mask + oxygen throughout at those altitudes | unpressurized supply in 10–13 band: all crew + 10% passengers (min 1), entire period exceeding 30 min | exactly 13,000 stays in band | cabin-pressure altitude ASL ≠ AGL`
 - MASK `pilot at controls: ≥FL250 without quick-donning masks | >FL410 with`

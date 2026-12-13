@@ -1,6 +1,6 @@
 # Aero CAVE
 
-Compact Canadian pilot study notes for **PPL (PPAER) · CPL (CPAER) · instrument rating (INRAT) · multi-engine**, in English and French. Personal study aids, not flight authority.
+Compact Canadian pilot study notes for **PPL (PPAER) · CPL (CPAER) · instrument rating (INRAT) · multi-engine · IATRA**, in English and French. Personal study aids, not flight authority.
 
 **[Open Aero CAVE](https://jraph.github.io/aero-cave/)**: works offline once opened, installable from the browser menu.
 
@@ -9,11 +9,11 @@ Compact Canadian pilot study notes for **PPL (PPAER) · CPL (CPAER) · instrumen
 | Entry point | What you get |
 |---|---|
 | Subjects | The ontology's top concepts. A concept page groups its notes by type, shows the TC items filed under it with their coverage and gaps, and links broader, narrower and related concepts |
-| Training path | The TC guides in training order: PSTAR → PPAER → PPL flight test → CPAER → CPL flight test → ME flight test → INRAT → IFR flight test. Each shows item-by-item coverage (Covered / Partial / Missing), the guide's essential (✈) and commercial-depth marks, and the notes its items cite |
+| Training path | The TC guides in training order: PSTAR → PPAER → PPL flight test → CPAER → CPL flight test → ME flight test → INRAT → IFR flight test → IATRA. Each shows item-by-item coverage (Covered / Partial / Missing), the guide's essential (✈) and commercial-depth marks, and the notes its items cite |
 | Phase of flight | Weather brief, planning, departure, enroute, approach, emergencies, quick reference, Pebbles |
 | Note types | Knowledge, procedures and QRCs, formulas, exam traps, Pebbles, abbreviations and codes, aircraft data, sources: each is a filter across all subjects |
 | Search | Full text plus synonyms and abbreviations; **✕ Clear** or Esc resets |
-| Badges | ✈ = cited by an item TC marks essential; PPL / CPL / IR / ME = levels of the guides that cite the note (dashed = set by hand, no guide cites it yet) |
+| Badges | ✈ = cited by an item TC marks essential; PPL / CPL / IR / ME / IATRA = levels of the guides that cite the note (dashed = set by hand, no guide cites it yet) |
 
 EN, FR or both: bilingual tables show the chosen language column.
 
@@ -43,6 +43,7 @@ Markdown is the source of truth. Rules are in [AGENTS.md](AGENTS.md); the note f
 ```sh
 python3 explorer/build_explorer.py          # regenerate index.html (no dependencies)
 python3 explorer/build_explorer.py --audit  # concepts without kb files or knowledge notes, uncited notes
+python3 explorer/audit_coverage.py --json    # full two-way mapping audit; read-only candidates
 node --test tests/*.cjs                      # ontology, IDs, staleness, rendering, offline cache
 ```
 
