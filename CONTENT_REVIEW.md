@@ -1,5 +1,10 @@
 # Content review
 
+## Hosted build and cache refresh — 13 December 2026
+
+- GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Final clean hosted validation pending.
+
+
 ## Second mapping pass and hosted validation — 13 December 2026
 
 - 19 additional mapping revisions, including 3 upgrades; 85 revisions across two passes. Totals: 1015 C / 670 P / 425 M. No new aviation statements. See [coverage audit](docs/coverage-audit-2026-12-12.md).

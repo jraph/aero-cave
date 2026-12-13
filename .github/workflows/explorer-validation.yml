@@ -45,4 +45,4 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
       - name: Require committed Explorer to match source
-        run: git diff --exit-code -- index.html
+        run: git diff --exit-code --stat -- index.html

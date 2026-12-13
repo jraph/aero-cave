@@ -146,3 +146,7 @@ Reviewed the 27 P/M items returned by exact-label and explicit-section candidate
 | tp691/LIC/1 | 101.01 Interpretation (definitions) | P→P | `ifr-approach-types`, `law-night-definition` | Selected CAR definitions including approach categories; not complete section. |
 
 Revised totals: 1015 C / 670 P / 425 M. The first-pass table above is retained as historical evidence. CI workflow proposed for actual source build, tests and generated artifact; status must be checked, not presumed.
+
+## Hosted build — 13 December 2026
+
+GitHub Actions [push run 49070874208](https://github.com/jraph/aero-cave/actions/runs/49070874208) at `a0670fb`: build, structural audit, full JSON coverage audit, 3 Python tests and 12 Node tests succeeded. The committed-index gate correctly failed because the old generated file was stale. The exact runner-produced payload and build stamp were recovered from the diff, checked against the template and prior index, then committed together with the cache version bump. Final clean run is required.
