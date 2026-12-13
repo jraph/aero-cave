@@ -24,10 +24,17 @@ This is a mapping review. C means the current notes cover the guide topic. Instr
 | | 10 | M. The instrument note mentions a compass swing. The basic method and frequency still need source verification. |
 | | 11 | M. The notes cover reading technique. A ground and in-flight heading check procedure is missing. |
 
-Ten mappings or gap descriptions changed. Totals after rebuild are 618 live units and 2,110 syllabus items (1,018 C / 672 P / 420 M). Remaining essential items, commercial-depth items and flight-test mappings are tracked in #17.
+Ten compass mappings or gap descriptions changed. The follow-up below brings the batch total to 619 live units and 2,110 syllabus items (1,021 C / 669 P / 420 M). Remaining essential items, commercial-depth items and flight-test mappings are tracked in #17.
 
 ## Original #16 audit reconciliation
 
 The [batch 1 review](m2-review-2026-12-13.md#16--uncited-knowledge-and-duplicate-candidates) records 17 uncited knowledge units at the baseline. An eighteenth unit in the older audit, `law-ifr-general`, already had a syllabus citation at that baseline. Eleven of the 17 gained guide links. The audit still returns the same six intentionally standalone or provisional units: `law-flight-authorities-car-507`, `me-drag-hierarchy`, `q17-licence-type-licence-type`, `ref-source-authority-c04`, `ref-source-rating-frame-c13`, and `wx-met`.
 
 The two exact-match candidates are the same ones adjudicated in batch 1. Keep the repeated source-review warning and keep separate CAR 702 and 703 units for their distinct applicability. Regulatory verification of details in those units remains separate from duplicate adjudication.
+
+
+## Follow-up — CAR 602.32 airspeed limitations
+
+**Verified source scope, 2026-12-13.** Compared CAR 602.32(1)–(3) in the government section HTML and Justice Canada's [English XML](https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/eng/regulations/SOR-96-433.xml) and [French XML](https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/fra/reglements/DORS-96-433.xml), consolidated 2026-11-29. Cross-checked the cited section in [TP 12880](https://tc.canada.ca/node/28784), [TP 12881](https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examinations-commercial-pilot-licence-aeroplane-tp-12881) and [TP 13524](https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524), using the editions tracked in the syllabus. [CAR 602.32](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.32.html)
+
+**Mapping decision.** TP 12880/LOPS/27, TP 12881/LOPS/30 (essential), and TP 13524/LOPS/10 previously linked only to C150M POH limitations. Each now links to `law-airspeed-limitations-car-602-32` and moves P → C. The [canonical note and Pebble](../kb/law/general-operating-rules.md#airspeed-limitations--car-60232) cover both indicated-airspeed thresholds, the controlled-aerodrome clearance qualifier, the special aviation event certificate, and minimum safe speed for the flight configuration. The C150M note remains the source for that aircraft's own limitations. The remaining LOPS items are outside this review.

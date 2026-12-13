@@ -188,7 +188,7 @@
     {"n": 24, "en": "602.27 Aerobatics: prohibited areas and conditions", "s": "C", "u": ["law-aerobatic-manoeuvres"], "gap": "", "e": 1},
     {"n": 25, "en": "602.28 Aerobatics with passengers", "s": "C", "u": ["law-aerobatic-manoeuvres"], "gap": ""},
     {"n": 26, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": "", "e": 1},
-    {"n": 27, "en": "602.32 Airspeed limitations", "s": "P", "u": ["c150-airspeed-limitations"], "gap": "C150M POH limits only; 602.32 speed limits not stated."},
+    {"n": 27, "en": "602.32 Airspeed limitations", "s": "C", "u": ["law-airspeed-limitations-car-602-32"], "gap": ""},
     {"n": 28, "en": "602.34 Cruising altitudes and flight levels", "s": "C", "u": ["law-cruising-altitudes"], "gap": "", "e": 1},
     {"n": 29, "en": "602.35 Altimeter setting region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 30, "en": "602.36 Standard pressure region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
@@ -1036,7 +1036,7 @@
     {"n": 27, "en": "602.28 Aerobatics with passengers", "s": "C", "u": ["law-aerobatic-manoeuvres"], "gap": ""},
     {"n": 28, "en": "602.30 Fuel dumping", "s": "C", "u": ["law-fuel-dumping-602-30"], "gap": "", "d": 1},
     {"n": 29, "en": "602.31 Compliance with ATC instructions and clearances", "s": "C", "u": ["law-atc-clearances-instructions"], "gap": ""},
-    {"n": 30, "en": "602.32 Airspeed limitations", "s": "P", "u": ["c150-airspeed-limitations"], "gap": "C150M POH limits only; 602.32 speed limits not stated.", "e": 1},
+    {"n": 30, "en": "602.32 Airspeed limitations", "s": "C", "u": ["law-airspeed-limitations-car-602-32"], "gap": "", "e": 1},
     {"n": 31, "en": "602.34 Cruising altitudes and flight levels", "s": "C", "u": ["law-cruising-altitudes"], "gap": "", "e": 1},
     {"n": 32, "en": "602.35 Altimeter-setting region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
     {"n": 33, "en": "602.36 Standard pressure region", "s": "C", "u": ["ifr-altimeter-setting-standard-pressure-regions"], "gap": "", "e": 1},
@@ -2640,11 +2640,11 @@
         {
           "n": 10,
           "en": "602.32 Airspeed limits",
-          "s": "P",
+          "s": "C",
           "u": [
-            "c150-airspeed-limitations"
+            "law-airspeed-limitations-car-602-32"
           ],
-          "gap": "C150M POH limits only; 602.32 speed limits not stated."
+          "gap": ""
         },
         {
           "n": 11,
