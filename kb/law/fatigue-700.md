@@ -106,7 +106,7 @@
 <!-- id: law-fatigue-pebble | level: CPL -->
 
 - 700 DIV III `not 702, not medevac | records 24 mo | home base | meal ≥15 min/6 h | PED only after operator validation`
-- 700 WORK `60 h/7 d + 1 day/168 h + 4 days/672 h OR 70 h/7 d with 120 h free incl 5 local nights/504 h + no early/late/night + FDP≤12 + work≤24/48 | 192/28 d; 2200/365 d | reserve 33%, standby 100% | 700.61 WOCL: no following flight after scheduled >7 h | .62 FDP≤18 h and scheduled FLT≤16 h; other limits apply`
+- 700 WORK `60 h/7 d + 1 day/168 h + 4 days/672 h OR 70 h/7 d with 120 h free incl 5 local nights/504 h + no early/late/night + FDP≤12 + work≤24/48 | repeat >60/7 d only after 120 h free incl 5 local nights | 192/28 d; 2200/365 d | reserve 33%, standby 100% | 700.61 WOCL: no following flight after scheduled >7 h | .62 FDP≤18 h and scheduled FLT≤16 h; other limits apply`
 - 700 REST `disruptive → 1 local night | away: 4 h diff → 11 h, >4 h → 14 h | ≤3 night FDPs (02–0559) then local night; 5 with 3 h rest each + 56 h off`
 - 700 POSITIONING `excess ≤3 h → rest = work h | >3 h → work + excess, crew consent, ≤7 h`
 - 700 DELAY `<4 h → delayed time | 4–<10 h → initial +4 h | ≥10 h → rest | ≠ 604/702/medevac >3 h → +3 h`
