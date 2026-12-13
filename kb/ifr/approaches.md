@@ -64,7 +64,7 @@ Guidance, class, DA/MDA and alternate row per line: table in `ifr-approach-types
 #### FAF / FAP
 <!-- id: plate-faf-fap | from: 11 | also: ifr-plates | level: IR -->
 
-- FAF often Maltese-cross-like symbol on NPA; FAP for precision/APV intercept of final descent path.
+- NPA: FAF identifies the start of the final approach segment. Vertically guided PA/APV: PFAF marks where the designed glidepath intersects the published intermediate-segment glidepath intercept altitude (TC AIM 2026-2 GEN 5.1). Chart symbols transition incrementally; see `ifr-cap-transition-watch`.
 - `P:` before FAF/FAP flow: see `proc-before-faf-fawp-gate`.
 - `T:` after FAF, workload jumps; if not configured/briefed, go around or delay.
 ***
