@@ -5,19 +5,79 @@
       "issuer": "Government of Canada",
       "locator": "CAR 605.31",
       "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.31.html",
-      "versions": []
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2006-03-22",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "996725",
+              "section_xml_sha256": "fd1ce16674528b6ed66192c62834287c74caa6f4ed009fdc8bc9db2f9806c501"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "984987",
+              "section_xml_sha256": "ef4868851e272d8e97d3305add728498ec3f2e498dc8f8739f7cb3bfb22c4998"
+            }
+          }
+        }
+      ]
     },
     "car-605-32": {
       "issuer": "Government of Canada",
       "locator": "CAR 605.32",
       "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-605.32.html",
-      "versions": []
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2006-03-22",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "996743",
+              "section_xml_sha256": "23c7c6a8d459d0e17cc275c65290dc23a5263fb3bd171bc03beb44a1ac3c14a3"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "985005",
+              "section_xml_sha256": "b61be0cb91bacd513ffa5d63412b9b0d991cadb95dd715e1a37b26fd6a7907e3"
+            }
+          }
+        }
+      ]
     },
     "car-602-126": {
       "issuer": "Government of Canada",
       "locator": "CAR 602.126",
       "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.126.html",
-      "versions": []
+      "versions": [
+        {
+          "id": "2026-11-30",
+          "label": "Justice Canada bilingual XML consolidation dated 2026-11-30; root lastAmendedDate 2026-11-19",
+          "provision_last_amended": "2014-05-29",
+          "evidence": {
+            "en": {
+              "filename": "SOR-96-433.xml",
+              "document_sha256": "6d980b5777e5d6c01a06a41d39193b525d62edcda90e4d826da8c9674e1aa4dd",
+              "lims_id": "994432",
+              "section_xml_sha256": "506c9c8f1a84e4034cd0311911e0d1fa64592562768b2c6b40879d7dc94a9362"
+            },
+            "fr": {
+              "filename": "DORS-96-433.xml",
+              "document_sha256": "5a96df6f412d9a81eb83f6db6220f1001e452cbf449326911692ac860b7e7947",
+              "lims_id": "982694",
+              "section_xml_sha256": "ba0a1e3134f5d98c70cf616e906c60cb694d0fad3bdc8195ec57e4f479339418"
+            }
+          }
+        }
+      ]
     },
     "tc-aim": {
       "issuer": "Transport Canada",
@@ -61,11 +121,11 @@
       "sources": [
         {
           "id": "car-605-31",
-          "version": null
+          "version": "2026-11-30"
         },
         {
           "id": "car-605-32",
-          "version": null
+          "version": "2026-11-30"
         }
       ],
       "scope": {
@@ -74,7 +134,8 @@
         "conditions": "Cabin pressure altitude, duration, crew/passenger category, service type"
       },
       "questions": [
-        "Verify exact inclusivity, duration, supply versus use, mask equipment and operator applicability against current sections and both languages."
+        "Verify exact inclusivity, duration, supply versus use, mask equipment and operator applicability against current sections and both languages.",
+        "Bilingual XML review: both versions require wearing a mask AND using supplemental oxygen under 605.32(1)–(2); current note/Pebble explicitly mention use only. Preserve both requirements. Preserve distinct duration language of supply table versus use rule. Verify 605.31(2) table/notes before claiming comprehensive pressurized-aircraft coverage."
       ],
       "downstream_candidates": [
         "law-oxygen-requirements-pebble"
@@ -136,7 +197,7 @@
       "sources": [
         {
           "id": "car-602-126",
-          "version": null
+          "version": "2026-11-30"
         },
         {
           "id": "cap-gen",
@@ -151,7 +212,8 @@
         "conditions": "RVR and visibility reports"
       },
       "questions": [
-        "Verify statutory precedence and exceptions against exact current wording; compare the linked trap for ambiguity."
+        "Verify statutory precedence and exceptions against exact current wording; compare the linked trap for ambiguity.",
+        "Bilingual XML review: 602.126(2)(a) accepts reported RVR at or above the minimum even if ground visibility is lower; (b) includes low, straddling and unreported RVR; (c) requires BOTH RVR and ground visibility unreported. Trap's 'lowest RVR' wording needs clarification for variable reports; confirm CAP treatment and operating authorization. Do not treat visibility compliance as general takeoff authorization."
       ],
       "downstream_candidates": [
         "ifr-takeoff-visibility-rvr-trap",
