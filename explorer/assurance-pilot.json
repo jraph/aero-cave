@@ -87,6 +87,12 @@
         {
           "id": "2026-1",
           "label": "TC AIM 2026-1 (edition cited in existing VOR note; not reverified)"
+        },
+        {
+          "id": "2026-2",
+          "label": "TC AIM, October 1 2026, COM 4.5.1–4.5.2 p. 94",
+          "document_sha256": "cf6740f44be9a37ee9bcca68d6e8c5683a0da95d2af81d7ac54b2b935357102a",
+          "language": "en"
         }
       ]
     },
@@ -94,13 +100,27 @@
       "issuer": "FAA",
       "locator": "AIM 1-1-4",
       "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
-      "versions": []
+      "versions": [
+        {
+          "id": "observed-2026-12-13",
+          "label": "FAA AIM 1-1-4 official web text observed 2026-12-13; publication revision not established",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "version_kind": "retrieval_snapshot"
+        }
+      ]
     },
     "cap-gen": {
       "issuer": "NAV CANADA",
       "locator": "CAP GEN, alternate/takeoff minima",
       "url": "https://www.navcanada.ca/en/aeronautical-information/operational-guides.aspx",
-      "versions": []
+      "versions": [
+        {
+          "id": "2026-03-19",
+          "label": "CAP GEN effective 2026-03-19 to 2026-05-14, pp. 31–32",
+          "document_sha256": "f391dc988483dac2bf34842221aa0eac3d605faa37bbb4f514f6ac6eb8af9ada",
+          "language": "en"
+        }
+      ]
     },
     "pa30-handbook": {
       "issuer": "Aircraft Publications / Piper (as cited in existing card)",
@@ -109,7 +129,9 @@
       "versions": [
         {
           "id": "section2-rev1-1996-12-31",
-          "label": "Second issue, Section 2 rev. 1 (1996-12-31), as cited in card; applicability unconfirmed"
+          "label": "PA-30 POH/AFM Section 2 p. 2-2 rev. 1996-12-31",
+          "document_sha256": "7c3570d584e2ca55aece3ecd2b726ce0082677f3b6e1c2f37cdc4c952a2349fe",
+          "language": "en"
         }
       ]
     }
@@ -134,11 +156,58 @@
         "conditions": "Cabin pressure altitude, duration, crew/passenger category, service type"
       },
       "questions": [
-        "Verify exact inclusivity, duration, supply versus use, mask equipment and operator applicability against current sections and both languages.",
-        "Bilingual XML review: both versions require wearing a mask AND using supplemental oxygen under 605.32(1)–(2); current note/Pebble explicitly mention use only. Preserve both requirements. Preserve distinct duration language of supply table versus use rule. Verify 605.31(2) table/notes before claiming comprehensive pressurized-aircraft coverage."
+        "Maintainer review of edited bilingual note/Pebble; actual oxygen equipment/operation context and pressurized-aircraft quantities remain outside full verification."
       ],
       "downstream_candidates": [
         "law-oxygen-requirements-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "131aa73f051d7e6eb1a79a12f7a4e3d87e941a3f2449aa37792f0e902c9d991a",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAR 605.31(1), 605.32(1)–(3); 605.31(2) only table referral; bilingual snapshot 2026-11-30",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "car-605-31",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "car-605-32",
+            "version": "2026-11-30"
+          }
+        ],
+        "downstream_digests": {
+          "law-oxygen-requirements-pebble": "42a875e61129e0946720dd9860170fe8332bcd1274ae42b8483e13f83daedf6d"
+        }
+      },
+      "context_cases": [
+        {
+          "context": "10,000 ft cabin-pressure altitude",
+          "assessment": "not_applicable",
+          "reason": "605.32(1) above 10,000, not at threshold"
+        },
+        {
+          "context": "13,000 ft for >30 min",
+          "assessment": "applicable",
+          "reason": "605.32(1) crew mask + supplemental oxygen; 605.32(2) not triggered solely by 13,000"
+        },
+        {
+          "context": "13,001 ft",
+          "assessment": "applicable",
+          "reason": "605.32(2) all aboard throughout at altitude"
+        },
+        {
+          "context": "FL410 with quick-donning masks",
+          "assessment": "not_applicable",
+          "reason": "605.32(3)(b) only above FL410; other oxygen rules still apply"
+        },
+        {
+          "context": "FL250 without quick-donning masks",
+          "assessment": "applicable",
+          "reason": "605.32(3)(a) at or above FL250"
+        }
       ]
     },
     {
@@ -147,11 +216,11 @@
       "sources": [
         {
           "id": "tc-aim",
-          "version": "2026-1"
+          "version": "2026-2"
         },
         {
           "id": "faa-aim",
-          "version": null
+          "version": "observed-2026-12-13"
         }
       ],
       "scope": {
@@ -160,10 +229,53 @@
         "conditions": "Check method and equipment"
       },
       "questions": [
-        "Confirm current Canadian versus US authority, tolerance, modality, and scope; check whether recall preserves distinction."
+        "TC AIM 2026-2 English checked; no French AIM edition provided. Do not treat FAA VOT tolerance or check regime as Canadian requirement. Other navigation-aid content remains outside review."
       ],
       "downstream_candidates": [
         "ifr-navaid-checks-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "798860626e0035f05bf7830d9ffb971a48e671239b2b80180959b677b513074c",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "Canadian dual/airborne receiver-check guidance and FAA VOT/ground reference only; other navaid statements not reverified",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "faa-aim",
+            "version": "observed-2026-12-13"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-navaid-checks-pebble": "c3b4683f9f5a15097074f81c5c838302ab87a160c4b939c39bec9d3242f214c6"
+        }
+      },
+      "context_cases": [
+        {
+          "context": "Canadian dual difference exactly 4°",
+          "assessment": "not_applicable",
+          "reason": "TC AIM investigation trigger is >4°; not proof of serviceability"
+        },
+        {
+          "context": "Canadian dual difference 5°",
+          "assessment": "applicable",
+          "reason": "investigate and correct if necessary before IFR use"
+        },
+        {
+          "context": "Canadian airborne error 6°",
+          "assessment": "not_applicable",
+          "reason": "TC AIM adverse threshold is more than 6°"
+        },
+        {
+          "context": "Canadian VOT ground test requirement",
+          "assessment": "unknown",
+          "reason": "TC AIM passages reviewed do not establish FAA-specific rule in Canada"
+        }
       ]
     },
     {
@@ -172,11 +284,11 @@
       "sources": [
         {
           "id": "tc-aim",
-          "version": null
+          "version": "2026-2"
         },
         {
           "id": "cap-gen",
-          "version": null
+          "version": "2026-03-19"
         }
       ],
       "scope": {
@@ -185,10 +297,44 @@
         "conditions": "Usable approach class, runway suitability, equipment and forecast"
       },
       "questions": [
-        "Canonical unit explicitly flags LNAV/VNAV row as unverified; Pebble omits uncertainty. Resolve against current primary sources and preserve qualification until resolved."
+        "March CAP edition expired May 14; obtain current CAP GEN and authoritative LNAV/VNAV row clarification. Existing canonical note/Pebble now explicitly provisional."
       ],
       "downstream_candidates": [
         "ifr-alternate-minima-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "1b8b579387a6d1c832827ad62aeee4a52bae7f5bb3c6e35c29bac4eef6ffb7bd",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAP GEN 2026-03-19 pp. 31–32, fixed-wing alternate table and satellite eligibility; current edition and LNAV/VNAV row unresolved",
+        "outcome": "partial_unresolved",
+        "sources_used": [
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-alternate-minima-pebble": "d85ae24e7d8ab851269c2901468065672352f466c842cd4bd69d51a4f5f4b406"
+        }
+      },
+      "context_cases": [
+        {
+          "context": "LPV/LP only under RNAV (GNSS) alternate credit",
+          "assessment": "not_applicable",
+          "reason": "reviewed CAP excludes credit for these lines"
+        },
+        {
+          "context": "LNAV/VNAV with barometric certification",
+          "assessment": "conditional",
+          "reason": "other satellite conditions and current CAP still matter"
+        },
+        {
+          "context": "Which weather-minima row for LNAV/VNAV",
+          "assessment": "unknown",
+          "reason": "reviewed CAP does not explicitly assign row"
+        }
       ]
     },
     {
@@ -201,7 +347,7 @@
         },
         {
           "id": "cap-gen",
-          "version": null
+          "version": "2026-03-19"
         }
       ],
       "scope": {
@@ -212,12 +358,51 @@
         "conditions": "RVR and visibility reports"
       },
       "questions": [
-        "Verify statutory precedence and exceptions against exact current wording; compare the linked trap for ambiguity.",
-        "Bilingual XML review: 602.126(2)(a) accepts reported RVR at or above the minimum even if ground visibility is lower; (b) includes low, straddling and unreported RVR; (c) requires BOTH RVR and ground visibility unreported. Trap's 'lowest RVR' wording needs clarification for variable reports; confirm CAP treatment and operating authorization. Do not treat visibility compliance as general takeoff authorization."
+        "Confirm current CAP and operator-specific authorization; other departure/obstacle procedure claims not reviewed. Exact statutory straddling wording retained."
       ],
       "downstream_candidates": [
         "ifr-takeoff-visibility-rvr-trap",
         "ifr-departure-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "1f199615b8d0311e59dab5f8efc8e3306777a0af631e9fcec43f825462c96226",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "CAR 602.126(1)–(2) bilingual snapshot 2026-11-30; visibility precedence, not total departure authorization or current CAP minima",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "car-602-126",
+            "version": "2026-11-30"
+          }
+        ],
+        "downstream_digests": {
+          "ifr-takeoff-visibility-rvr-trap": "3049cf4db98d6574dea58388de86add2bbcf1b316da56dfb9bb948a5c32b7da0",
+          "ifr-departure-pebble": "7ef19c451e61078e198a566e385ed67e9611b3c955ccc76c00d29301587503cd"
+        }
+      },
+      "context_cases": [
+        {
+          "context": "RVR reported >= applicable min; ground vis lower",
+          "assessment": "applicable",
+          "reason": "RVR governs under (2)(a), not general authorization"
+        },
+        {
+          "context": "RVR straddles min; ground vis reported",
+          "assessment": "applicable",
+          "reason": "ground vis governs under (2)(b)(ii)"
+        },
+        {
+          "context": "RVR below min; ground vis unreported",
+          "assessment": "not_applicable",
+          "reason": "PIC fallback unavailable under (2)(c)"
+        },
+        {
+          "context": "Both reports absent",
+          "assessment": "conditional",
+          "reason": "PIC observed runway visibility governs under (2)(c); must meet minimum"
+        }
       ]
     },
     {
@@ -234,10 +419,44 @@
         "conditions": "AFM revision, modifications, supplements, placards, weight and speed units"
       },
       "questions": [
-        "Confirm exact aircraft AFM, revision, supplements and configuration before applying limitations; verify CAS/IAS and mph/kt."
+        "Actual aircraft configuration, approved AFM, supplements and ASI calibration unknown. Section 2 p. 2-2 does not establish linear VA interpolation; other aircraft card claims not reverified."
       ],
       "downstream_candidates": [
         "pa30-pebble"
+      ],
+      "review": {
+        "date": "2026-12-13",
+        "digest": "596efe5a3edf531492cd8df8f3e63d1719cf831a0c518de224955ff8328930d9",
+        "evidence": "docs/m1-pilot-review.md",
+        "reviewer": "Editorial source comparison; maintainer sign-off pending",
+        "scope": "Provided handbook Section 2 p. 2-2 3600 lb configuration, numeric speed table only; actual aircraft serial/supplements not established",
+        "outcome": "supported_with_corrections",
+        "sources_used": [
+          {
+            "id": "pa30-handbook",
+            "version": "section2-rev1-1996-12-31"
+          }
+        ],
+        "downstream_digests": {
+          "pa30-pebble": "ca1775a7e86ab2b3c6689c54debb0f86d9cf56c16987bb67327b16fcfd6a3b10"
+        }
+      },
+      "context_cases": [
+        {
+          "context": "Matching normally aspirated handbook configuration, 3600 lb",
+          "assessment": "conditional",
+          "reason": "published values only; aircraft AFM/supplements must agree"
+        },
+        {
+          "context": "Actual aircraft with gross-weight STC",
+          "assessment": "unknown",
+          "reason": "applicability requires specific supplement"
+        },
+        {
+          "context": "VA at unlisted weight",
+          "assessment": "unknown",
+          "reason": "page gives two published points; no interpolation established"
+        }
       ]
     }
   ]

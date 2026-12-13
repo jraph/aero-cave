@@ -323,6 +323,8 @@ def build():
         "sections": sections,
         "retired": retired,
     }
+    from assurance import explorer_flags, REGISTRY
+    data["assurance"] = explorer_flags(data, json.loads(REGISTRY.read_text(encoding="utf-8")))
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     stamp = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:12]
     html = TPL.read_text(encoding="utf-8").replace("/*__DATA__*/null", payload).replace("__BUILD__", stamp)

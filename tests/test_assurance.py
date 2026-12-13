@@ -5,7 +5,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "explorer"))
-from assurance import REGISTRY, report, impact
+from assurance import REGISTRY, report, impact, explorer_flags
 from build_explorer import build
 
 class AssuranceTest(unittest.TestCase):
@@ -26,6 +26,24 @@ class AssuranceTest(unittest.TestCase):
         self.assertIn("ifr-alternate-minima", {r["unit"] for r in rows})
         self.assertIn("ifr-departure-takeoff-minima", {r["unit"] for r in rows})
         self.assertTrue(all(r["downstream_candidates"] for r in rows))
+
+    def test_evidence_and_provisional_flags(self):
+        rows = report(self.data, self.registry)
+        flags = explorer_flags(self.data, self.registry)
+        for r in rows:
+            self.assertTrue(r["review_matches_content"], r["unit"])
+            self.assertFalse(r["downstream_changed"], r["unit"])
+            self.assertTrue(r["context_cases"])
+            self.assertEqual(flags[r["unit"]], "provisional")
+            for target in r["downstream_candidates"]:
+                self.assertEqual(flags[target], "provisional")
+        self.assertEqual(flags, self.data["assurance"])
+
+    def test_invalid_context_assessment_rejected(self):
+        reg = copy.deepcopy(self.registry)
+        reg["units"][0]["context_cases"][0]["assessment"] = "universal"
+        with self.assertRaises(ValueError):
+            report(self.data, reg)
 
     def test_unknown_source_version_rejected(self):
         reg = copy.deepcopy(self.registry)

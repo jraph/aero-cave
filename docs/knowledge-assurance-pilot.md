@@ -16,11 +16,15 @@ For every scoped statement, compare the exact primary source and its effective e
 W3C PROV-O (https://www.w3.org/TR/prov-o/): stable source and unit identities can have version-specific prov:Entity instances linked with prov:specializationOf. A documented review is a prov:Activity which prov:used identified source and knowledge versions. A responsible reviewer may be a prov:Agent when evidenced. Only assert prov:wasDerivedFrom when actual derivation is established; candidate source and downstream links are not PROV derivation assertions. Use prov:wasRevisionOf only for known revisions. No RDF export or runtime is required for the pilot.
 
 ## Findings and scope
-The existing alternate-minima canonical note explicitly flags the LNAV/VNAV classification as not supported by a current primary source; the corresponding Pebble presents it without the caveat. Review and correct under #19/#27 before treating the claim as verified. Canadian/FAA VOR rules, oxygen boundaries, takeoff visibility and PA-30 configuration remain open. The online CAR section pages could not be fully retrieved during this pass; no new regulatory claim or source currency is certified. Existing cited editions are candidate evidence only.
+The existing alternate-minima canonical note explicitly flags the LNAV/VNAV classification as not supported by a current primary source; the corresponding Pebble presents it without the caveat. Review and correct under #19/#27 before treating the claim as verified. Canadian/FAA VOR rules, oxygen boundaries, takeoff visibility and PA-30 configuration remain open. Subsequent bilingual CAR XML source comparison and corrections are recorded in docs/m1-pilot-review.md; currency after the supplied snapshot is not asserted. Existing cited editions are candidate evidence only.
 
 ## Run
     python3 explorer/assurance.py
     python3 explorer/assurance.py --source cap-gen
     python3 -m unittest discover -s tests -p test_assurance.py
 
-Output is deterministic JSON. The existing Explorer is unchanged; the pilot does not yet expose statuses in the UI or automatically traverse all procedures/recall edges. Those, review-event history, richer claim-level scope and source-version change detection require further review and are not represented as complete. Keep #27/#28 open pending primary-source verification and maintainer review. Integration with #29/#31 should follow the pilot.
+Output is deterministic JSON. The Explorer exposes provisional flags on the five pilot units and their editorial downstream candidates; the report does not automatically traverse all procedures/recall edges. Those, review-event history, richer claim-level scope and source-version change detection require further review and are not represented as complete. Keep #27/#28 open pending primary-source verification and maintainer review. Integration with #29/#31 should follow the pilot.
+
+## M1 implementation disposition
+
+See [pilot review](m1-pilot-review.md). The scoped model, evidence register, contextual examples, deterministic impact reporting, UI flags and pilot tests are implemented. Maintainer acceptance and full-source/currency follow-up remain separate. The previously pending XML inventory was reproduced against both local files; raw source copies are not redistributed.

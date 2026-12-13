@@ -6,10 +6,10 @@ import json
 import re
 from datetime import date
 from pathlib import Path
-from build_explorer import build
 
 REGISTRY = Path(__file__).with_name("assurance-pilot.json")
 STATUSES = {"unreviewed", "needs_review", "verified_within_scope", "disputed", "incorrect"}
+APPLICABILITY = {"applicable", "not_applicable", "conditional", "unknown"}
 FACETS = {"jurisdiction", "operator", "flight_rules", "aircraft", "phase", "conditions", "crew", "effective_period"}
 def digest(unit):
     # Semantic review binds both heading and Markdown body, not generated HTML.
@@ -59,6 +59,22 @@ def report(data, registry):
         current = digest(units[u])
         effective = status
         review = record.get("review")
+        if review:
+            if any(not review.get(k) for k in ("date", "digest", "evidence", "reviewer", "scope")):
+                raise ValueError(f"{u}: incomplete review evidence")
+            date.fromisoformat(review["date"])
+            if not re.fullmatch(r"[0-9a-f]{64}", review["digest"]):
+                raise ValueError(f"{u}: invalid reviewed digest")
+            for ref in review.get("sources_used", []):
+                if ref not in refs or ref["version"] is None:
+                    raise ValueError(f"{u}: review must use an identified source candidate version")
+            for target, recorded in review.get("downstream_digests", {}).items():
+                if target not in candidates or not re.fullmatch(r"[0-9a-f]{64}", recorded):
+                    raise ValueError(f"{u}: invalid downstream review digest")
+        cases = record.get("context_cases", [])
+        for case in cases:
+            if case.get("assessment") not in APPLICABILITY or not case.get("context") or not case.get("reason"):
+                raise ValueError(f"{u}: invalid contextual assessment")
         if status == "verified_within_scope":
             if not review or any(not review.get(k) for k in ("date", "digest", "evidence", "reviewer", "scope")):
                 raise ValueError(f"{u}: verified status needs dated, scoped evidence and reviewer")
@@ -72,6 +88,9 @@ def report(data, registry):
         rows.append({"unit":u, "status":status, "effective_status":effective,
                      "content_sha256":current, "scope":scope, "sources":refs,
                      "questions":record.get("questions", []), "review":review,
+                     "review_matches_content": bool(review and review["digest"] == current),
+                     "downstream_changed": sorted(target for target, recorded in (review or {}).get("downstream_digests", {}).items() if digest(units[target]) != recorded),
+                     "context_cases": cases,
                      "applicability":"unknown_without_context",
                      "downstream_candidates":sorted(candidates),
                      "assessed_by":sorted(assessed.get(u, set())),
@@ -83,7 +102,20 @@ def impact(rows, source, version=None):
     return [row for row in rows if any(ref["id"] == source and
             (version is None or ref["version"] in (None, version)) for ref in row["sources"])]
 
+def explorer_flags(data, registry):
+    """Only pilot units and editorial downstream candidates; no automatic approval."""
+    flags = {}
+    for row in report(data, registry):
+        if row["effective_status"] != "verified_within_scope":
+            flags[row["unit"]] = "provisional"
+            for u in row["downstream_candidates"]:
+                flags[u] = "provisional"
+        for u in row["downstream_changed"]:
+            flags[u] = "provisional"
+    return dict(sorted(flags.items()))
+
 def main():
+    from build_explorer import build
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", help="source identity to inspect for potential impacts")
     parser.add_argument("--version", help="source version; unknown references remain candidates")

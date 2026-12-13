@@ -495,3 +495,9 @@ Moved from the study cards on 19 October 2026. These are historical review recor
 - Current CAP/eCAPGEN cycle and product limitations checked `2026-07-10`.
 - Trigger NOTAM/AIP SUP workflow: AIC `009/2026`.
 - Future PFAF/lightning-bolt depiction: AIC `013/2026`, implementation begins `2026-10-29`.
+
+
+## M1 pilot — 2026-12-13 (PR #36)
+
+- Source-scoped review, evidence and residual questions: [M1 pilot review](docs/m1-pilot-review.md), [bilingual CAR review](docs/car-bilingual-evidence-review.md), `explorer/assurance-pilot.json`.
+- Corrected oxygen mask/use qualifiers, takeoff-visibility precedence/recall, Canadian versus FAA VOR modality, unverified LNAV/VNAV row, PA-30 VNO/VA scope. All five pilot units and downstream candidates remain visibly provisional pending maintainer/source-scope review. No wider verification or regulatory currency after the recorded source editions is asserted.
