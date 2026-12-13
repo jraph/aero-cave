@@ -24,3 +24,5 @@ Versioned source and knowledge entities specialize stable identities; the docume
 - Wider semantic audit, current CAP, actual aircraft supplements, publication change automation, broader typed applicability and reviewer approval: tracked in existing issues; no automatic inference or whole-KB certification.
 
 The public Justice Canada index checked 2026-12-13 reports current to 2026-11-29, last amended 2026-11-19; XML consolidation date field is 2026-11-30. No post-snapshot regulatory currency guarantee. Both language files' SHA-256 and three section fingerprints reproduced from project copies. CAP and AFM remain version-scoped.
+
+The report distinguishes candidate-source versions at review time from current candidates, detects source-reference changes and content changes, reports per-facet unknown/explicit states, and discovers exact unit-ID cross-references as additional potential downstream candidates. A partial review cannot be promoted to verified solely by editing the status. `--version` identifies the affected prior edition; unknown-version references remain review candidates. No computed legal conclusion follows from the contextual fixtures.

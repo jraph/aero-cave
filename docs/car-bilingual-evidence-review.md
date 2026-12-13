@@ -26,3 +26,7 @@ Local project copies of SOR-96-433.xml (en) and DORS-96-433.xml (fr), both Justi
 The standard-library parser inventories selected sections and rejects unmatched snapshot dates. No runtime dependency or external upload. This report does not infer bilingual semantic equivalence; that remains editorial review. The existing pilot report can now filter by the recorded CAR snapshot version. Future change detection should compare provision fingerprints and separately adjudicate legal meaning; provenance candidates are not asserted derivation.
 
 The three other pilot areas (VOR, alternate minima, PA-30) still require source-specific review. Keep #27/#28 open.
+
+## Follow-up
+
+See [M1 source-scoped pilot review](m1-pilot-review.md) for subsequent canonical corrections and scoped evidence. The review described above preceded those corrections; the current pilot retains provisional flags and maintainer acceptance remains pending.

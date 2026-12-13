@@ -180,7 +180,17 @@
         ],
         "downstream_digests": {
           "law-oxygen-requirements-pebble": "42a875e61129e0946720dd9860170fe8332bcd1274ae42b8483e13f83daedf6d"
-        }
+        },
+        "source_candidates": [
+          {
+            "id": "car-605-31",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "car-605-32",
+            "version": "2026-11-30"
+          }
+        ]
       },
       "context_cases": [
         {
@@ -253,7 +263,17 @@
         ],
         "downstream_digests": {
           "ifr-navaid-checks-pebble": "c3b4683f9f5a15097074f81c5c838302ab87a160c4b939c39bec9d3242f214c6"
-        }
+        },
+        "source_candidates": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "faa-aim",
+            "version": "observed-2026-12-13"
+          }
+        ]
       },
       "context_cases": [
         {
@@ -317,7 +337,17 @@
         ],
         "downstream_digests": {
           "ifr-alternate-minima-pebble": "d85ae24e7d8ab851269c2901468065672352f466c842cd4bd69d51a4f5f4b406"
-        }
+        },
+        "source_candidates": [
+          {
+            "id": "tc-aim",
+            "version": "2026-2"
+          },
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ]
       },
       "context_cases": [
         {
@@ -380,7 +410,17 @@
         "downstream_digests": {
           "ifr-takeoff-visibility-rvr-trap": "3049cf4db98d6574dea58388de86add2bbcf1b316da56dfb9bb948a5c32b7da0",
           "ifr-departure-pebble": "7ef19c451e61078e198a566e385ed67e9611b3c955ccc76c00d29301587503cd"
-        }
+        },
+        "source_candidates": [
+          {
+            "id": "car-602-126",
+            "version": "2026-11-30"
+          },
+          {
+            "id": "cap-gen",
+            "version": "2026-03-19"
+          }
+        ]
       },
       "context_cases": [
         {
@@ -439,7 +479,13 @@
         ],
         "downstream_digests": {
           "pa30-pebble": "ca1775a7e86ab2b3c6689c54debb0f86d9cf56c16987bb67327b16fcfd6a3b10"
-        }
+        },
+        "source_candidates": [
+          {
+            "id": "pa30-handbook",
+            "version": "section2-rev1-1996-12-31"
+          }
+        ]
       },
       "context_cases": [
         {
