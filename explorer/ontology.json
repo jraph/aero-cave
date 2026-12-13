@@ -10,7 +10,7 @@
     {"id": "aircraft", "en": "Aircraft data", "fr": "Données avion"},
     {"id": "source", "en": "Sources", "fr": "Sources"}
   ],
-  "paths": [{"id": "PPL", "en": "PPL · Private (PPAER)", "fr": "PPL · Privé (PPAER)"}, {"id": "CPL", "en": "CPL · Commercial (CPAER)", "fr": "CPL · Professionnel (CPAER)"}, {"id": "IR", "en": "IR · Instrument (INRAT)", "fr": "IFR · Vol aux instruments (INRAT)"}, {"id": "ME", "en": "ME · Multi-engine", "fr": "Multimoteur"}],
+  "paths": [{"id": "PPL", "en": "PPL · Private (PPAER)", "fr": "PPL · Privé (PPAER)"}, {"id": "CPL", "en": "CPL · Commercial (CPAER)", "fr": "CPL · Professionnel (CPAER)"}, {"id": "IR", "en": "IR · Instrument (INRAT)", "fr": "IFR · Vol aux instruments (INRAT)"}, {"id": "ME", "en": "ME · Multi-engine", "fr": "Multimoteur"}, {"id": "IATRA", "en": "IATRA · Two-crew type rating", "fr": "IATRA · Qualification de type deux pilotes"}],
   "kb": {
     "MET": {"dir": "kb/met", "en": "Knowledge · Meteorology", "fr": "Connaissances · Météorologie"},
     "IFR": {"dir": "kb/ifr", "en": "Knowledge · IFR & INRAT", "fr": "Connaissances · IFR et INRAT"},
