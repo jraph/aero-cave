@@ -1,5 +1,11 @@
 # Content review
 
+## M2 batch 2 / M3 structural assurance — 13 December 2026
+
+- Base: merged PR #37 (35f0a33). Reviewed CAR 700.19, .60, .62 and .70 in Justice Canada EN/FR XML current 2026-11-29, last amended 2026-11-19; compared .60/.70 to official web text (older snapshots). Added scoped augmented crew and reserve notes and Pebble; original TP 13524 historical numbers retained with partial coverage.
+- See [batch 2 review](docs/m2-batch2-review.md) for source scope, fixture limitations, residual verification and structural exceptions.
+- Structural validation and numerical regression fixtures added; hosted CI and generated Explorer consistency must pass before release.
+
 ## M2 source and mapping review — 13 December 2026
 
 - [Batch 1 evidence and dispositions](docs/m2-review-2026-12-13.md): 17 baseline uncited knowledge units reviewed, 11 linked, six retained without forced links; two exact duplicate candidates adjudicated. Eighteen guide items revised; two historical IATRA fatigue topics moved M→P. Added scoped CAR 700.29/.61/.62 knowledge, corrected nose-high training flow, publication cycles and PFAF terminology. Full semantic review and outstanding source verification remain open. Expected totals 616 live units / 2,110 items (1,015 C / 672 P / 423 M); hosted rebuild and release gate pending.
