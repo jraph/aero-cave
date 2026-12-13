@@ -17,7 +17,38 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -p test_assurance.py
       - run: python3 explorer/assurance.py > assurance-report.json
-      - run: python3 explorer/build_explorer.py --check
+      - name: Verify committed Explorer matches generated source
+        run: |
+          python3 - <<'PY'
+          import json, re, sys, hashlib
+          from pathlib import Path
+          sys.path.insert(0, "explorer")
+          from build_explorer import build
+          committed = Path("index.html").read_text(encoding="utf-8")
+          generated, data, _ = build()
+          if committed != generated:
+              old_payload = re.search(r'<script id="data" type="application/json">(.*?)</script>', committed, re.S).group(1)
+              new_payload = re.search(r'<script id="data" type="application/json">(.*?)</script>', generated, re.S).group(1)
+              old = json.loads(old_payload)
+              print("Committed payload hash:", hashlib.sha256(old_payload.encode()).hexdigest()[:12])
+              print("Generated payload hash:", hashlib.sha256(new_payload.encode()).hexdigest()[:12])
+              for k in sorted(set(old) | set(data)):
+                  if old.get(k) != data.get(k):
+                      print("Differing payload key:", k)
+                      if k == "sections":
+                          old_units = {s["u"]: s for s in old[k]}
+                          for s in data[k]:
+                              prev = old_units.get(s["u"], {})
+                              for field in set(prev) | set(s):
+                                  if prev.get(field) != s.get(field):
+                                      print(s["u"], field, repr(prev.get(field))[:500], "->", repr(s.get(field))[:500])
+                      elif k == "assurance":
+                          print(old.get(k), data.get(k))
+              n = next((i for i, (a, b) in enumerate(zip(committed, generated)) if a != b), min(len(committed), len(generated)))
+              print("First difference:", n, repr(committed[max(0,n-50):n+100]), repr(generated[max(0,n-50):n+100]))
+              raise SystemExit("index.html is stale")
+          print("index.html matches source exactly")
+          PY
       - run: node --test tests/*.cjs
       - uses: actions/upload-artifact@v4
         with:
