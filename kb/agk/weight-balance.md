@@ -16,7 +16,7 @@
 - FWD CG: stable↑ stall↑ elevator/flare↓. AFT CG: stable↓ stall/spin recovery worse.
 ***
 #### Pebble
-<!-- id: agk-weight-balance-pebble | level: PPL CPL IR -->
+<!-- id: agk-weight-balance-pebble | level: PPL CPL IR | recalls: agk-weight-balance -->
 
 - W&B `moment = weight × arm | CG = Σmoment / Σweight | shift: weight × distance shifted | within max gross ≠ within CG | check takeoff + landing + zero-fuel | FWD CG: stable↑ stall↑ flare authority↓ | AFT CG: stable↓, stall/spin recovery worse`
 ***

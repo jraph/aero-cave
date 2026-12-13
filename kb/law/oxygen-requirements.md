@@ -17,7 +17,7 @@
 | Pilot mask / Masque | Pilot at controls: mask required at/above FL250 without quick-donning masks; above FL410 with quick-donning masks. | Pilote aux commandes : masque à FL250 ou plus sans masque à pose rapide; au-dessus FL410 avec masque à pose rapide. |
 ***
 #### Pebble
-<!-- id: law-oxygen-requirements-pebble | level: PPL CPL IR -->
+<!-- id: law-oxygen-requirements-pebble | level: PPL CPL IR | recalls: law-oxygen-oxyg-ne-car-605-31-32 -->
 
 - OXYGEN CAR 605.31–.32 `>10,000 to ≤13,000 ft cabin: crew USE after 30 min | >13,000 ft: all aboard USE throughout | unpressurized supply 10–13: all crew + 10% passengers (min 1) for time beyond 30 min | exactly 13,000 stays in the 30-min band | cabin pressure altitude, not AGL | mask: at/above FL250 without quick-donning; above FL410 with`
 ***

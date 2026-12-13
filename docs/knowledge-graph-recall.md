@@ -1,6 +1,6 @@
 # Knowledge graph and recall — design proposal
 
-Status: proposed, 2026-12-12. Extend the existing offline Explorer; no graph database, external service, or duplicate IATRA content collection.
+Status: partial pilot on the IATRA draft branch, 2026-12-12. Four existing Pebbles now declare explicit unit-level recall links; the builder validates them and the read-only audit derives guide recall views. Fact-level IDs, interactive recall UI, semantic adjudication and learner state are not implemented. Extend the existing offline Explorer; no graph database, external service, or duplicate IATRA content collection.
 
 ## Current graph
 Concepts (SKOS-style) → broader/related; permanent units → concepts; TC guide items → unit IDs; retired IDs → live IDs. Markdown remains authoritative. Existing derived relationships and guide views remain intact.
