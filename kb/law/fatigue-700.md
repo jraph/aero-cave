@@ -83,10 +83,30 @@
 
 - Sources: [700.116](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.116.html), [700.117](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.117.html), [700.118](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.118.html), [700.119](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.119.html), [700.120](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.120.html), [700.121](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.121.html), [700.133](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.133.html), [700.134](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.134.html).
 ***
+#### Hours of work / time free from duty; long-range flights — 700.29 / .61 / .62
+<!-- id: law-700-work-time-free-long-range | level: CPL -->
+
+- `R` Division III scope → `law-700-ped-scope-records-home-base-meals`. Distinguish **hours of work** from flight time/FDP.
+- `R` Work ceilings: 2,200 h/365 consecutive days; 192 h/28 consecutive days; one of the 7-day options:
+
+| 7 consecutive days | Required time free from duty / conditions |
+|---|---|
+| 60 h | ≥1 single day/168 consecutive h AND ≥4 single days/672 consecutive h |
+| 70 h | 120 consecutive h free including 5 consecutive local nights’ rest/504 consecutive h; no early/late/night duty; FDP ≤12 h; work ≤24 h/48 consecutive h |
+
+- `R` After assignment exceeding the 60 h option, provide 120 consecutive h free including 5 consecutive local nights’ rest before another assignment exceeding that option. Work credit: reserve availability 33%; standby 100%. [700.29]
+- `R` Long-range: no FDP occurring within the member's window of circadian low and including a flight following a scheduled flight >7 h. [700.61]
+- `R` Ultra-long-range: no assignment of FDP >18 h or flight with scheduled flight time >16 h; other applicable limits still apply. [700.62]
+- `T:` Historical TP 13524 cites 700.19 and .22 for these topics. Current section numbers and scopes differ; never equate them by number.
+
+- Sources: [700.29](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.29.html), [700.61](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.61.html), [700.62](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.62.html); Justice Canada XML consolidation, 2026-11-29 (EN/FR).
+
+***
 #### Pebble
 <!-- id: law-fatigue-pebble | level: CPL -->
 
 - 700 DIV III `not 702, not medevac | records 24 mo | home base | meal ≥15 min/6 h | PED only after operator validation`
+- 700 WORK `60 h/7 d + 1 day/168 h + 4 days/672 h OR 70 h/7 d with 120 h free incl 5 local nights/504 h + no early/late/night + FDP≤12 + work≤24/48 | repeat >60/7 d only after 120 h free incl 5 local nights | 192/28 d; 2200/365 d | reserve 33%, standby 100% | 700.61 WOCL: no following flight after scheduled >7 h | .62 FDP≤18 h and scheduled FLT≤16 h; other limits apply`
 - 700 REST `disruptive → 1 local night | away: 4 h diff → 11 h, >4 h → 14 h | ≤3 night FDPs (02–0559) then local night; 5 with 3 h rest each + 56 h off`
 - 700 POSITIONING `excess ≤3 h → rest = work h | >3 h → work + excess, crew consent, ≤7 h`
 - 700 DELAY `<4 h → delayed time | 4–<10 h → initial +4 h | ≥10 h → rest | ≠ 604/702/medevac >3 h → +3 h`

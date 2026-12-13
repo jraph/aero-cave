@@ -15,11 +15,11 @@
 <!-- id: ref-current-publication-cycle-c01 | from: 01 | level: PPL CPL -->
 
 - Publication schedules differ by product; do not assign a universal 56-day validity to all charts and publications.
-- `CAP/CAP GEN/CFS/AIP/DAH/charts` on the AIRAC cycle: update every `56 days`; AIP SUP/AIC publish on a `14-day` cycle. VNC: see `nav-lo-chart-navaid-depiction`.
-- AIRAC cycle at last review (14 Nov 2026): effective `2026-10-29` through `2026-12-24`. `T:` this line ages every 56 days; read the effective dates printed on the product.
+- `56 days`: CAP/RCAP, CAP GEN, CFS, AIP Canada, DAH, airport diagrams, HI/LO and TAC (NAV CANADA IFR schedule; AIC 009/2026). AIP SUP/AIC: `14-day` publication cycle per current AIP Canada web page (not the older 28-day schedule header). VNC/VTA: separate VFR production schedule; CWAS annual.
+- AIRAC dates checked 13 Dec 2026: `2026-10-29` effective; next `2026-12-24`. Read effective date/time on each product; cycle dates alone do not establish currency.
 - `P preflight:` current publication→NOTAM→AIP SUP/AIC→airport/procedure page→aircraft data.
 - Trigger NOTAM = notice that source material changed; retrieve the referenced amendment/Supplement. It may expire while the underlying AIP SUP remains active.
-- `[NAV CANADA publication schedule; AIC 009/2026]`
+- `[NAV CANADA IFR publication schedule](https://www.navcanada.ca/en/ifr%20production%20schedule%20-en.pdf); [AIP Canada](https://www.navcanada.ca/en/aeronautical-information/aip-canada.aspx); [AIC 009/2026](https://www.navcanada.ca/en/009aic2026en.pdf); [Stay informed](https://www.navcanada.ca/en/news/stay-informed.aspx).`
 ***
 #### CFS servicing · public facilities / Services · installations publiques CFS
 <!-- id: fx-cfs-servicing-public-facilities-services-ins | from: F | also: agk-stall | kind: glossary | level: PPL CPL -->
@@ -87,6 +87,6 @@
 <!-- id: nav-publications-cfs-cap-notam-currency-pebble | level: PPL CPL -->
 
 - CFS `ID/elevation → RWY → circuit → FREQ/MF/ATF → lighting/PCL → PRO → CAUTION → services/fuel → airspace | sections: General, Aerodrome Directory, Planning, Radio Nav/Comm, Military, Emergency | CFS page still needs current NOTAM/AIP SUP`
-- CURRENCY `schedules differ by product | CAP/CFS/AIP/charts 56 days; AIP SUP/AIC 14 days | read printed effective dates | preflight: publication → NOTAM → AIP SUP/AIC → airport/procedure page → ACFT data | Trigger NOTAM = pointer only; may expire while AIP SUP stays active`
+- CURRENCY `schedules differ by product | CAP/RCAP/CAP GEN/CFS/AIP/DAH/airport diagrams/HI/LO/TAC 56 days; AIP SUP/AIC 14 days per current web guidance; VNC/VTA separate schedule; CWAS annual | read printed effective dates | preflight: publication → NOTAM → AIP SUP/AIC → airport/procedure page → ACFT data | Trigger NOTAM = pointer only; may expire while AIP SUP stays active`
 - LO `IFR <18000 ASL | airways + radio aids + airspace | not for VFR (no terrain/obstacles) | check NOTAM + AIP SUP`
 ***

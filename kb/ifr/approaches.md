@@ -64,7 +64,7 @@ Guidance, class, DA/MDA and alternate row per line: table in `ifr-approach-types
 #### FAF / FAP
 <!-- id: plate-faf-fap | from: 11 | also: ifr-plates | level: IR -->
 
-- FAF often Maltese-cross-like symbol on NPA; FAP for precision/APV intercept of final descent path.
+- NPA: FAF identifies the start of the final approach segment. Vertically guided PA/APV: PFAF marks where the designed glidepath intersects the published intermediate-segment glidepath intercept altitude (TC AIM 2026-2 GEN 5.1). Chart symbols transition incrementally; see `ifr-cap-transition-watch`.
 - `P:` before FAF/FAP flow: see `proc-before-faf-fawp-gate`.
 - `T:` after FAF, workload jumps; if not configured/briefed, go around or delay.
 ***
@@ -120,6 +120,6 @@ Guidance, class, DA/MDA and alternate row per line: table in `ifr-approach-types
 - TYPES `precision = ILS, DA/DH | APV = LPV, LNAV/VNAV, RNP AR, DA, not precision | NPA = LOC/VOR/NDB/LNAV/LP, MDA | circling = MDA/HAA | DA ≠ precision | SCDA/CDFA ≠ permission below MDA | LPV ≠ ILS | uncompensated Baro-VNAV: temperature limits`
 - RNAV LINES `LPV WAAS DA | LNAV/VNAV baro or WAAS DA | LP WAAS MDA, not LPV fail-down | LNAV MDA | +V = advisory only, MDA + stepdowns rule | RNP AR = RNAV (RNP), TC auth | alternate: LNAV ✓, baro LNAV/VNAV ✓, LPV/LP ✕`
 - NAVAIDS `LOC: no glideslope, LOC minima/MDA | VOR radials FROM station | ADF needle points to station, not necessarily desired track | DME slant range | DME arc: lead the turn | stepdown fix unidentified → stepdown unusable`
-- FAF / MAP `“at or above” = floor, not target | after FAF workload jumps: not configured/briefed → go around or delay | timing: wind change on final, use primary MAP`
+- FAF / MAP `PA/APV: PFAF = designed glidepath × published intermediate-segment intercept altitude; see chart symbols | “at or above” = floor, not target | after FAF workload jumps: not configured/briefed → go around or delay | timing: wind change on final, use primary MAP`
 - STRAIGHT-IN `NoPT from marked point/sector | misplaced → FAF + request PT | vectors to final ≈2 NM before descent point | approach clearance = resume own nav`
 ***

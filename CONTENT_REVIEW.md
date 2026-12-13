@@ -1,5 +1,10 @@
 # Content review
 
+## M2 source and mapping review — 13 December 2026
+
+- [Batch 1 evidence and dispositions](docs/m2-review-2026-12-13.md): 17 baseline uncited knowledge units reviewed, 11 linked, six retained without forced links; two exact duplicate candidates adjudicated. Eighteen guide items revised; two historical IATRA fatigue topics moved M→P. Added scoped CAR 700.29/.61/.62 knowledge, corrected nose-high training flow, publication cycles and PFAF terminology. Full semantic review and outstanding source verification remain open. Expected totals 616 live units / 2,110 items (1,015 C / 672 P / 423 M); hosted rebuild and release gate pending.
+- PR #15 baseline validation passed on push (49077508966/49077508968) and PR (49077513532/49077513537); this does not validate the M2 changes.
+
 ## Hosted build and cache refresh — 13 December 2026
 
 - GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Subsequent push and PR validation passed (49070963203 and 49070968000).
