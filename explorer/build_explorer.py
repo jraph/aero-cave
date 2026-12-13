@@ -112,14 +112,14 @@ def validate_structure(concepts, sections, guides):
         visit(node)
     # Explicit legacy exceptions pending canonical migration; do not permit new exceptions.
     legacy_no_pebble = {"kb/met/go-no-go-weather-decisions.md", "kb/met/recall.md"}
-    legacy_context_files = {"kb/ifr/recall.md"}
+    legacy_context_file = ("kb/ifr/recall.md", "ifr")
     files, homes = {}, {}
     for unit in sections:
         if "f" in unit:
             files.setdefault(unit["f"], []).append(unit)
     for path, units in files.items():
         concept = units[0]["c"][0]
-        if path not in legacy_context_files:
+        if (path, concept) != legacy_context_file:
             if concept in homes and homes[concept] != path:
                 errors.append(f"{concept}: multiple canonical files")
             homes[concept] = path
@@ -230,6 +230,8 @@ def build():
                 continue
             concept, fa = hm.group(1), attrs(hm.group(2))
             entry["files"][rel] = title
+            if not any(anchor is not None for _, anchor, _ in secs):
+                errors.append(f"{rel}: concept file has no units")
             for head, anchor, body in secs:
                 if anchor is None:
                     continue
@@ -333,12 +335,6 @@ def build():
             if grp.get("concept") not in idset:
                 errors.append(f"{g['id']} {grp['code']}: group needs a known concept")
             for it in grp["items"]:
-                if it["s"] not in ("C", "P", "M"):
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: bad status")
-                if it["s"] in ("C", "P") and not it["u"]:
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: C/P needs a unit")
-                if it["s"] == "P" and not it["gap"]:
-                    errors.append(f"{g['id']} {grp['code']} {it['n']}: P needs a gap note")
                 for u in it["u"]:
                     if u in retired:
                         errors.append(f"{g['id']} {grp['code']} {it['n']}: cites retired unit {u} (now {retired[u]})")

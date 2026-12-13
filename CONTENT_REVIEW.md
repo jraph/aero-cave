@@ -4,7 +4,7 @@
 
 - Base: merged PR #37 (35f0a33). Reviewed CAR 700.19, .60, .62 and .70 in Justice Canada EN/FR XML current 2026-11-29, last amended 2026-11-19; compared .60/.70 to official web text (older snapshots). Added scoped augmented crew and reserve notes and Pebble; original TP 13524 historical numbers retained with partial coverage.
 - See [batch 2 review](docs/m2-batch2-review.md) for source scope, fixture limitations, residual verification and structural exceptions.
-- Structural validation and numerical regression fixtures added; hosted CI and generated Explorer consistency must pass before release.
+- Rebuilt and checked the Explorer; local structural, coverage, provenance, Python and Node.js checks passed. Browser smoke test verified offline loading and the new cache version. The rate-one bank note now identifies the approximate conversion constant; rounded examples are unchanged. See the batch review for hosted checks and open verification.
 
 ## M2 source and mapping review — 13 December 2026
 

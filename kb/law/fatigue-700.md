@@ -105,7 +105,7 @@
 #### Augmented flight crew — 700.60
 <!-- id: law-700-augmented-crew | level: CPL IATRA -->
 
-- `R` Division III; exception to 700.28, not a general FDP entitlement. Each additional member needs the applicable rest facility.
+- `R` Division III scope → `law-700-ped-scope-records-home-base-meals`. Exception to 700.28: operator assigns the required additional crew and provides the listed rest facility for each.
 
 | Additional crew | Rest facility class | Maximum FDP |
 |---|---|---|
@@ -115,8 +115,8 @@
 | 2 | 2 | 16 h 30 min |
 | 2 | 1 | 18 h |
 
-- ≤3 flights: one flight → all crew receive in-flight rest; 2–3 flights → final landing pilot ≥2 consecutive h, other crew ≥90 consecutive min, in rest facilities.
-- Rest in flight counts toward FDP; window: from 10,000 ft above aerodrome elevation to 15 min before scheduled descent.
+- ≤3 flights: one flight → all crew get in-flight rest in a rest facility; 2–3 flights → member at controls for final landing ≥2 consecutive h and all others ≥90 consecutive min of in-flight rest in a rest facility.
+- All time in the rest facility counts toward FDP. In-flight rest window: from reaching 10,000 ft above aerodrome elevation to 15 min before scheduled descent begins.
 - Same start/end location for all crew; exception: >1 flight and first scheduled <105 min → additional crew may join after first flight, same end location, ≥1 additional member on flight deck for later takeoffs/landings.
 - Extended FDP → subsequent rest ≥ completed duty period or 14 h in suitable accommodation (16 h if ending at home base), whichever longer.
 - Source: [CAR 700.60](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.60.html); EN/FR XML 2026-11-29.
@@ -125,23 +125,23 @@
 #### Reserve availability vs reserve duty — 700.70
 <!-- id: law-700-reserve | level: CPL IATRA -->
 
-- `R` Division III: availability ≤14 consecutive h; rest between availability periods ≥10 consecutive h. Notice of start/end/location ≥12 h, or ≥32 h if any overlap with window of circadian low.
-- Start-time changes: ≤2 h earlier / ≤4 h later; change ≤8 h earlier/later over 168 consecutive h unless 2 consecutive days free within that period. Changed start after 02:00 → 2 consecutive days free before next availability; change into window of circadian low → ≥24 h notice.
-- Baseline reserve duty limit by start: 02:00–17:59 = 18 h; 18:00–18:59 = 17 h; 19:00–20:59 = 16 h; 21:00–22:59 = 15 h; 23:00–01:59 = 14 h.
+- `R` Division III scope and local-time reference → `law-700-ped-scope-records-home-base-meals`. Availability ≤14 consecutive h; rest between availability periods ≥10 consecutive h. Operator gives start/end/location ≥12 h before start, or ≥32 h if any overlap with the member’s window of circadian low.
+- Start-time changes vs notified start: ≤2 h earlier / ≤4 h later; 168 consecutive h limit ≤8 h earlier/later unless 2 consecutive days free from duty within that period. Revised start after 02:00 → 2 consecutive days free from duty before next availability; revised start in the member’s window of circadian low → notice ≥24 h before revised start.
+- Baseline reserve duty limit (consecutive hours) by reserve duty start: 02:00–17:59 = 18 h; 18:00–18:59 = 17 h; 19:00–20:59 = 16 h; 21:00–22:59 = 15 h; 23:00–01:59 = 14 h.
 - Augmented reserve duty: +1 crew, class 1/2 → ≤20 h; +2 crew with class 1/2 each, availability starts 21:00–03:00 → ≤22 h; +2 crew with class 1 each, starts before 21:00 or after 03:00 → ≤26 h (acclimatized location for these time bands).
-- Availability starts 02:00–05:59 at acclimatized location and no operator contact during that period → reserve duty extension ≤min(2 h, half of availability falling in 02:00–05:59).
-- FDP assignment under .70(10): shorter of applicable reserve duty maximum under (7)/(8) and .28 FDP maximum; exception requires ≥24 h notice, outside 22:30–07:30, and no intervening duties. Other applicable limits still apply.
+- Availability starts 02:00–05:59 at acclimatized location and no operator contact during 02:00–05:59 → reserve duty extension ≤min(2 h, half of availability falling in 02:00–05:59).
+- FDP assignment under .70(10): shorter of applicable reserve duty maximum under (7)/(8) and .28 FDP maximum; exception requires all three: assignment notice ≥24 h before FDP start, notice given outside 22:30–07:30, and no duties assigned from notice to FDP start. Other applicable limits still apply.
 - `T` Reserve duty ≠ FDP ≠ availability; do not use 20/22/26 h as FDP limits. Standby .71 and medevac .134 are separate.
 - Source: [CAR 700.70](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-700.70.html); EN/FR XML 2026-11-29.
 
 ***
 #### Pebble
-<!-- id: law-fatigue-pebble | level: CPL -->
+<!-- id: law-fatigue-pebble | level: CPL | recalls: law-700-augmented-crew, law-700-reserve -->
 
 - 700 DIV III `not 702, not medevac | records 24 mo | home base | meal ≥15 min/6 h | PED only after operator validation`
 - 700 WORK `60 h/7 d + 1 day/168 h + 4 days/672 h OR 70 h/7 d with 120 h free incl 5 local nights/504 h + no early/late/night + FDP≤12 + work≤24/48 | repeat >60/7 d only after 120 h free incl 5 local nights | 192/28 d; 2200/365 d | reserve 33%, standby 100% | 700.61 WOCL: no following flight after scheduled >7 h | .62 FDP≤18 h and scheduled FLT≤16 h; other limits apply`
-- AUGMENTED `+1 class 3: 14 h / class 1–2: 15 h | +2 class 3: 15h15 / 2: 16h30 / 1: 18 h | ≤3 flights + required in-flight rest | rest counts in FDP | extended: next rest ≥max(duty, 14 h away/16 h home)`
-- RESERVE `availability≤14 h, rest≥10 h | notice 12 h / 32 h if WOCL overlap | duty start 02/18/19/21/23 → 18/17/16/15/14 h | augmented 20/22/26 conditional | duty≠FDP: .70(10) shorter limit, notice exception | details above`
+- AUGMENTED `+1 class 3: 14 h / class 1–2: 15 h | +2 class 3: 15h15 / 2: 16h30 / 1: 18 h | ≤3 flights; facility rest for all | 2–3 flights: final controls ≥2 consecutive h, others ≥90 consecutive min | facility time counts in FDP | extended: next rest ≥max(duty, 14 h suitable accommodation/16 h if duty ends at home base)`
+- RESERVE `availability ≤14 consecutive h; between periods ≥10 consecutive h rest | notice ≥12 h before availability/≥32 h if WOCL overlap | baseline duty start 02/18/19/21/23 → 18/17/16/15/14 consecutive h | augmented duty 20/22/26 h: see crew, facility and start conditions above | FDP: shorter of .70(7)/(8) or .28 unless notice ≥24 h before FDP, given outside 22:30–07:30, with no duties between notice and FDP`
 - 700 REST `disruptive → 1 local night | away: 4 h diff → 11 h, >4 h → 14 h | ≤3 night FDPs (02–0559) then local night; 5 with 3 h rest each + 56 h off`
 - 700 POSITIONING `excess ≤3 h → rest = work h | >3 h → work + excess, crew consent, ≤7 h`
 - 700 DELAY `<4 h → delayed time | 4–<10 h → initial +4 h | ≥10 h → rest | ≠ 604/702/medevac >3 h → +3 h`

@@ -1,6 +1,6 @@
 """Coverage and recall audit tests (stdlib unittest). Run after building the Explorer."""
-import sys
 import math
+import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "explorer"))
@@ -39,6 +39,8 @@ class CoverageAuditTest(unittest.TestCase):
             self.assertEqual(source.get("f"), target.get("f"))
         self.assertIn({"from": "law-oxygen-requirements-pebble", "relation": "recalls",
                        "to": "law-oxygen-oxyg-ne-car-605-31-32"}, edges)
+        for target in ("law-700-augmented-crew", "law-700-reserve"):
+            self.assertIn({"from": "law-fatigue-pebble", "relation": "recalls", "to": target}, edges)
         for guide, view in self.result["recall_views"].items():
             ids = [x["pebble"] for x in view]
             self.assertEqual(len(ids), len(set(ids)), guide)
@@ -57,13 +59,18 @@ class StructureTest(unittest.TestCase):
 
     def test_invalid_items(self):
         base = {"n": 1, "en": "topic", "s": "P", "u": ["unit"], "gap": "missing detail"}
-        for change in ({"s": "E"}, {"s": ""}, {"s": "CP"}, {"u": []},
-                       {"u": ["unit", "unit"]}, {"gap": ""},
-                       {"s": "M"}, {"s": "C"}, {"n": True}, {"en": ""},
-                       {"u": "unit"}, {"gap": None}):
+        for change, expected in (
+                ({"s": "E"}, "invalid status"), ({"s": ""}, "invalid status"),
+                ({"s": "CP"}, "invalid status"), ({"u": []}, "C/P needs references"),
+                ({"u": ["unit", "unit"]}, "duplicate unit reference"),
+                ({"gap": " "}, "P needs gap"), ({"s": "M"}, "M cannot cite units"),
+                ({"s": "C"}, "C cannot have gap"), ({"n": True}, "invalid item number"),
+                ({"en": ""}, "item label required"), ({"u": "unit"}, "unit references must be a list of IDs"),
+                ({"gap": None}, "gap must be text")):
             with self.subTest(change=change):
-                guide = {"id": "test", "groups": [{"code": "A", "items": [dict(base, **change)]}]}
-                self.assertTrue(validate_structure([], [], [guide]))
+                item = dict(base, **change)
+                guide = {"id": "test", "groups": [{"code": "A", "items": [item]}]}
+                self.assertEqual(validate_structure([], [], [guide]), [f"test/A/{item['n']}: {expected}"])
 
     def test_duplicate_group_and_item(self):
         item = {"n": 1, "en": "topic", "s": "M", "u": [], "gap": ""}
@@ -79,6 +86,8 @@ class StructureTest(unittest.TestCase):
         self.assertTrue(validate_structure([], [pebble, first], []))
         self.assertTrue(validate_structure([], [first], []))
         self.assertTrue(validate_structure([], [first, pebble, dict(pebble, f="kb/test/b.md")], []))
+        self.assertTrue(validate_structure([], [first, pebble, dict(pebble, f="kb/ifr/recall.md")], []))
+        self.assertTrue(validate_structure([], [first, pebble, pebble], []))
 
 
 class NumericalEvidenceTest(unittest.TestCase):
@@ -91,8 +100,12 @@ class NumericalEvidenceTest(unittest.TestCase):
         cls.units = {u["u"]: u["md"] for u in data["sections"]}
 
     def test_wind_quadrants(self):
-        self.assertIn("cos(angle)", self.units["nav-crosswind-headwind"])
-        self.assertIn("sin(angle)", self.units["nav-crosswind-headwind"])
+        note = self.units["nav-crosswind-headwind"]
+        self.assertIn("headwind = wind speed × cos(angle)", note)
+        self.assertIn("crosswind = wind speed × sin(angle)", note)
+        correction = self.units["nav-wind-correction-nav-triangle"]
+        self.assertIn("sin(WCA) = crosswind/TAS", correction)
+        self.assertIn("wind from right blows left ⇒ crab right", correction)
         # Wind FROM relative to desired track; right crosswind and headwind positive.
         for angle, hw, xw in [(0, 20, 0), (30, 17.320508, 10),
                               (90, 0, 20), (120, -10, 17.320508),
@@ -100,53 +113,68 @@ class NumericalEvidenceTest(unittest.TestCase):
             with self.subTest(angle=angle):
                 self.assertAlmostEqual(20 * math.cos(math.radians(angle)), hw, places=5)
                 self.assertAlmostEqual(20 * math.sin(math.radians(angle)), xw, places=5)
-        self.assertAlmostEqual(math.degrees(math.asin(20/100)), 11.536959, places=5)
-        self.assertAlmostEqual(math.sqrt(100**2-20**2), 97.979590, places=5)
+        for crosswind, expected in [(20, 11.536959), (-20, -11.536959), (0, 0)]:
+            with self.subTest(crosswind=crosswind):
+                self.assertAlmostEqual(math.degrees(math.asin(crosswind / 100)), expected, places=5)
 
     def test_heading_wrap(self):
-        self.assertIn("east is least", self.units["nav-true-magnetic-compass"])
+        note = self.units["nav-true-magnetic-compass"]
+        self.assertIn("TC ± WCA = TH", note)
+        self.assertIn("TH ± variation = MH", note)
+        self.assertIn("MH ± deviation = CH", note)
+        self.assertIn("east is least, west is best", note)
         for tc, wca, east_var, east_dev, expected in [
                 (350, 15, 10, -2, 357), (5, -10, 5, 2, 348),
                 (355, 10, -5, 0, 10)]:
             with self.subTest(tc=tc):
-                self.assertEqual((tc+wca-east_var-east_dev) % 360, expected)
+                self.assertEqual((tc + wca - east_var - east_dev) % 360, expected)
 
     def test_gradient(self):
         note = self.units["agk-climb-descent-gradient"]
-        self.assertIn("450 fpm", note)
-        self.assertIn("600 fpm", note)
+        self.assertIn("ft/NM = ROC(fpm) × 60 / GS", note)
+        self.assertIn("ROC/ROD(fpm)=GS × gradient(ft/NM)/60", note)
+        self.assertIn("at `90 kt`, `300 ft/NM` needs `450 fpm`; at `120 kt`, needs `600 fpm`", note)
         for gs, gradient, roc in [(90, 300, 450), (120, 300, 600), (150, 200, 500)]:
             with self.subTest(gs=gs):
-                self.assertEqual(gs*gradient/60, roc)
-                self.assertEqual(roc*60/gs, gradient)
+                self.assertEqual(gs * gradient / 60, roc)
+                self.assertEqual(roc * 60 / gs, gradient)
 
     def test_rate_one(self):
-        self.assertIn("1091", self.units["agk-rate-one-turn-turn-geometry"])
+        note = self.units["agk-rate-one-turn-turn-geometry"]
+        self.assertIn("rate-one bank ≈ `atan(3 × TAS / 1091)`", note)
+        self.assertIn("`3°/sec`; 360° in `2 min`", note)
         for tas, rounded in [(90, 14), (100, 15), (120, 18)]:
-            self.assertEqual(round(math.degrees(math.atan(3*tas/1091))), rounded)
-        self.assertEqual(360/3, 120)
+            with self.subTest(tas=tas):
+                bank = math.degrees(math.atan(3 * tas / 1091))
+                speed_m_s = tas * 1852 / 3600
+                bank_si = math.degrees(math.atan(speed_m_s * math.radians(3) / 9.80665))
+                # The published 1091 approximation differs by under 0.02° in these cases.
+                self.assertAlmostEqual(bank, bank_si, delta=0.02)
+                self.assertEqual(round(bank), rounded)
 
     def test_augmented_table(self):
         note = self.units["law-700-augmented-crew"]
-        for row in ["| 1 | 3 | 14 h |", "| 1 | 1 or 2 | 15 h |",
-                    "| 2 | 3 | 15 h 15 min |", "| 2 | 2 | 16 h 30 min |",
-                    "| 2 | 1 | 18 h |"]:
-            self.assertIn(row, note)
+        rows = [line for line in note.splitlines() if line.startswith(("| 1 |", "| 2 |"))]
+        self.assertEqual(rows, ["| 1 | 3 | 14 h |", "| 1 | 1 or 2 | 15 h |",
+                                "| 2 | 3 | 15 h 15 min |", "| 2 | 2 | 16 h 30 min |",
+                                "| 2 | 1 | 18 h |"])
         self.assertIn("≤3 flights", note)
-        self.assertIn("<105 min", note)
-        self.assertIn("90 consecutive min", note)
+        self.assertIn("one flight → all crew get in-flight rest in a rest facility", note)
+        self.assertIn("first scheduled <105 min", note)
+        self.assertIn("final landing ≥2 consecutive h and all others ≥90 consecutive min", note)
         self.assertIn("whichever longer", note)
 
     def test_reserve_boundaries(self):
         note = self.units["law-700-reserve"]
-        bands = [(120, 1079, 18), (1080, 1139, 17), (1140, 1259, 16),
-                 (1260, 1379, 15), (1380, 1559, 14)]
-        for start, end, limit in bands:
-            fmt = lambda m: f"{(m % 1440)//60:02d}:{m % 60:02d}"
-            self.assertIn(f"{fmt(start)}–{fmt(end)} = {limit} h", note)
+        bands = next(line for line in note.splitlines() if line.startswith("- Baseline reserve duty limit"))
+        self.assertEqual(bands.split(": ", 1)[1],
+                         "02:00–17:59 = 18 h; 18:00–18:59 = 17 h; 19:00–20:59 = 16 h; "
+                         "21:00–22:59 = 15 h; 23:00–01:59 = 14 h.")
         self.assertIn("≤14 consecutive h", note)
         self.assertIn("≥10 consecutive h", note)
-        self.assertIn("shorter of", note)
+        self.assertIn("shorter of applicable reserve duty maximum under (7)/(8) and .28 FDP maximum", note)
+        self.assertIn("notice ≥24 h before FDP start, notice given outside 22:30–07:30", note)
+        self.assertIn("no duties assigned from notice to FDP start", note)
         self.assertIn("Reserve duty ≠ FDP", note)
 
 
