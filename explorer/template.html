@@ -104,6 +104,17 @@ footer a{color:var(--accent)}
 .note{font-size:.76rem;color:var(--warn);margin:.3rem 0 0}
 [hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.guideHeader{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem .85rem;padding:.65rem 0 .2rem}
+.guideHeader h3{flex:auto}
+.guideHeader small{margin-left:.35rem;color:var(--muted);font-weight:500;font-size:.82rem}
+.guideHeader .btn,.guideHeader a,.topics{font-size:.85rem}
+.guideHeader a{color:var(--accent);text-decoration:none}
+.guideHeader a:hover{text-decoration:underline}
+.guideHeader .study{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600}
+.topics{align-self:center;margin-right:.35rem;font-weight:600}
+@media (max-width:36rem){.guideHeader h3{flex-basis:55%}.guideHeader{justify-content:space-between}.guideHeader .btn,.guideHeader a{font-size:.76rem}}
+@media (min-width:64rem){.gout .it.sel .gap{display:none}}
+@media (max-width:63.99rem){.gnotes .selectedGap{display:none}}
 </style></head>
 <body>
 <header class="wrap">
@@ -160,8 +171,8 @@ const T = {
   none:['Nothing matches. Remove a filter or shorten the search.','Aucun résultat. Retirez un filtre ou raccourcissez la recherche.'],
   disc:['Study aid only. Use current official publications and the aircraft flight manual for operations.','Aide à l’étude seulement. Utilisez les publications officielles en vigueur et le manuel de vol pour l’exploitation.'],
   allLv:['All levels','Tous niveaux'], byGuide:['Guide','Guide'], anyGuide:['Any guide','Tous les guides'], essOnly:['Essential only','Essentiels seulement'], beyond:['Beyond this guide','Hors de ce guide'],
-  gHint:['Select a group or an item: its notes open here, in the guide’s order.','Choisir un groupe ou un point : ses notes s’ouvrent ici, dans l’ordre du guide.'], gNone:['No note yet for this item.','Aucune note pour ce point.'], gGaps:['Items without a note','Points sans note'], citedBy:['Cited by','Cité par'],
-  hGuide:['Training path: TC exams and flight tests','Parcours : examens et tests en vol de TC'], items:['items','points'], stC:['Covered','Couvert'], stP:['Partial','Partiel'], stM:['Missing','Manquant'], stE:['Elsewhere, unchecked','Ailleurs, non vérifié'], back:['← Explorer','← Explorateur'], reviewed:['Reviewed','Révisé'], official:['Official guide ↗','Guide officiel ↗'], ess:['Essential','Essentiel'], depth:['Commercial depth','Niveau professionnel'], essU:['% essential: cited by an item the % guide marks ✈','Essentiel %: cité par un point marqué ✈ dans le guide %'], handLv:['Level set by hand: no TC item cites this note yet','Niveau attribué à la main : aucun point TC ne cite encore cette note'], kWritten:['Written exam','Examen écrit'], kFlight:['Flight test','Test en vol'], study:['Study the mapped sections','Étudier les sections reliées'], mapped:['sections mapped','sections reliées'], method:['Method','Méthode'], toGuide:['Item-by-item coverage →','Couverture point par point →'], own:['Item labels are our own short wording; the guide text is authoritative.','Les libellés sont notre formulation abrégée; le texte du guide fait foi.'],
+  gHint:['Select a topic to see its notes.','Choisissez un sujet pour afficher les fiches.'], gNone:['No note yet for this item.','Aucune note pour ce point.'], gGaps:['Items without a note','Points sans note'], citedBy:['Cited by','Cité par'],
+  hGuide:['Training path: TC exams and flight tests','Parcours : examens et tests en vol de TC'], items:['items','points'], stC:['Covered','Traités'], stP:['Partly covered','Traités en partie'], stM:['Missing','Non traités'], stE:['Elsewhere, unchecked','Ailleurs, non vérifié'], back:['Back','Retour'], reviewed:['Reviewed','Révisé'], official:['Official guide','Guide officiel'], ess:['Essential','Essentiel'], depth:['Commercial depth','Niveau professionnel'], essU:['% essential: cited by an item the % guide marks ✈','Essentiel %: cité par un point marqué ✈ dans le guide %'], handLv:['Level set by hand: no TC item cites this note yet','Niveau attribué à la main : aucun point TC ne cite encore cette note'], kWritten:['Written exam','Examen écrit'], kFlight:['Flight test','Test en vol'], study:['View notes','Voir les fiches'], mapped:['sections mapped','sections reliées'], guideTopics:['Topics','Sujets'], toGuide:['Item-by-item coverage →','Couverture point par point →'],
   clr:['✕ Clear','✕ Effacer'],
   expand:['Expand all','Tout ouvrir'], collapse:['Collapse all','Tout fermer']
 };
@@ -384,7 +395,7 @@ function renderConcept(counts) {
   if (tc.length) { const arr = tc.map(x => x.it), n = k => arr.filter(i => i.s === k).length;
     p.appendChild(el('div', 'crumbs', esc(t('tcItems')) + (vw && (vw.guide || vw.level) ? ' (' + esc(L(vw)) + ')' : '') + ': <b>' + arr.length + '</b> · ' + ['C','P','M','E'].filter(n).map(k => n(k) + ' ' + k).join(' · ') + (arr.some(i => i.e) ? ' · ' + PLANE + ' ' + arr.filter(i => i.e).length : ''))); p.insertAdjacentHTML('beforeend', bar(arr));
     const list = (label, xs) => { if (!xs.length) return; const d = el('details', 'grp'); d.appendChild(el('summary', '', '<span>' + label + '</span><small style="color:var(--muted);font-weight:400">' + xs.length + '</small>'));
-      for (const x of xs) { const r = el('div', 'it', '<span class="sb s' + x.it.s + '" title="' + esc(t('st' + x.it.s)) + '">' + x.it.s + '</span><span>' + (x.it.e ? '<span class="ess" title="' + esc(x.g.level + ' · ' + t('ess')) + '">' + PLANE + '</span> ' : '') + esc(x.it.en) + ' <button class="chip" type="button">' + esc(x.g.guide + ' ' + x.grp.code + ' ' + x.it.n) + '</button></span>' + (x.it.gap ? '<span class="gap">' + esc(x.it.gap) + '</span>' : '')); r.querySelector('button').onclick = () => go({g:x.g.id}, true); d.appendChild(r); }
+      for (const x of xs) { const r = el('div', 'it', '<span class="sb s' + x.it.s + '" title="' + esc(t('st' + x.it.s)) + '">' + x.it.s + '</span><span>' + (x.it.e ? '<span class="ess" title="' + esc(x.g.level + ' · ' + t('ess')) + '">' + PLANE + '</span> ' : '') + esc(x.it.en) + ' <button class="chip" type="button">' + esc(x.g.guide + ' ' + x.grp.code + ' ' + x.it.n) + '</button></span>' + (x.it.gap ? '<span class="gap">' + esc(gapText(x.it)) + '</span>' : '')); r.querySelector('button').onclick = () => go({g:x.g.id}, true); d.appendChild(r); }
       p.appendChild(d); };
     list(PLANE + ' ' + esc(t('tcEss')), tc.filter(x => x.it.e));
     list(esc(t('tcGaps')), tc.filter(x => x.it.s !== 'C')); }
@@ -421,18 +432,32 @@ function sectionEl(s) {
   return d;
 }
 const bar = arr => '<div class="bars">' + ['C','P','M','E'].map(k => '<span class="s' + k + '" style="flex:' + arr.filter(i => i.s === k).length + '"></span>').join('') + '</div>';
+function gapText(item) {
+  return item.gap_fr ? L({en:item.gap, fr:item.gap_fr}) : item.gap;
+}
 function renderGuide() {
   const g = G.get(S.g), p = $('gpanel'); p.textContent = '';
-  const bk = el('button', 'btn', esc(t('back'))); bk.type = 'button'; bk.onclick = () => go({g:''}, true); p.appendChild(bk);
-  p.appendChild(el('h3', '', esc(g.guide + ' · ' + L(g))));
-  const sb = el('button', 'btn', esc(t('study')) + ' (' + V.get(g.id).uset.size + ') →'); sb.type = 'button'; sb.style.margin = '0 0 .4rem'; sb.onclick = () => go({p:g.id, g:''}, true); p.appendChild(sb);
+  const header = el('div', 'guideHeader');
+  const back = el('button', 'btn', '← ' + esc(t('back')));
+  back.onclick = () => go({g:''}, true);
+  header.appendChild(back);
+  header.appendChild(el('h3', '', esc(L(g)) + ' <small>' + esc(g.guide) + '</small>'));
+  const official = el('a', '', esc(t('official')) + ' ↗');
+  official.href = g.url;
+  official.target = '_blank';
+  official.rel = 'noopener';
+  official.title = g.edition + ' · ' + t('reviewed') + ' ' + g.reviewed;
+  header.appendChild(official);
+  const study = el('button', 'btn study', esc(t('study')) + ' (' + V.get(g.id).uset.size + ') →');
+  study.onclick = () => go({p:g.id, g:''}, true);
+  header.appendChild(study);
+  p.appendChild(header);
   const all = g.groups.flatMap(x => x.items), n = k => all.filter(i => i.s === k).length;
-  p.appendChild(el('div', 'crumbs', esc(g.edition) + ' · ' + esc(t('reviewed')) + ' ' + esc(g.reviewed) + ' · <a href="' + esc(g.url) + '" target="_blank" rel="noopener" style="color:var(--accent)">' + esc(t('official')) + '</a>'));
-  p.appendChild(el('div', 'crumbs', '<b>' + esc(t('method')) + '.</b> ' + esc(L(g.method)) + ' ' + esc(L(g.scope)) + ' ' + esc(t('own'))));
   p.insertAdjacentHTML('beforeend', bar(all));
   const leg = el('div', 'leg');
   for (const k of ['C','P','M','E']) { if (!n(k)) continue; const b = el('button', 'btn', '<span class="dot s' + k + '"></span>' + esc(t('st' + k)) + ' <b>' + n(k) + '</b>'); b.type = 'button'; b.setAttribute('aria-pressed', gFilter === k); b.onclick = () => { gFilter = gFilter === k ? '' : k; render(); }; leg.appendChild(b); }
   for (const [k, lab] of [['e', PLANE + ' ' + t('ess')], ['d', t('depth')]]) { const m = all.filter(i => i[k]).length; if (!m) continue; const b = el('button', 'btn' + (k === 'd' ? ' dpb' : ''), esc(lab) + ' <b>' + m + '</b>'); b.type = 'button'; b.setAttribute('aria-pressed', gFilter === k); b.onclick = () => { gFilter = gFilter === k ? '' : k; render(); }; leg.appendChild(b); }
+  leg.prepend(el('span', 'topics', esc(t('guideTopics'))));
   p.appendChild(leg);
   if (g.marks) for (const [k, pre] of [['e', PLANE + ' '], ['d', '']]) if (g.marks[k]) p.appendChild(el('div', 'crumbs' + (k === 'd' ? ' dpn' : ''), esc(pre + L(g.marks[k]))));
   let sec = ''; const oneSec = new Set(g.groups.map(x => x.section)).size < 2, ft = g.kind === 'flight';
@@ -445,7 +470,7 @@ function renderGuide() {
     pane.textContent = ''; pane.appendChild(el('h4', '', esc(label(grp, it))));
     const its = it ? [it] : grp.items.filter(gHit), seen = new Map();
     for (const i of its) for (const u of i.u) { if (!seen.has(u)) seen.set(u, []); seen.get(u).push(i); }
-    for (const i of its) if (i.gap && it) pane.appendChild(el('div', 'crumbs', esc(i.gap)));
+    for (const i of its) if (i.gap && it) pane.appendChild(el('div', 'crumbs selectedGap', esc(gapText(i))));
     for (const u of seen.keys()) { const n = sectionEl(U.get(u)); n.open = true; pane.appendChild(n); }
     const miss = its.filter(i => !i.u.length);
     if (miss.length) { pane.appendChild(el('div', 'gmiss', '<b>' + esc(t(it ? 'gNone' : 'gGaps')) + (it ? '' : ' (' + miss.length + ')') + '</b>' + (it ? '' : miss.map(i => '<div>' + (i.e ? PLANE + ' ' : '') + esc(grp.code + ' ' + i.n + ' · ' + i.en) + '</div>').join(''))));  }
@@ -460,7 +485,7 @@ function renderGuide() {
     const d = el('details', 'grp'); d.open = !!gFilter;
     d.appendChild(el('summary', '', '<span>' + esc((ft ? '' : grp.code + ' · ') + L(grp)) + '</span><small style="color:var(--muted);font-weight:400">' + items.length + '</small>' + bar(grp.items)));
     for (const it of items) {
-      const r = el('div', 'it' + (it.d ? ' dp' : ''), '<span class="sb s' + it.s + '" title="' + esc(t('st' + it.s)) + '">' + it.s + '</span><span>' + (it.e ? '<span class="ess" title="' + esc(t('ess')) + '">' + PLANE + '</span> ' : '') + (ft ? '' : '<b>' + grp.code + ' ' + it.n + '</b> · ') + esc(it.en) + '</span>' + (it.gap ? '<span class="gap">' + esc(it.gap) + '</span>' : ''));
+      const r = el('div', 'it' + (it.d ? ' dp' : ''), '<span class="sb s' + it.s + '" title="' + esc(t('st' + it.s)) + '">' + it.s + '</span><span>' + (it.e ? '<span class="ess" title="' + esc(t('ess')) + '">' + PLANE + '</span> ' : '') + (ft ? '' : '<b>' + grp.code + ' ' + it.n + '</b> · ') + esc(it.en) + '</span>' + (it.gap ? '<span class="gap">' + esc(gapText(it)) + '</span>' : ''));
       r.dataset.n = it.n; r.tabIndex = 0; r.setAttribute('role', 'button'); r.onclick = () => select(grp, it, d, r); r.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); r.click(); } };
       if (it.u.length) { const us = el('div', 'us'); for (const u of it.u) { const c = el('button', 'chip', esc(U.get(u).h)); c.type = 'button'; c.onclick = e => { e.stopPropagation(); select(grp, it, d, r, u); }; us.appendChild(c); } r.appendChild(us); }
       d.appendChild(r);

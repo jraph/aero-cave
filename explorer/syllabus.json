@@ -3356,6 +3356,7 @@
           "u": [
             "law-700-reserve"
           ],
+          "gap_fr": "Le guide cite l’ancien article 700.21. Pour le service en réserve, voir l’article 700.70. L’équivalence des articles et les règles propres à chaque type d’exploitation restent à vérifier.",
           "gap": "Historical 700.21; current Division III 700.70 reserve rules mapped, not standby .71. Historical equivalence and other operator regimes remain open."
         },
         {
@@ -3366,6 +3367,7 @@
             "law-700-work-time-free-long-range",
             "law-700-augmented-crew"
           ],
+          "gap_fr": "Le guide cite l’ancien article 700.22. Pour les vols long-courriers, voir les articles 700.60 à 700.62. L’équivalence des articles et les règles propres à chaque type d’exploitation restent à vérifier.",
           "gap": "Historical 700.22; current Division III 700.60–.62 subject mapped; historical equivalence and other operator regimes remain open."
         },
         {
