@@ -32,6 +32,9 @@ jobs:
               old = json.loads(old_payload)
               print("Committed payload hash:", hashlib.sha256(old_payload.encode()).hexdigest()[:12])
               print("Generated payload hash:", hashlib.sha256(new_payload.encode()).hexdigest()[:12])
+              i = next((i for i, (a, b) in enumerate(zip(old_payload, new_payload)) if a != b), min(len(old_payload), len(new_payload)))
+              print("Payload first difference:", i, repr(old_payload[max(0,i-80):i+200]), repr(new_payload[max(0,i-80):i+200]))
+              print("Payload lengths:", len(old_payload), len(new_payload))
               for k in sorted(set(old) | set(data)):
                   if old.get(k) != data.get(k):
                       print("Differing payload key:", k)
