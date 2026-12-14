@@ -2,7 +2,7 @@
 
 ## M2 batch 6 — 13 December 2026
 
-- [CPL commercial fatigue rules, CAR 700 Divisions III and IV](docs/m2-batch6-commercial-fatigue.md). Reviewed TP 12881 L700 and LMED (35 items) against the bilingual XML consolidated 2026-11-29. Corrected the medevac maximum FDP line, which omitted the 700.131 augmented-crew values; added missing subsections and definitions (700.02 exceptions, 700.26, 700.27(2), 700.28 acclimatization, 700.40(2), 700.01 duty and reserve terms, medevac definition) and separated 604.103 from 702.95/700.121. Three items move P → C; E and D marks unchanged and unverified.
+- [CPL commercial fatigue rules, CAR 700 Divisions III and IV](docs/m2-batch6-commercial-fatigue.md). Reviewed TP 12881 L700 and LMED (35 items) against the bilingual XML consolidated 2026-11-29. Corrected the medevac maximum FDP line, which omitted the 700.131 augmented-crew values; added missing subsections and definitions (700.02 exceptions, 700.26, 700.27(2), 700.28 acclimatization, 700.40(2), 700.01 duty and reserve terms, medevac definition) and separated 604.103 from 702.95/700.121. Three items move P → C. E and D marks verified against the TP 12881 and TP 12880 page source (plane icon and shading classes): all 1,460 marked-guide items match.
 
 ## M2 batch 5 — 13 December 2026
 

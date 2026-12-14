@@ -6,7 +6,7 @@ Base `e64d8ed`. Refs #17 and #47. Reviewed 2026-12-13.
 
 Justice Canada XML consolidated 2026-11-29 (point-in-time 2026-11-19), [English](https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/eng/regulations/SOR-96-433.xml) and [French](https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/fra/reglements/DORS-96-433.xml). Sections read: 101.01 and 700.01 definitions, 602.02–.03, 604.103, 700.02, 700.12–.12.2, 700.19–.72, 700.100–.135, 702.95, 700.200. Division boundaries from the XML headings: Division II.1 (portable electronic devices) is 700.12–.12.2; Division III (fatigue) is 700.19–.72; Division IV (medevac) is 700.100–.135.
 
-Guide: [TP 12881 CPAER, 7th edition, August 2026](https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examinations-commercial-pilot-licence-aeroplane-tp-12881). Item wording and headings verified. The essential bullet and commercial-depth shading do not survive text extraction, so the existing **E** and **D** marks are unchanged and remain unverified.
+Guide: [TP 12881 CPAER, 7th edition, August 2026](https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examinations-commercial-pilot-licence-aeroplane-tp-12881). Item wording and headings verified. **E** and **D** marks verified against the guide page source retrieved 2026-12-13: essential items carry the plane icon (`fa-plane`), shaded items carry `bg-info` on the line or an enclosing block. All 855 TP 12881 items match (181 E, 303 D), as do all 605 TP 12880 items (221 E). The other seven guide pages carry neither mark.
 
 Scope: TP 12881 L700 (22 items) and LMED (13 items). Three read-only reviewers took separate slices (L700 1–11, L700 12–22, LMED 1–13); one lead integrated; a separate reviewer checked every edit and status against the XML.
 
@@ -46,7 +46,6 @@ Other guide items citing the edited units were traced (39 rows across TP 11919, 
 
 ## Open
 
-- Confirm the E and D marks on a rendered TP 12881 PDF.
 - 700.70(9) "during that period" is read as 02:00–05:59 and flagged as such in the note. AC 700-047 not yet checked.
 - Whether 700.40(2) applies to FDPs lawfully extended under 700.50 or 700.63, and the meaning of "differs by four hours" in 700.42, need AC 700-047 or Transport Canada interpretation.
 - Division V FRMS exemptions and Division IV sections outside the guide (.131, .132, .135) are not covered.
