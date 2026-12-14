@@ -63,11 +63,11 @@
 | Item | PIC |
 |---|---|
 | Licence | CPL+ |
-| Class / Rating · Classe / Qualif. | SE; IR if IFR/night VFR with pax / Mono; IFR si IFR/VFR nuit avec pax |
-| PPC / CC · PPC / VC | CC normally; PPC if operated under 703.22(2) / VC normalement; PPC si 703.22(2) |
+| Class / Rating · Classe / Qualif. | SE; IR if IFR; night VFR with anyone other than flight crew → IR for class / Mono; IFR si IFR; VFR de nuit avec toute personne hors équipage de conduite → IFR de la classe |
+| PPC / CC · PPC / VC | Aeroplane: CC (chief pilot exempt); PPC if operated under 703.22(2). SE helicopter: PPC on one operator SE helicopter type / Avion : VC (pilote en chef exempté); PPC si 703.22(2). Hélicoptère mono : PPC sur un type exploité |
 | Validity / Validité | 12 mo |
 | Ground / Sol | 12 mo |
-| Condition / Précision | 5 h in PIC position on type/basic model before pax; reduction permitted / 5 h en position CDB sur type/modèle avant pax; réduction possible |
+| Condition / Précision | 5 h in PIC position on type/basic model before pax; −1 h per TKOF + LDG, max 50 % / 5 h en position CDB sur type/modèle avant pax; −1 h par décollage + atterrissage, max 50 % |
 | CAR | 703.88 |
 
 **703 · Air taxi ME / Taxi aérien multi**
@@ -78,11 +78,11 @@
 | Item | PIC | SIC |
 |---|---|---|
 | Licence | CPL or ATPL† | CPL+ |
-| Class / Rating · Classe / Qualif. | ME; Group 1 IR if IFR; type if required / Multimoteur; IFR G1 si IFR; type si requis | ME; Group 1 IR if required; type if required / Multimoteur; IFR G1 si requis; type si requis |
+| Class / Rating · Classe / Qualif. | ME; Group 1 IR if IFR; night VFR with anyone other than flight crew → IR for class; type if required / Multimoteur; IFR G1 si IFR; VFR de nuit avec toute personne hors équipage de conduite → IFR de la classe; type si requis | ME; Group 1 IR if required; type if required / Multimoteur; IFR G1 si requis; type si requis |
 | PPC / CC · PPC / VC | PPC mandatory / PPC obligatoire | PPC or CC / PPC ou VC |
 | Validity / Validité | 12 mo | 12 mo |
 | Ground / Sol | 12 mo | 12 mo |
-| Condition / Précision | 15 h in PIC position on type/basic model before pax; 50% max reduction / 15 h en position CDB sur type/modèle avant pax; réduction max. 50 % | SIC option does not replace PIC PPC / Option copilote ≠ PPC du CDB |
+| Condition / Précision | ME aeroplane 15 h, ME helicopter 5 h, in PIC position on type/basic model before pax; −1 h per TKOF + LDG, max 50 % / Avion multi 15 h, hélicoptère multi 5 h, en position CDB sur type/modèle avant pax; −1 h par décollage + atterrissage, max 50 % | SIC option does not replace PIC PPC / Option copilote ≠ PPC du CDB |
 | CAR | 703.88 | 703.88 |
 
 **704 · Commuter / Navette**

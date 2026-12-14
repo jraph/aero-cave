@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 7 — 13 December 2026
+
+- [CPL aerial work and air taxi, CAR 702, 703 and 706](docs/m2-batch7-aerial-work-air-taxi.md). Reviewed TP 12881 L702 and L703 (59 items) against the bilingual XML consolidated 2026-11-29. Corrected the 703 crew matrix (multi-engine helicopter PIC minimum is 5 h, not 15 h; single-engine helicopter PIC needs a PPC) and the over-water test (reach shore after engine failure, not gliding reach). Added missing 703.01, .20, .33, .39, .64(1), .88 and 706.02 content and 702 qualifiers. Seven items move P → C.
+
 ## M2 batch 6 — 13 December 2026
 
 - [CPL commercial fatigue rules, CAR 700 Divisions III and IV](docs/m2-batch6-commercial-fatigue.md). Reviewed TP 12881 L700 and LMED (35 items) against the bilingual XML consolidated 2026-11-29. Corrected the medevac maximum FDP line, which omitted the 700.131 augmented-crew values; added missing subsections and definitions (700.02 exceptions, 700.26, 700.27(2), 700.28 acclimatization, 700.40(2), 700.01 duty and reserve terms, medevac definition) and separated 604.103 from 702.95/700.121. Three items move P → C. E and D marks verified against the TP 12881 and TP 12880 page source (plane icon and shading classes): all 1,460 marked-guide items match.
@@ -35,25 +39,21 @@
 
 - GitHub Actions run 49070874208: successful build, both audits, 3 Python and 12 Node tests; expected stale-index gate failure. Generated output recovered from the runner diff and validated against the branch template; cache version bumped to `2026-12-13-01`. Subsequent push and PR validation passed (49070963203 and 49070968000).
 
-
 ## Second mapping pass and hosted validation — 13 December 2026
 
 - 19 additional mapping revisions, including 3 upgrades; 85 revisions across two passes. Totals: 1015 C / 670 P / 425 M. No new aviation statements. See [coverage audit](docs/coverage-audit-2026-12-12.md).
 - Added read-only GitHub-hosted validation workflow: rebuild, audit, Python and Node tests, artifacts, and stale committed Explorer gate. Workflow execution must be confirmed separately.
-
 
 ## Cross-guide coverage audit — 12 December 2026
 
 - Full structural inventory: 2110 items, 615 live units, zero unresolved references at baseline. 66 manually selected mappings corrected using existing unit text; no new aviation facts. Counts and exact item-level changes: [coverage audit](docs/coverage-audit-2026-12-12.md).
 - Distinguish mapping defects from actual knowledge gaps. Remaining semantic and source verification is open; no automatic status propagation or content merge. IATRA remains provisional.
 
-
 ## IATRA baseline mapping — 12 December 2026
 
 - TP 13524, third edition (August 2006), revised October 2014, official TC HTML: https://tc.canada.ca/en/aviation/publications/study-reference-guide-written-examination-type-rating-two-crew-aeroplane-cruise-relief-pilot-iatra-tp-13524. Transport Canada acknowledged; labels abbreviated for study mapping. The guide is a historical syllabus, not current legal authority; 700-series and other potentially changed references need reconciliation.
 - Initial map: 91 C / 99 P / 75 M across 41 groups. Existing equivalent CAR mappings reused provisionally; manual subject mapping conservative. Verify each status against source unit and official guide before release. No essential/depth flags invented. Four candidate IDs were checked directly against their canonical files and resolved.
 - See [knowledge graph proposal](docs/knowledge-graph-recall.md). Generated Explorer and service worker must be rebuilt and tests run before release; no operational content changed in this baseline.
-
 
 ## Open verification items
 
@@ -312,21 +312,17 @@ Added generated `explorer.html` (single offline file) with `explorer/ontology.js
 
 Card 17 Markdown/HTML: added a separate, prominently labelled 723.86 single-pilot IFR passenger-operation requirement: 1,000 hours total, 100 hours ME if multi-engine, 50 hours actual/simulated IMC and 50 hours on aeroplane type; PPC autopilot assessment and FL250 limit for pressurized aeroplanes. Explicitly not a blanket CAR 703 PIC requirement. Source: Transport Canada Standard 723.86 (aeroplanes). PWA cache bumped. Visual tests not run.
 
-
 ## Illustrative aircraft models in operating-category matrix — 26 October 2026
 
 Added a model-examples column to all 10 PIC/SIC entries in Card 17 Markdown and bilingual HTML. Covers representative 604 private piston twin/pressurized piston/single turbine/jet/large business jet; 702 aerial-work aircraft; 703 single- and multi-engine air taxi; 704 19-seat commuter aircraft and qualifying business jet; 705 regional and airline aircraft. Examples are non-exhaustive and do not confer a regulatory subpart: actual type, certification, seats, mission, aircraft weights and air-operator approvals control. Manufacturer references added; HTML mobile layout updated and offline cache version bumped. Not browser- or device-tested.
-
 
 ## CAR 604 scope versus private-operator registration — 26 October 2026
 
 Clarified both 604 rows in Card 17 Markdown and HTML: section 604.02 is a logical **OR** across four aircraft categories (large, turbine-powered, pressurized, multi-engine). Section 604.03 is a *separate* registration obligation when carrying passengers or goods in large aeroplanes, turbojets, or turbine-powered pressurized aeroplanes with more than six certificated passenger seats, subject to specified exceptions. Clarified that a small unpressurized piston twin can meet 604.02 without itself triggering 604.03 registration. Source: live CAR 604.02/604.03 (current to 2026-09-30). PWA cache bumped; mobile/browser tests not run.
 
-
 ## Aircraft applicability and dual-unit limits — 26 October 2026
 
 Card 17 Markdown and bilingual HTML: added aircraft applicability to each PIC/SIC row of Table 1, with metric and regulatory pound equivalents: large aeroplane >5,700 kg (>12,566 lb); 703/704 multi-engine MCTOW ≤8,618 kg (19,000 lb); 704 turbojet MZFW ≤22,680 kg (50,000 lb); 705 aeroplane MCTOW >8,618 kg (>19,000 lb) or type certificate ≥20 pax. Distinguished 604.02 aircraft scope from 604.03 private-operator registration; noted 702 work-based applicability and applicable authorization exceptions. Verified against current online CAR 101.01, 604.02–.03, 702.01, 703.01, 704.01, 705.01 (CARs current to 2026-09-30). Existing operator/seat/PPC/CC content retained. Updated HTML mobile table layout and PWA cache version. Browser and offline device testing outstanding.
-
 
 ## Pilot licensing / PPC / CC / type-rating decision card — 24 October 2026
 
@@ -470,7 +466,6 @@ Sources: [TC TP 975](https://tc.canada.ca/en/aviation/publications/flight-instru
 
 Validation: build reproducibility, preserved-entry coverage, generated-block synchronization, arithmetic and HTML structural checks. Browser rendering/interaction has not been tested in this review.
 
-
 ## Operational additions — 19 October 2026
 
 Added 57 bilingual rows (230 total, 11 reminders): oxygen supply versus use; passenger standard and segmented weights; flight time/FDT/FDP, baseline 700.28 tables and rest; de-/anti-icing types, FPD, LOUT and HOT; over-water flotation, rafts and land survival.
@@ -484,7 +479,6 @@ Added 57 bilingual rows (230 total, 11 reminders): oxygen supply versus use; pas
 The shared JSON now generates oxygen, weights, fatigue and water sections in card 04, and fluid/HOT content in card 05, in addition to the reader MD/HTML. Prior short oxygen/survival blocks and duplicate flight-time table were replaced. These targeted subjects supersede the corresponding pending-review status above; unrelated regulatory sections remain pending.
 
 Validation: reproducible outputs across reader MD/HTML and cards 04/05/06; total rows, topic/control markup, LOUT and raft examples. Browser interaction/layout was not tested in this update.
-
 
 ## Reader-first organization
 
@@ -551,12 +545,10 @@ Moved from the study cards on 19 October 2026. These are historical review recor
 - Trigger NOTAM/AIP SUP workflow: AIC `009/2026`.
 - Future PFAF/lightning-bolt depiction: AIC `013/2026`, implementation begins `2026-10-29`.
 
-
 ## M1 pilot — 2026-12-13 (PR #36)
 
 - Source-scoped review, evidence and residual questions: [M1 pilot review](docs/m1-pilot-review.md), [bilingual CAR review](docs/car-bilingual-evidence-review.md), `explorer/assurance-pilot.json`.
 - Corrected oxygen mask/use qualifiers, takeoff-visibility precedence/recall, Canadian versus FAA VOR modality, unverified LNAV/VNAV row, PA-30 VNO/VA scope. All five pilot units and downstream candidates remain visibly provisional pending maintainer/source-scope review. No wider verification or regulatory currency after the recorded source editions is asserted.
-
 
 ## M1 integration with IATRA branch — 2026-12-13 (PR #15)
 
