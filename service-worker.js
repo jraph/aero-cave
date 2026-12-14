@@ -1,6 +1,6 @@
 /* Bump VERSION whenever a reader, layout, icon or app shell changes. */
 'use strict';
-const VERSION = '2026-12-13-12';
+const VERSION = '2026-12-13-14';
 const BASE = new URL('./', self.location.href);
 const PREFIX = 'aero-cave:' + BASE.pathname + ':';
 const CACHE = PREFIX + VERSION;

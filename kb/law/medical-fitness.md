@@ -7,7 +7,7 @@
 #### Fitness / alcohol / drugs
 <!-- id: law-fitness-alcohol-drugs | from: 04 | level: PPL CPL -->
 
-- No crew duty when unfit; no impairing drugs; no alcohol within `12 h` or while affected. `[CAR 602.02–602.03]`
+- Operator shall not require, and no one shall act as crew or do preflight duty, with reason to believe they are not (or not likely to be) fit; no drug impairing faculties so that aircraft or occupant safety is endangered; no alcohol within `12 h` or while under its influence. `[CAR 602.02–602.03]`
 - `T:` legal medication≠fit to fly; self-ground if performance may be impaired.
 ***
 #### Medical category / validity — aeroplane memory
