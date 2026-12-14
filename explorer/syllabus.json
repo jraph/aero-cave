@@ -1107,7 +1107,7 @@
   {"code": "L604", "concept": "law-commercial", "section": "Air law", "section_fr": "Réglementation", "en": "CARs 604: private operators", "fr": "RAC 604 : exploitants privés", "items": [
     {"n": 1, "en": "604.01 Interpretation", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
     {"n": 2, "en": "604.02 Application", "s": "C", "u": ["q17-operate-seat-check-exploiter-si-ge-contr-le"], "gap": "", "d": 1},
-    {"n": 3, "en": "604.03 Prohibition", "s": "C", "u": ["law-commercial-scope-flight-time-comparison-septembe"], "gap": "", "d": 1},
+    {"n": 3, "en": "604.03 Prohibition", "s": "C", "u": ["law-commercial-scope-flight-time-comparison-septembe", "q17-operate-seat-check-exploiter-si-ge-contr-le"], "gap": "", "d": 1},
     {"n": 4, "en": "604.25 Operational control system", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
     {"n": 5, "en": "604.26 PIC and SIC designation", "s": "C", "u": ["law-604-definitions-operational-control"], "gap": "", "d": 1},
     {"n": 6, "en": "604.36 Checklist", "s": "C", "u": ["law-604-checklist-aom-flight-data-sheet"], "gap": "", "d": 1},
@@ -1116,20 +1116,20 @@
     {"n": 9, "en": "604.82 Cabin safety", "s": "C", "u": ["law-604-cabin-safety-fuelling-safety-card"], "gap": "", "d": 1},
     {"n": 10, "en": "604.83 Fuelling with passengers on board", "s": "C", "u": ["law-604-cabin-safety-fuelling-safety-card"], "gap": "", "d": 1},
     {"n": 11, "en": "604.84 Fuelling with passengers and engine running", "s": "C", "u": ["law-604-cabin-safety-fuelling-safety-card"], "gap": "", "d": 1},
-    {"n": 12, "en": "604.85 Passenger briefing", "s": "P", "u": ["law-passenger-briefing"], "gap": "General 602.89 briefing only.", "d": 1},
+    {"n": 12, "en": "604.85 Passenger briefing", "s": "C", "u": ["law-604-cabin-safety-fuelling-safety-card", "law-passenger-briefing"], "gap": "", "d": 1},
     {"n": 13, "en": "604.86 Safety features card", "s": "C", "u": ["law-604-cabin-safety-fuelling-safety-card"], "gap": "", "d": 1},
     {"n": 14, "en": "604.98 Flight time limits", "s": "C", "u": ["law-flight-time-fdt-fdp-temps-de-vol-service", "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"], "gap": "", "e": 1, "d": 1},
     {"n": 15, "en": "604.99 Flight duty period and rest", "s": "C", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d", "law-flight-time-fdt-fdp-temps-de-vol-service"], "gap": "", "e": 1, "d": 1},
     {"n": 16, "en": "604.100 Split flight duty period", "s": "C", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d", "law-flight-time-fdt-fdp-temps-de-vol-service"], "gap": "", "e": 1, "d": 1},
-    {"n": 17, "en": "604.101 Extension of flight duty period", "s": "P", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d"], "gap": "Extension conditions only (15 h case).", "e": 1, "d": 1},
+    {"n": 17, "en": "604.101 Extension of flight duty period", "s": "C", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d"], "gap": "", "e": 1, "d": 1},
     {"n": 18, "en": "604.102 Unforeseen operational circumstances", "s": "C", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d", "law-flight-time-fdt-fdp-temps-de-vol-service"], "gap": "", "e": 1, "d": 1},
     {"n": 19, "en": "604.103 Delayed reporting time", "s": "C", "u": ["law-604-delayed-reporting-time-off-controlled-rest"], "gap": "", "e": 1, "d": 1},
     {"n": 20, "en": "604.104 Time with no assigned duties", "s": "C", "u": ["law-604-delayed-reporting-time-off-controlled-rest"], "gap": "", "e": 1, "d": 1},
-    {"n": 21, "en": "604.105 Rest period, positioning", "s": "P", "u": ["law-flight-time-fdt-fdp-temps-de-vol-service", "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"], "gap": "Not treated for 604.", "d": 1},
+    {"n": 21, "en": "604.105 Rest period, positioning", "s": "C", "u": ["law-fdp-extensions-split-unforeseen-car-604-vs-700-d"], "gap": "", "d": 1},
     {"n": 22, "en": "604.106 Controlled rest on flight deck", "s": "C", "u": ["law-604-delayed-reporting-time-off-controlled-rest"], "gap": "", "d": 1},
     {"n": 23, "en": "604.128 Maintenance, elementary work, servicing", "s": "C", "u": ["law-604-maintenance-validity-manual-sms"], "gap": "", "d": 1},
     {"n": 24, "en": "604.139 Validity periods", "s": "C", "u": ["law-604-maintenance-validity-manual-sms"], "gap": "", "d": 1},
-    {"n": 25, "en": "604.143 Crew qualifications and training", "s": "P", "u": ["q17-operate-seat-check-exploiter-si-ge-contr-le", "law-acft-type-ratings-hp-two-crew-iatra-ppc-oct-2026"], "gap": "Crew qualifications and checks covered in seat/type context; complete 604.143 training and exceptions need review.", "d": 1},
+    {"n": 25, "en": "604.143 Crew qualifications and training", "s": "C", "u": ["law-604-maintenance-validity-manual-sms", "q17-operate-seat-check-exploiter-si-ge-contr-le", "law-acft-type-ratings-hp-two-crew-iatra-ppc-oct-2026"], "gap": "", "d": 1},
     {"n": 26, "en": "604.198 Operations manual distribution", "s": "C", "u": ["law-604-maintenance-validity-manual-sms"], "gap": "", "d": 1},
     {"n": 27, "en": "604.205 SMS duties of personnel", "s": "C", "u": ["law-604-maintenance-validity-manual-sms"], "gap": "", "d": 1}
   ]},
@@ -2919,7 +2919,8 @@
           "en": "604.03 Prohibition",
           "s": "C",
           "u": [
-            "law-commercial-scope-flight-time-comparison-septembe"
+            "law-commercial-scope-flight-time-comparison-septembe",
+            "q17-operate-seat-check-exploiter-si-ge-contr-le"
           ],
           "gap": ""
         },
@@ -2944,9 +2945,11 @@
         {
           "n": 6,
           "en": "604.28 Approach and landing",
-          "s": "M",
-          "u": [],
-          "gap": "Current-law coverage not located in existing mapping."
+          "s": "C",
+          "u": [
+            "law-604-definitions-operational-control"
+          ],
+          "gap": ""
         },
         {
           "n": 7,
@@ -2977,10 +2980,12 @@
         },
         {
           "n": 10,
-          "en": "604.81 Flight attendants",
-          "s": "M",
-          "u": [],
-          "gap": "Current-law coverage not located in existing mapping."
+          "en": "604.81 Flight attendants (reserved; now 604.221)",
+          "s": "C",
+          "u": [
+            "law-604-cabin-safety-fuelling-safety-card"
+          ],
+          "gap": ""
         },
         {
           "n": 11,
@@ -3012,11 +3017,12 @@
         {
           "n": 14,
           "en": "604.85 Passenger briefing",
-          "s": "P",
+          "s": "C",
           "u": [
+            "law-604-cabin-safety-fuelling-safety-card",
             "law-passenger-briefing"
           ],
-          "gap": "General 602.89 briefing only."
+          "gap": ""
         },
         {
           "n": 15,
@@ -3088,12 +3094,11 @@
         {
           "n": 22,
           "en": "604.105 Positioning rest",
-          "s": "P",
+          "s": "C",
           "u": [
-            "law-flight-time-fdt-fdp-temps-de-vol-service",
             "law-fdp-extensions-split-unforeseen-car-604-vs-700-d"
           ],
-          "gap": "Not treated for 604."
+          "gap": ""
         },
         {
           "n": 23,
@@ -3125,12 +3130,13 @@
         {
           "n": 26,
           "en": "604.143 Qualifications and training",
-          "s": "P",
+          "s": "C",
           "u": [
+            "law-604-maintenance-validity-manual-sms",
             "q17-operate-seat-check-exploiter-si-ge-contr-le",
             "law-acft-type-ratings-hp-two-crew-iatra-ppc-oct-2026"
           ],
-          "gap": "Crew qualifications and checks covered in seat/type context; complete 604.143 training and exceptions need review."
+          "gap": ""
         },
         {
           "n": 27,
