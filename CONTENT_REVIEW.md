@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 8 — 13 December 2026
+
+- [Private operators, CAR 604, CPAER and IATRA together](docs/m2-batch8-private-operators.md). Reviewed 55 items against the bilingual XML consolidated 2026-11-29. Added 604.101 augmented crew and 604.105 positioning rest (previously marked partial with no supporting text), 604.85 briefing, 604.143 qualifications, 604.28 and the 604.221 flight attendant rule; corrected the 604.98 aggregation and 604.139 validity wording.
+
 ## M2 batch 7 — 13 December 2026
 
 - [CPL aerial work and air taxi, CAR 702, 703 and 706](docs/m2-batch7-aerial-work-air-taxi.md). Reviewed TP 12881 L702 and L703 (59 items) against the bilingual XML consolidated 2026-11-29. Corrected the 703 crew matrix (multi-engine helicopter PIC minimum is 5 h, not 15 h; single-engine helicopter PIC needs a PPC) and the over-water test (reach shore after engine failure, not gliding reach). Added missing 703.01, .20, .33, .39, .64(1), .88 and 706.02 content and 702 qualifiers. Seven items move P → C.
