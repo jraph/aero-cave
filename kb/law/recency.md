@@ -28,7 +28,7 @@
 | IR qualifying check / IFR contrôle · 401.05(3) | 24 months: flight test / IPC / qualifying PPC or CC with instrument portion | 24 mois : test / IPC / PPC ou VC admissible avec composante instruments |
 | IR approaches / IFR approches · 401.05(3.1) | Following first day of 7th month: 6 approaches within preceding 6 months; NO 6-h requirement | Après 1er jour du 7e mois : 6 approches sur les 6 mois précédents; PAS de règle des 6 h |
 | Cat 1 commercial / Médical cat. 1 · 404.04 | 12 months; 6 if age ≥40 single-pilot with passengers or age ≥60 | 12 mois; 6 si ≥40 ans monopilote avec passagers ou ≥60 ans |
-| 703 / 704 crew / Équipage · 703.88 / 704.108 | 3 takeoffs + 3 landings within 90 days (with authorized alternatives) | 3 décollages + 3 atterrissages sur 90 jours (options autorisées) |
+| 703 / 704 crew / Équipage · 703.88 / 704.108 | 3 takeoffs + 3 landings within 90 days, on type if a type rating is required, else same category + class; approved simulator OK; 703 waiver only with AOC authorization + CASS | 3 décollages + 3 atterrissages sur 90 jours, sur le type si une qualification de type est exigée, sinon même catégorie + classe; simulateur approuvé admis; dérogation 703 seulement avec autorisation du COA + NSAC |
 | 705 crew / Équipage · 705.106 | 90 days: 3 T/O + LDG plus 1 sector, OR 5 sectors, OR qualifying training | 90 jours : 3 décollages/atterrissages + 1 secteur, OU 5 secteurs, OU formation admissible |
 | Medical validity / Validité médicale | → `law-medical-category-validity-aeroplane-memory` | → `law-medical-category-validity-aeroplane-memory` |
 ***
