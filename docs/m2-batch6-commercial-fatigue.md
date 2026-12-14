@@ -46,6 +46,5 @@ Other guide items citing the edited units were traced (39 rows across TP 11919, 
 
 ## Open
 
-- 700.70(9) "during that period" is read as 02:00–05:59 and flagged as such in the note. AC 700-047 not yet checked.
-- Whether 700.40(2) applies to FDPs lawfully extended under 700.50 or 700.63, and the meaning of "differs by four hours" in 700.42, need AC 700-047 or Transport Canada interpretation.
+- Resolved from [AC 700-047](https://tc.canada.ca/en/aviation/reference-centre/advisory-circulars/advisory-circular-ac-no-700-047), issue 05, 2024-06-28 (guidance, not regulation): 700.70(9) means no contact during 02:00–05:59 (§4.86); 700.42 "4 hours" means exactly 4 h, <4 h uses 700.40 (§4.43); 700.40(2) covers non-flight duty after the FDP, not positioning (§4.38, Appendix A); time waiting for a 700.64 split decision is not part of the break (§4.75, restored with its source); a multi-subpart AOC applies each subpart's rules per flight (§4.1); cargo with medical supplies or scheduled service to routine appointments is not medevac (§5.1).
 - Division V FRMS exemptions and Division IV sections outside the guide (.131, .132, .135) are not covered.
