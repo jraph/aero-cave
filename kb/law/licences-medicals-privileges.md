@@ -41,7 +41,8 @@
 - `PPL-A:` PIC/co-pilot only for held ratings; generally no hire/reward except CAR 401.28 cases. `[CAR 401.26; 401.28(2)–(4)]`
 - Cost-share: owner/operator + non-commercial purpose + incidental passengers + reimbursement only for fuel/oil/aircraft fees. Employer/volunteer reimbursement has separate strict conditions.
 - `CPL-A:` PPL/VFR-OTT privileges; PIC single-pilot rated aeroplane or co-pilot in commercial service; instruction needs instructor qualification. Day-only restriction applies if issued without night requirement. `[CAR 401.30]`
-- Air transport and listed aerial work generally require an authorizing AOC. `[CAR 700.02]`
+- AOC required for any air transport service and for aeroplane/helicopter aerial work carrying persons other than flight crew · helicopter Class B, C or D external loads · towing objects · dispersing products. `[CAR 700.02(1)–(2)]`
+- No AOC needed: farmer dispersing products for agriculture from own aircraft ≤25 mi of the farm centre · FTU certificate holder sightseeing in a single-engine aircraft, day VFR, ≤9 passengers, PIC with instructor rating for the category · private operator registration holder under a management agreement, exclusively for the party that transferred custody and control, with no payment to a party to the agreement by or for a passenger or goods owner other than the party that transferred custody and control. `[CAR 700.02(3)–(5)]`
 - `M:` licence qualifies pilot; AOC authorizes service (CPL ≠ 703/704/705 authorization by itself; hire/reward usually triggers operator/AOC rules unless an exception applies). `T:` equal cost split alone is insufficient.
 ***
 #### Licence → type requirements / Exigences licence → type
