@@ -1,0 +1,27 @@
+[
+  {
+    "id": "D1", "layout": "procedure", "category": "Print review",
+    "title": "Proof a duplex card", "source": "Layout example / front",
+    "sections": [
+      ["Page setup", [
+        ["Paper", ["A5 · portrait → actual size"], "100%"],
+        ["Duplex", ["Duplex → long-edge flip"], "Long edge"]
+      ]],
+      ["Inspect", [
+        ["Alignment", ["Front ↔ back · top edges aligned ✓"], ""],
+        ["Symbols", ["↑ ↓ → ± ≤ ≥ Δ ≠ ✓ · ° ★ ½ −"], "✓"],
+        ["Contrast", ["Greyscale → calls + local * visible"], ""]
+      ]]
+    ]
+  },
+  {
+    "id": "D2", "layout": "reference", "category": "Print review",
+    "title": "Contrast and scale", "source": "Layout example / reverse",
+    "unit": "Sample points", "scale": [0, 100, 10],
+    "marks": [[90, "Upper", "base"], [55, "Midpoint", "local"], [15, "Lower", "base"]],
+    "sections": [
+      ["Print settings", [["Stock", "A5"], ["Scale", "100%"], ["Duplex", "Long edge"]]],
+      ["Source key", [["Standard", "Black"], ["Local", "Purple + *"]]]
+    ]
+  }
+]
