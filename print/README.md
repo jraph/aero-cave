@@ -18,3 +18,16 @@ Copy the example outside the repository for local editing. Keep aircraft profile
 - Keep one cue per row. Use ↑ ↓ → ± ≤ ≥ Δ ≠ ✓ and retain units, conditions and exceptions. Fixed sizes only. Split or compress text when it exceeds a column. Unsupported characters, duplicate IDs, crowded scale marks and overflow fail the build. Split dense material across cards. Inspect both faces at actual size before printing.
 
 These are fresh layouts derived from the visual conventions of the original cards. No aircraft content, fonts or bundled scripts are imported. This is an optional PDF workflow. Existing HTML exports remain separate.
+
+### Dense reference cards
+
+Optional card fields (synthetic scale from 0 to 100):
+
+    "leaders": true,
+    "bands": [[0, 60, "#12764C"], [60, 95, "#DEA121"]],
+    "notes": ["pa30-speeds", "pa30-asi-markings"]
+
+Leaders separate nearby labels while retaining each value's position on the linear scale. At most three parallel bands, each [lower, upper, hex colour]. Supply text equivalents in the panels for grayscale. With leaders omitted, nearby marks still fail validation.
+
+On either layout, up to three short note IDs are resolved against Markdown metadata in kb/ and cheatsheets/ at build time. Missing or ambiguous IDs stop generation. Footer links target main at the resolved line. Rebuild from current main after edits because lines can move. IDs check traceability only. Values still require manual review.
+Use red or blue as additional mark classes for radial markings. Include their meanings in the panel legend.
