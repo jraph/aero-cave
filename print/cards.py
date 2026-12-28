@@ -1,11 +1,24 @@
 """Render local study cards. Usage: python cards.py INPUT.json OUTPUT.pdf"""
 import json
+import os
 import sys
 from io import BytesIO
 from pathlib import Path
 
 from reportlab.lib.pagesizes import A5
 from reportlab.pdfgen.canvas import Canvas
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+
+
+def register_fonts():
+    directory = Path(os.environ.get("CAVE_FONT_DIR", "/usr/share/fonts/truetype/dejavu"))
+    for name in ("DejaVuSans", "DejaVuSans-Bold"):
+        path = directory / (name + ".ttf")
+        if not path.is_file():
+            raise FileNotFoundError(f"Missing {path}. Set CAVE_FONT_DIR to the DejaVu Sans folder.")
+        pdfmetrics.registerFont(TTFont(name, str(path)))
+
 
 W, H = A5
 NAVY, INK, GREY = "#1D3A6B", "#15171A", "#555B66"
@@ -13,6 +26,7 @@ PURPLE, GOLD = "#74219C", "#FFE07A"
 
 
 def render(cards):
+    register_fonts()
     stream = BytesIO()
     pdf = Canvas(stream, pagesize=A5, invariant=True)
     ids = set()
@@ -22,10 +36,13 @@ def render(cards):
         pdf.roundRect(x, H-y-height, width, height, radius, fill=1, stroke=0)
 
     def label(x, y, value, width, size=9, color=INK, bold=False):
-        face = "Helvetica-Bold" if bold else "Helvetica"
-        value.encode("cp1252")
-        if any(ord(c) < 32 for c in value) or pdf.stringWidth(value, face, size) > width:
-            raise ValueError(f"{code}: label exceeds column or contains control characters: {value}")
+        face = "DejaVuSans-Bold" if bold else "DejaVuSans"
+        glyphs = pdfmetrics.getFont(face).face.charToGlyph
+        for char in value:
+            if not char.isprintable() or not glyphs.get(ord(char)):
+                raise ValueError(f"{code}: unsupported U+{ord(char):04X} in {face}")
+        if pdf.stringWidth(value, face, size) > width:
+            raise ValueError(f"{code}: label exceeds column at {size} pt. Shorten or split: {value}")
         pdf.setFillColor(color)
         pdf.setFont(face, size)
         pdf.drawString(x, H-y, value)
@@ -52,11 +69,11 @@ def render(cards):
                     if not lines or i > 9:
                         raise ValueError(f"{code}: use 1-9 steps per section and nonempty lines")
                     box(14, y+4, 12, 12, NAVY, 6)
-                    label(18, y+13, str(i), 6, 8, "white", True)
+                    label(17, y+13, str(i), 6, 8, "white", True)
                     label(31, y+13, phase.upper(), 65, 8, NAVY, True)
                     right = W-14
                     if call:
-                        width = pdf.stringWidth(call, "Helvetica-Bold", 8.5)+10
+                        width = pdf.stringWidth(call, "DejaVuSans-Bold", 8.5)+10
                         right -= width
                         box(right, y+3, width, 14, GOLD, 3)
                         label(right+5, y+13, call, width-9, 8.5, INK, True)
