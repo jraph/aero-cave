@@ -1,6 +1,7 @@
 """Render local study cards. Usage: python cards.py INPUT.json OUTPUT.pdf"""
 import json
 import os
+import re
 import sys
 from io import BytesIO
 from pathlib import Path
@@ -25,11 +26,36 @@ NAVY, INK, GREY = "#1D3A6B", "#15171A", "#555B66"
 PURPLE, GOLD = "#74219C", "#FFE07A"
 
 
-def render(cards):
+def note_index(root):
+    """Resolve stable note IDs to Markdown lines in a local checkout."""
+    result = {}
+    for directory in ("kb", "cheatsheets"):
+        for path in (root / directory).rglob("*.md"):
+            for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                match = re.match(r"^\s*<!--\s*id:\s*([\w.-]+)", line)
+                if match:
+                    result.setdefault(match[1], []).append((path.relative_to(root), n))
+    return result
+
+
+def leader_positions(anchors):
+    """Keep scale anchors fixed. Reserve space for all labels below each row."""
+    if (len(anchors)-1)*13 > 446:
+        raise ValueError("Too many scale labels")
+    last = 70
+    for i, anchor in enumerate(anchors):
+        ceiling = 529 - (len(anchors)-1-i)*13
+        last = min(ceiling, max(last+13, anchor))
+        yield last
+
+
+def render(cards, root=None):
     register_fonts()
     stream = BytesIO()
     pdf = Canvas(stream, pagesize=A5, invariant=True)
     ids = set()
+    notes = None
+    root = root or Path(__file__).resolve().parents[1]
 
     def box(x, y, width, height, color, radius=0):
         pdf.setFillColor(color)
@@ -94,20 +120,31 @@ def render(cards):
                 if not low <= v <= high:
                     raise ValueError(f"{code}: outside scale")
                 return 529-446*(v-low)/(high-low)
+            for lane, band in enumerate(card.get("bands", [])):
+                start, end, color = band
+                if lane >= 3 or start >= end or not re.fullmatch("#[0-9a-fA-F]{6}", color):
+                    raise ValueError("Invalid scale band")
+                box(33+lane*3, pos(end), 3, pos(start)-pos(end), color)
             for tick in range(low, high+1, step):
                 y = pos(tick)
-                label(14, y+3, str(tick), 23, 8, GREY)
-                box(39, y, 9, .6, GREY)
+                label(12, y+3, str(tick), 20, 8, GREY)
+                box(42, y, 5, .6, GREY)
+            marks = sorted(card["marks"], key=lambda m: -m[0])
+            anchors = [pos(mark[0]) for mark in marks]
+            positions = leader_positions(anchors) if card.get("leaders") else anchors
             last = 60
-            for v, name, source in sorted(card["marks"], reverse=True):
-                y = pos(v)
+            for (v, name, source), anchor, y in zip(marks, anchors, positions):
                 if y-last < 13:
                     raise ValueError(f"{code}: scale labels overlap at {v}")
                 last = y
-                color = {"base": INK, "local": PURPLE}[source]
-                box(41, y, 13, 1, color)
-                label(57, y+3, f"{v}  {name}" + (" *" if source == "local" else ""), 105, 9, color, True)
-            label(14, 550, "Purple = local (*)", 145, 8, PURPLE)
+                color = {"base": INK, "local": PURPLE, "red": "#B42318", "blue": "#1751A3"}[source]
+                pdf.setStrokeColor(color)
+                pdf.setLineWidth(.6)
+                pdf.lines([(42, H-anchor, 48, H-anchor), (48, H-anchor, 60, H-y),
+                           (60, H-y, 64, H-y)])
+                label(66, y+3, f"{v}  {name}" + (" *" if source == "local" else ""), 96, 9, color, True)
+            if any(mark[2] == "local" for mark in marks):
+                label(14, 550, "Purple = local (*)", 145, 8, PURPLE)
             y = 54
             for heading, rows in card["sections"]:
                 box(166, y, W-180, 15, INK)
@@ -125,6 +162,19 @@ def render(cards):
             raise ValueError("Unknown layout")
         box(14, 563, W-28, .6, GREY)
         label(14, 578, "STUDY ONLY   |   "+card["source"], W-28, 8, GREY)
+        refs = card.get("notes", [])
+        if len(refs) > 3:
+            raise ValueError(f"{code}: maximum three note links")
+        if refs and notes is None:
+            notes = note_index(root)
+        for i, ref in enumerate(refs):
+            if len(notes.get(ref, [])) != 1:
+                raise ValueError(f"{code}: missing or ambiguous note {ref}")
+            path, line = notes[ref][0]
+            x = 14 + i*130
+            label(x, 590, ref, 128, 7, NAVY)
+            url = f"https://github.com/jraph/aero-cave/blob/main/{path.as_posix()}#L{line}"
+            pdf.linkURL(url, (x, H-593, x+128, H-582), relative=0)
         pdf.showPage()
     pdf.save()
     return stream.getvalue()
