@@ -35,11 +35,31 @@
 - Required: licence/permit + ratings + medical + recency + aircraft class/type + operation authority.
 - `M:` `LICENCE-RATING-MEDICAL-RECENCY-AIRCRAFT-OPERATION`; PPL/CPL alone is insufficient.
 ***
+#### Requirement to hold — 401.03 / 401.04
+<!-- id: law-401-03-04-hold-produce-foreign | level: PPL CPL -->
+
+- `R` No acting as flight crew member or exercising privileges unless holder: has the **appropriate** permit/licence/rating · it is **valid** · holds the appropriate **medical** · **can produce** them (and the medical) when exercising privileges. [CAR 401.03](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.03.html)
+- `R` Foreign licence validation certificate: hold it + **signed** + can produce it.
+- `R` Exceptions: military or other contracting-state licence holder → **own flight test only** (401.15), no passenger · TC engineering test pilot on duty with valid ATPL/CPL for the category → PIC/SIC on test flight without type rating, test crew only, foreign airspace authority obtained first.
+- `R` In Canada, aircraft registered in another contracting state: hold and be able to produce a Canadian permit/licence **or** that state's licence or FLVC-equivalent document. [CAR 401.04](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.04.html)
+- `T:` "valid" and "can produce" are separate conditions; holding the licence alone is insufficient.
+***
+#### Personal log — 401.08
+<!-- id: law-401-08-personal-log | level: PPL CPL -->
+
+- `R` Every applicant/holder keeps a personal log for experience toward a permit/licence/rating + recency.
+- `R` Holder's name + per flight: date · aircraft type + registration · crew position · day/night, VFR/IFR conditions · aeroplane/helicopter: departure + arrival places · aeroplane: all intermediate take-offs and landings · flight time · glider: launch method · balloon: inflation method.
+- `R` Entries only by the holder or a person the holder authorized. [CAR 401.08](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.08.html)
+***
 #### PPL / CPL / commercial boundary
 <!-- id: law-ppl-cpl-commercial-boundary | from: 04 | also: law-commercial | level: PPL CPL -->
 
-- `PPL-A:` PIC/co-pilot only for held ratings; generally no hire/reward except CAR 401.28 cases. `[CAR 401.26; 401.28(2)–(4)]`
-- Cost-share: owner/operator + non-commercial purpose + incidental passengers + reimbursement only for fuel/oil/aircraft fees. Employer/volunteer reimbursement has separate strict conditions.
+- `PPL-A:` PIC/co-pilot of aeroplane of class/type rated on licence · PIC ultra-light · PIC/co-pilot of **any** aircraft solely for own flight training (under 425.21 FI, no passenger) or flight test (401.15, no passenger). [CAR 401.26](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.26.html)
+- `R` PPL: no PIC of aeroplane/helicopter for hire or reward unless a 401.28(2)–(5) case applies. [CAR 401.28](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.28.html)
+- Cost-share (2): owner/operator + non-hire/reward purpose + passengers only incidental + reimbursement only from those passengers, only for fuel, oil and fees charged against the aircraft for the flight.
+- Employer (3): full-time employee for non-flying duties + flight on employer's business, incidental to duties · own aircraft: rate by distance or hours ≤ direct operating costs + aircraft fees · rental: ≤ rental + direct operating costs + aircraft fees.
+- Volunteer (4): charitable, not-for-profit or public security organization; same own/rental reimbursement caps as employer.
+- Farmer (5) (as defined in 700.01): aerial work dispersing products for agriculture for hire/reward if no AOC held + owns the aircraft + `≥150 h` PIC incl `≥25 h` on type + only minimum crew on board + within `25 miles` of farm centre + none in a control zone without ATC unit authority.
 - `CPL-A:` PPL/VFR-OTT privileges; PIC single-pilot rated aeroplane or co-pilot in commercial service; instruction needs instructor qualification. Day-only restriction applies if issued without night requirement. `[CAR 401.30]`
 - AOC required for any air transport service and for aeroplane/helicopter aerial work carrying persons other than flight crew · helicopter Class B, C or D external loads · towing objects · dispersing products. `[CAR 700.02(1)–(2)]`
 - No AOC needed: farmer dispersing products for agriculture from own aircraft ≤25 mi of the farm centre · FTU certificate holder sightseeing in a single-engine aircraft, day VFR, ≤9 passengers, PIC with instructor rating for the category · private operator registration holder under a management agreement, exclusively for the party that transferred custody and control, with no payment to a party to the agreement by or for a passenger or goods owner other than the party that transferred custody and control. `[CAR 700.02(3)–(5)]`
@@ -72,9 +92,11 @@
 <!-- id: law-licences-medicals-privileges-pebble | level: PPL CPL -->
 
 - VALIDITY `LICENCE-RATING-MEDICAL-RECENCY-AIRCRAFT-OPERATION`
+- 401.03/.04 `appropriate + valid + medical + can produce | FLVC signed | foreign/military: own flight test only, no pax | foreign-registered ACFT in Canada: Canadian or state-of-registry licence`
+- LOG 401.08 `name + date, type/reg, crew position, day/night VFR/IFR, dep/arr, intermediate TO/LDG (aeroplane), flight time | entries by holder or authorized person`
 - CPL-A `age 18 | Cat 1 | 80 h ground school | CPAER 60% each subject + overall | 200 h TT incl 100 PIC + 20 PIC XC | 65 h post-PPL = 35 dual + 30 solo | dual: 5 night incl 2 XC, 5 XC, 20 instrument (max 10 sim) | solo: 300 NM XC with 3 full stops, one ≥250 NM straight-line; 5 h night with 10 TKOF/LDG | flight test within 12 mo`
 - LADDER `PPL 17 yr, 45 h, PPAER ≥60%, Cat 1/3 | ATPL 21 yr, 1,500 h (≥900 aeroplane, ≥250 PIC/PICUS, 100 night, 75 instrument), SAMRA + SARON + INRAT ≥70%, G1 IR, Cat 1 | G1 IR 50 h PIC XC + 40 h instrument (≤20 ground), INRAT ≥70% + flight test | ME class: no fixed hours, flight test`
-- PPL-A `no hire/reward except CAR 401.28 cases | cost-share: owner/operator + non-commercial purpose + incidental passengers + fuel/oil/aircraft fees only | equal split alone insufficient`
+- PPL-A `rated class/type PIC/co-pilot | ultra-light PIC | any ACFT for own training/test, no pax | no hire/reward except 401.28 | cost-share: owner/operator + non-hire purpose + incidental pax + fuel/oil/aircraft fees only | employer: full-time non-flying + incidental flight, cost caps | volunteer: charity/NFP/public security, cost caps | farmer: own ACFT, no AOC, 150 h PIC/25 h type, ≤25 mi, CZ needs ATC | equal split alone insufficient`
 - CPL-A `licence qualifies pilot; AOC authorizes service | CPL ≠ 703/704/705 authorization | day-only if issued without night requirement`
 - FLIGHT TEST `instructor letter ≤30 d | stable VFR approach: ROD ≤1000 fpm, speed +10/−5, stable by 200 AGL or overshoot (test criterion, not a CAR minimum)`
 - FTU `aeroplane/heli training service → FTU certificate | no cert: owner/family any licence; director or arm's-length not permit/PPL (notify Minister ≤10 working days of change); AOC/private operator not permit/PPL/CPL/instructor`

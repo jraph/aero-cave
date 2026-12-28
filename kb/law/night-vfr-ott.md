@@ -39,9 +39,11 @@
 #### VFR OTT
 <!-- id: law-vfr-ott | from: 04 | also: law-airspace | level: PPL CPL -->
 
-- Day cruise only; vertical cloud separation `≥1000 ft`; between layers at least `5000 ft`; flight visibility `≥5 SM`; destination weather and rating/equipment conditions apply. `[CAR 602.116; 401.44–401.45; 605.15]`
+- `R` Day, **cruise portion** only (despite 602.114(a)/602.115(a) visual surface reference); vertical distance from cloud `≥1000 ft`; between two layers `≥5000 ft` apart; flight visibility at cruise altitude `≥5 SM`.
+- `R` Destination forecast: no BKN, OVC or obscured layer lower than `3000 ft` above the planned flight altitude + ground visibility `≥5 SM`, no TS or precipitation · TAF: ETA `−1 h` to `+2 h`, worst condition incl TEMPO/BECMG/PROB · no TAF → FA: ETA `−1 h` to `+3 h`. [CAR 602.116](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-602.116.html)
+- `?:` CAR EN/FR both measure the layer from the planned flight altitude (« au-dessus de l'altitude de vol prévue »), not AGL; TC AIM wording not compared.
+- `R` Rating endorsed on PPL-A, PPL-H, CPL-H, ATPL-H when 401.06 met (401.44) · holder may fly VFR OTT per 602.116 (401.45) · CPL-A: VFR OTT privileges by 401.30(1)(b) · IR holder: by 401.47(b). Equipment: 605.15. [CAR 401.44](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.44.html)
 - `T:` PPL alone does not automatically include VFR OTT privilege.
-***
 ***
 #### Pebble
 <!-- id: law-night-vfr-ott-pebble | level: PPL CPL -->
@@ -49,5 +51,5 @@
 - NIGHT CAR 101.01 `end of evening civil twilight → beginning of morning civil twilight ≠ sunset`
 - TWILIGHT `4 min per ° longitude | chart at zone standard meridian: WEST +, EAST − | chart → longitude → local standard → +1 h DST → UTC | don't correct twice`
 - TIME `UTC = local − signed offset | EST UTC−5 / EDT UTC−4 | NST UTC−3:30 | CFS ‡ → subtract 1 h from UTC schedule in DST | no ‡ or DT → no seasonal shift`
-- VFR OTT `day cruise only | ≥1000 ft vertical from cloud | ≥5000 ft between layers | flight vis ≥5 SM | not automatic with PPL`
+- VFR OTT `day cruise only | ≥1000 ft vertical from cloud | ≥5000 ft between layers | flight vis ≥5 SM | DEST forecast: no BKN/OVC/obscured <3000 ft above planned altitude, vis ≥5 SM, no TS/precip; TAF ETA −1/+2 h incl TEMPO/BECMG/PROB, FA −1/+3 h | rating on PPL-A/H, CPL-H, ATPL-H; CPL-A and IR holders have the privilege | not automatic with PPL`
 ***

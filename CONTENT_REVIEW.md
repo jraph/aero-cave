@@ -1,5 +1,9 @@
 # Content review
 
+## M2 batch 9 — 28 December 2026
+
+- [Licensing, medical, registration and maintenance, cross-guide](docs/m2-batch9-licensing-airworthiness.md). Reviewed 83 items in five guides against the bilingual XML consolidated 2026-11-29. Fixed wrong rules: proof of liability insurance must be carried (606.02(9)); the PIC may inspect after an abnormal occurrence without disassembly (605.88); flight authority must be carried (605.03); no IR validity period (401.48 repealed); student permit medical 60 months at any age. Added missing 605.84–.95, Part II registration, 203 leasing, 401 and 404 content. 42 items move to C; physiology items stay P pending TC AIM.
+
 ## M2 batch 8 — 13 December 2026
 
 - [Private operators, CAR 604, CPAER and IATRA together](docs/m2-batch8-private-operators.md). Reviewed 55 items against the bilingual XML consolidated 2026-11-29. Added 604.101 augmented crew and 604.105 positioning rest (previously marked partial with no supporting text), 604.85 briefing, 604.143 qualifications, 604.28 and the 604.221 flight attendant rule; corrected the 604.98 aggregation and 604.139 validity wording.
