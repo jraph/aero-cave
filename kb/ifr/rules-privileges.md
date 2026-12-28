@@ -19,6 +19,7 @@
 
 - IFR needs appropriate licence/rating/medical/recency + aircraft equipment + IFR flight plan/clearance where required.
 - IFR rating privilege depends on group/class/category and aircraft. Standard 421 IR groups: `G1` multi-engine aeroplane flight test = all aeroplanes; `G2` centreline thrust + single; `G3` single-engine; `G4` helicopter.
+- `R` 401.47: IR holder → licence privileges under IFR (CAR 602 Div VII) for the aircraft group endorsed on the licence + VFR OTT privileges. [CAR 401.47](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.47.html)
 - `T:` INRAT pass≠rating issued; written + experience + skill + admin still needed.
 - `T:` clearance limit is not destination authorization beyond that point; expect hold/further clearance.
 ***
@@ -36,6 +37,7 @@
 - `Six approaches / six months:` following the first day of the seventh month after that test/check, complete six instrument approaches within the six months before the flight, in accordance with the procedure's specified minima.
 - Aircraft: actual or simulated IMC. Other options: Level B/C/D full-flight simulator of the same instrument-rating group, or an FTD under a person qualified under Standard 425.21(9).
 - `T:` no separate six-hour instrument-time requirement. The old 12-month grace period and `6–6–6` memory rule are outdated. Retain recency records for three years.
+- `T:` no IR period of validity: 401.48 [Reserved, SOR/2019-119]; no IR expiry date, but IR privileges need 401.05(3)–(3.2) instrument recency in addition to a valid licence and medical (401.03, 404.03) and 401.05(1)–(2) recency.
 - `M:` **24-month check; after six months, six approaches in six months.** [CAR 401.05(3)–(3.2)](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.05.html)
 ***
 #### Human factors / single-pilot IFR
@@ -49,8 +51,8 @@
 #### Pebble
 <!-- id: ifr-rules-privileges-pebble -->
 
-- IFR NEEDS `licence/rating/medical/recency + ACFT equipment + IFR flight plan/clearance where required | G1 all aeroplanes · G2 centreline thrust + single · G3 single only · G4 helicopter | INRAT pass ≠ rating issued | clearance limit ≠ authorization beyond it`
-- RECENCY `24-month test/IPC/check | from 1st day of 7th month after: six approaches in the six months before the flight, to specified minima | actual or simulated IMC, or approved FFS/FTD | no six-hour rule; 6–6–6 outdated | records 3 years` CAR 401.05(3)–(3.2)
+- IFR NEEDS `licence/rating/medical/recency + ACFT equipment + IFR flight plan/clearance where required | 401.47: IFR for endorsed group + VFR OTT | G1 all aeroplanes · G2 centreline thrust + single · G3 single only · G4 helicopter | INRAT pass ≠ rating issued | clearance limit ≠ authorization beyond it`
+- RECENCY `24-month test/IPC/check | from 1st day of 7th month after: six approaches in the six months before the flight, to specified minima | actual or simulated IMC, or approved FFS/FTD | no six-hour rule; 6–6–6 outdated | no IR validity period (401.48 reserved) | records 3 years` CAR 401.05(3)–(3.2)
 - VFR RESTRICTION `pilot request + outside Class A + weather permits | pilot provides own separation incl wake | unable → advise ATC`
 - VISUAL / CONTACT `IFR remains IFR | contact = pilot requests, clear of cloud | wandering can remove published segment protection`
 - UNCONTROLLED IFR `self-separation, MF/ATF calls | may be no ATC separation until controlled airspace`

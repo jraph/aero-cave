@@ -11,6 +11,16 @@
 - Hypoxia: night vision early. Meds/fatigue degrade before obvious.
 - Haz attitudes: anti-authority/impulsivity/invulnerability/macho/resignation. Antidotes: follow rules/not so fast/could happen/chances foolish/not helpless.
 ***
+#### Aeromedical: pressure, hyperventilation, fatigue, medication
+<!-- id: agk-aeromedical-ears-hypervent-fatigue-meds | also: law-medical | level: PPL CPL -->
+
+- Trapped gas expands on climb, contracts on descent. Ears vent easily on climb; on **descent** open the Eustachian tube (swallow, yawn, Valsalva) → descend gradually. Cold, allergy or sinus infection → ear/sinus block, severe pain, possible eardrum damage. `T:` congested = don't fly; worst on descent.
+- Hyperventilation: breathing too fast/deep (stress, anxiety) → CO₂ washed out → dizziness, light-headedness, tingling lips/fingers, muscle spasm, possible unconsciousness. Fix: slow the breathing rate, talk aloud, breathe into a bag. `T:` mimics hypoxia: at altitude with oxygen available, use oxygen first.
+- Fatigue: acute (long day, stress) vs chronic (accumulated sleep debt) → slow reactions, poor judgement, narrowed attention, missed items. Only rest/sleep cures; stimulants mask it.
+- Medication: prescription and OTC (antihistamines, cold/cough remedies, sedatives, painkillers) can impair for hours after the dose; side effects can increase at altitude; ask a CAME before flying on a new drug. Legal rule → `law-medical-404-06-no-privileges`, `law-fitness-alcohol-drugs`.
+- Blood donation, general/local/dental anaesthetic: after-effects reduce tolerance → no flying until the TC AIM waiting period has passed; periods not set out here.
+- `?:` [TC AIM AIR 3] physiology wording and waiting periods not compared in this review.
+***
 #### Emergency priorities
 <!-- id: agk-emerg-human | from: 01, 03 | also: emg, emg-engine, emg-fire | level: CPL -->
 
@@ -41,6 +51,7 @@
 <!-- id: agk-human-factors-decision-making-pebble | level: PPL CPL -->
 
 - ADM `IMSAFE | PAVE before start | 5P enroute | DECIDE abnormal | hazardous attitudes: anti-authority / impulsivity / invulnerability / macho / resignation → follow rules / not so fast / could happen / chances foolish / not helpless | external pressure makes a bad plan feel reasonable`
+- AEROMED `trapped gas: ears/sinus worst on descent, congested = don't fly | hyperventilation: tingling/dizzy → slow breathing, talk, bag; at altitude with O₂ → O₂ first | fatigue acute vs chronic, only sleep cures | meds impair hours after dose → CAME | blood donation/anaesthetic → TC AIM waiting period`
 - EMERGENCY `aviate > navigate > communicate | declare early | partial power can lure you past fields`
 - SA/SEAT `perceive → understand → project | segment threats + countermeasures | eyes at design eye reference point | disoriented → instruments only`
 - WORKLOAD `gather → process → decide → act | overload → shed, fixate, miss`
