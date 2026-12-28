@@ -2,6 +2,8 @@
 
 Optional standalone renderer. No Explorer build or runtime changes. The sample is a duplex print check with synthetic values.
 
+Install DejaVu Sans regular and bold (Debian/Ubuntu package `fonts-dejavu-core`). Outside the default Linux font path, set `CAVE_FONT_DIR` to the folder containing DejaVuSans.ttf and DejaVuSans-Bold.ttf. The PDF embeds glyph subsets.
+
 From this directory, with Python 3 and ReportLab installed in a local virtual environment:
 
     python -m pip install reportlab
@@ -13,6 +15,6 @@ Copy the example outside the repository for local editing. Keep aircraft profile
 - Procedure sections contain a heading and up to nine numbered steps. Each step has a phase, explicit text lines and an optional spoken call. Reserve yellow for calls.
 - Reference sections contain key/value rows. The scale takes integer minimum, maximum and step. Marks use a value, label and source class (base or local). Asterisk and purple identify local data in the rendered output. Use one measurement basis per scale.
 - The footer source should identify the underlying note ID and revision or document page. Check against current source material before every release. References are manual, with no automatic sync or aviation validation.
-- Built-in Helvetica supports Western European text. Unsupported characters, duplicate IDs, crowded scale marks and overflow fail the build. Split dense material across cards. Inspect both faces at actual size before printing.
+- Keep one cue per row. Use ↑ ↓ → ± ≤ ≥ Δ ≠ ✓ and retain units, conditions and exceptions. Fixed sizes only. Split or compress text when it exceeds a column. Unsupported characters, duplicate IDs, crowded scale marks and overflow fail the build. Split dense material across cards. Inspect both faces at actual size before printing.
 
 These are fresh layouts derived from the visual conventions of the original cards. No aircraft content, fonts or bundled scripts are imported. This is an optional PDF workflow. Existing HTML exports remain separate.
