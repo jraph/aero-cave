@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D1", "layout": "procedure", "category": "Print review",
+    "title": "Proof a duplex card", "source": "Layout example / front",
+    "sections": [
+      ["Page setup", [
+        ["Paper", ["Select A5 portrait.", "Print at actual size."], "100%"],
+        ["Duplex", ["Flip on the long edge."], "Long edge"]
+      ]],
+      ["Inspect", [
+        ["Alignment", ["Turn the sheet over and compare both top edges."], ""],
+        ["Contrast", ["Check callouts and the local-source symbol in greyscale."], ""]
+      ]]
+    ]
+  },
+  {
+    "id": "D2", "layout": "reference", "category": "Print review",
+    "title": "Contrast and scale", "source": "Layout example / reverse",
+    "unit": "Sample points", "scale": [0, 100, 10],
+    "marks": [[90, "Upper", "base"], [55, "Midpoint", "local"], [15, "Lower", "base"]],
+    "sections": [
+      ["Print settings", [["Stock", "A5"], ["Scale", "100%"], ["Duplex", "Long edge"]]],
+      ["Source key", [["Standard", "Black"], ["Local", "Purple + asterisk"]]]
+    ]
+  }
+]
