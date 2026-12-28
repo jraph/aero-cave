@@ -1,0 +1,18 @@
+# A5 print layouts
+
+Optional standalone renderer. No Explorer build or runtime changes. The sample is a duplex print check with synthetic values.
+
+From this directory, with Python 3 and ReportLab installed in a local virtual environment:
+
+    python -m pip install reportlab
+    python -m unittest test_cards
+    python cards.py example.json /tmp/proof.pdf
+
+Copy the example outside the repository for local editing. Keep aircraft profiles, school procedures, imported HTML bundles and output PDFs private. Preserve the original card IDs. Place front and reverse next to each other in the array. Print A5 portrait at 100%, duplex long edge.
+
+- Procedure sections contain a heading and up to nine numbered steps. Each step has a phase, explicit text lines and an optional spoken call. Reserve yellow for calls.
+- Reference sections contain key/value rows. The scale takes integer minimum, maximum and step. Marks use a value, label and source class (base or local). Asterisk and purple identify local data in the rendered output. Use one measurement basis per scale.
+- The footer source should identify the underlying note ID and revision or document page. Check against current source material before every release. References are manual, with no automatic sync or aviation validation.
+- Built-in Helvetica supports Western European text. Unsupported characters, duplicate IDs, crowded scale marks and overflow fail the build. Split dense material across cards. Inspect both faces at actual size before printing.
+
+These are fresh layouts derived from the visual conventions of the original cards. No aircraft content, fonts or bundled scripts are imported. This is an optional PDF workflow. Existing HTML exports remain separate.
