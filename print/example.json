@@ -4,12 +4,13 @@
     "title": "Proof a duplex card", "source": "Layout example / front",
     "sections": [
       ["Page setup", [
-        ["Paper", ["Select A5 portrait.", "Print at actual size."], "100%"],
-        ["Duplex", ["Flip on the long edge."], "Long edge"]
+        ["Paper", ["A5 · portrait → actual size"], "100%"],
+        ["Duplex", ["Duplex → long-edge flip"], "Long edge"]
       ]],
       ["Inspect", [
-        ["Alignment", ["Turn the sheet over and compare both top edges."], ""],
-        ["Contrast", ["Check callouts and the local-source symbol in greyscale."], ""]
+        ["Alignment", ["Front ↔ back · top edges aligned ✓"], ""],
+        ["Symbols", ["↑ ↓ → ± ≤ ≥ Δ ≠ ✓ · ° ★ ½ −"], "✓"],
+        ["Contrast", ["Greyscale → calls + local * visible"], ""]
       ]]
     ]
   },
@@ -20,7 +21,7 @@
     "marks": [[90, "Upper", "base"], [55, "Midpoint", "local"], [15, "Lower", "base"]],
     "sections": [
       ["Print settings", [["Stock", "A5"], ["Scale", "100%"], ["Duplex", "Long edge"]]],
-      ["Source key", [["Standard", "Black"], ["Local", "Purple + asterisk"]]]
+      ["Source key", [["Standard", "Black"], ["Local", "Purple + *"]]]
     ]
   }
 ]
